@@ -2673,4 +2673,20 @@
 <tr><td>H&M</td><td>Verkoopmedewerker - Amsterdam Osdorp (vakantiehulp)</td><td>Amsterdam</td><td>2026-11-28</td></tr>
 <tr><td>TK Maxx</td><td>Retail Associate- Tkmaxx Zuidplein</td><td>Alphen Aan Den Rijn</td><td>2026-11-28</td></tr>
 <tr><td>LOVISA</td><td>Team Member Part Time 20h+</td><td>Amsterdam</td><td>2026-11-28</td></tr>
+<tr><td>NN Group</td><td>Hbo Meewerkstage Klantteam Individueel Pensioen</td><td>Rotterdam +1</td><td>2026-11-29</td></tr>
+<tr><td>Coty Inc</td><td>Marketing Intern</td><td>Amsterdam</td><td>2026-11-29</td></tr>
+<tr><td>VistaCreate</td><td>Supply Chain Data Analytics Internship - Venlo, Netherlands</td><td>Venlo</td><td>2026-11-29</td></tr>
+<tr><td>VistaCreate</td><td>Manufacturing Scrap & Reprint Reduction Internship / Venlo, Netherlands</td><td>Venlo</td><td>2026-11-29</td></tr>
+<tr><td>Vistaprint</td><td>Manufacturing Scrap & Reprint Reduction Internship / Venlo, Netherlands</td><td>Venlo</td><td>2026-11-29</td></tr>
+<tr><td>Vistaprint</td><td>Quality Internship - Venlo, Netherlands</td><td>Venlo</td><td>2026-11-29</td></tr>
+<tr><td>Vistaprint</td><td>Supply Chain Data Analytics Internship - Venlo, Netherlands</td><td>Venlo</td><td>2026-11-29</td></tr>
+<tr><td>MSD</td><td>Intern – Pharmacy / Pharmaceutical Sciences – In-market Quality</td><td>Amsterdam</td><td>2026-11-29</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Meewerkstage Marketing Ing Private Banking</td><td>Acanthus</td><td>2026-11-29</td></tr>
+<tr><td>Boston Scientific</td><td>Health Economics & Market Access Intern</td><td>Utrecht +1</td><td>2026-11-29</td></tr>
+<tr><td>Boston Scientific</td><td>Internship Assignment (students Only)- Supply Chain & Freight Analytics Intern</td><td>Kerkrade +1</td><td>2026-11-29</td></tr>
+<tr><td>Intelex</td><td>Service Intern</td><td>Eindhoven</td><td>2026-11-29</td></tr>
+<tr><td>Jobgether</td><td>Powerpoint Contributor - Consulting And Strategy</td><td>Netherlands</td><td>2026-11-29</td></tr>
+<tr><td>Verisure S.A.</td><td>Service Monteur Buitendienst Ruurlo/doetinchem/winterswijk</td><td>Ruurlo +3</td><td>2026-11-29</td></tr>
+<tr><td>ABB Ltd</td><td>Service Engineer Marine & Ports Drives</td><td>Alphen Aan Den Rijn</td><td>2026-11-29</td></tr>
+<tr><td>Primark</td><td>Parttime Retail Assistant Rotterdam Zuidplein</td><td>Alphen Aan Den Rijn</td><td>2026-11-29</td></tr>
 </table>

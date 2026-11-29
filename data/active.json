@@ -1,7 +1,73 @@
 {
- "asOf": "2026-11-28",
+ "asOf": "2026-11-29",
  "count": 335,
  "jobs": {
+  "5a6003486ee44da87c52804def8d873f": {
+   "id": "5a6003486ee44da87c52804def8d873f",
+   "company": "Vistaprint",
+   "role": "Supply Chain Data Analytics Internship - Venlo, Netherlands",
+   "location": "Venlo +1"
+  },
+  "da8ce5f55a9e1560ffb104e0c8223bad": {
+   "id": "da8ce5f55a9e1560ffb104e0c8223bad",
+   "company": "Vistaprint",
+   "role": "Quality Internship - Venlo, Netherlands",
+   "location": "Venlo +1"
+  },
+  "c7f258ad9651f3af0d38d1c081082bc3": {
+   "id": "c7f258ad9651f3af0d38d1c081082bc3",
+   "company": "Vistaprint",
+   "role": "Manufacturing Scrap & Reprint Reduction Internship / Venlo, Netherlands",
+   "location": "Venlo"
+  },
+  "7b83f7bdf5a0eadc20e25faf76355708": {
+   "id": "7b83f7bdf5a0eadc20e25faf76355708",
+   "company": "Coty Inc",
+   "role": "Marketing Prestige Intern - Skincare &amp; Kylie",
+   "location": "Amsterdam"
+  },
+  "87d59a9b57e8d81e9daad755719a99b1": {
+   "id": "87d59a9b57e8d81e9daad755719a99b1",
+   "company": "Coty Inc",
+   "role": "Procurement Intern",
+   "location": "Amsterdam"
+  },
+  "39967b9f5d7f465a08af326f306f3a6c": {
+   "id": "39967b9f5d7f465a08af326f306f3a6c",
+   "company": "Coty Inc",
+   "role": "Marketing Intern",
+   "location": "Amsterdam"
+  },
+  "473cb74afab5c14df3ddf9500c6b73f0": {
+   "id": "473cb74afab5c14df3ddf9500c6b73f0",
+   "company": "Nestlé",
+   "role": "Intern Demand & Supply Planning - Operations",
+   "location": "Amstelveen"
+  },
+  "d5e7e13a5438646e228c33a82f43de12": {
+   "id": "d5e7e13a5438646e228c33a82f43de12",
+   "company": "Signify",
+   "role": "Intern Growwise Horticulture",
+   "location": "Eindhoven"
+  },
+  "d3c0890049aeda3972ab7ee98b2d7f62": {
+   "id": "d3c0890049aeda3972ab7ee98b2d7f62",
+   "company": "NN Group",
+   "role": "Hbo Meewerkstage Nn Pensioen",
+   "location": "The Hague +1"
+  },
+  "e2851715f0ffccffdcc4cbff34155136": {
+   "id": "e2851715f0ffccffdcc4cbff34155136",
+   "company": "NN Group",
+   "role": "Hbo Meewerkstage Klantteam Individueel Pensioen",
+   "location": "Rotterdam +1"
+  },
+  "9a3b9a9fcf03afd57e068c2da4e407ea": {
+   "id": "9a3b9a9fcf03afd57e068c2da4e407ea",
+   "company": "VANDERLANDE INDUSTRIES",
+   "role": "Internship: Ict Service Centre Support Engineer",
+   "location": "S Hertogenbosch"
+  },
   "7c9e1b8f3d7f3ba857cf1ece92bdcfed": {
    "id": "7c9e1b8f3d7f3ba857cf1ece92bdcfed",
    "company": "GXO Logistics",
@@ -176,12 +242,6 @@
    "role": "Influencer Marketing Intern",
    "location": "Amsterdam"
   },
-  "88121a8b76b7f0f84b8b43cd1cdaf367": {
-   "id": "88121a8b76b7f0f84b8b43cd1cdaf367",
-   "company": "NN Group",
-   "role": "Hbo Meewerkstage Klantteam Individueel Pensioen",
-   "location": "Rotterdam +1"
-  },
   "ee61ca19e86052911de00c7a38124bbf": {
    "id": "ee61ca19e86052911de00c7a38124bbf",
    "company": "Golden Palms Rehabilitation and Retirement",
@@ -258,12 +318,6 @@
    "id": "35d9acbfe66bb4f28af158d53296335d",
    "company": "Coty Inc",
    "role": "Europe Performance &amp; Analytics Intern",
-   "location": "Amsterdam"
-  },
-  "c192e1ea051475ce08f71d79759f804f": {
-   "id": "c192e1ea051475ce08f71d79759f804f",
-   "company": "Coty Inc",
-   "role": "Marketing Intern",
    "location": "Amsterdam"
   },
   "bb934bbbbc78e3e3861bcf37a8a60de3": {
@@ -410,6 +464,12 @@
    "role": "R&d Cx Intern – Cx Academy",
    "location": "Wageningen +1"
   },
+  "eb71127f5329c95c0803aee09912296d": {
+   "id": "eb71127f5329c95c0803aee09912296d",
+   "company": "SAP SE",
+   "role": "Ai & Innovation Intern — Sap Experience Center",
+   "location": "'S-Hertogenbosch +1"
+  },
   "87bd81384516bdf7d7056ef780bcf634": {
    "id": "87bd81384516bdf7d7056ef780bcf634",
    "company": "PepsiCo Inc",
@@ -421,66 +481,6 @@
    "company": "VistaCreate",
    "role": "Quality Internship - Venlo, Netherlands",
    "location": "Venlo"
-  },
-  "85b6e640bd0f6f31bf3e91cf3dc08db4": {
-   "id": "85b6e640bd0f6f31bf3e91cf3dc08db4",
-   "company": "VistaCreate",
-   "role": "Supply Chain Data Analytics Internship - Venlo, Netherlands",
-   "location": "Venlo"
-  },
-  "408cb9f599c19a477d83b78febf52c74": {
-   "id": "408cb9f599c19a477d83b78febf52c74",
-   "company": "VistaCreate",
-   "role": "Manufacturing Scrap & Reprint Reduction Internship / Venlo, Netherlands",
-   "location": "Venlo"
-  },
-  "c5aa0cbabb502f47230e35e73ad11db7": {
-   "id": "c5aa0cbabb502f47230e35e73ad11db7",
-   "company": "Vistaprint",
-   "role": "Manufacturing Scrap & Reprint Reduction Internship / Venlo, Netherlands",
-   "location": "Venlo"
-  },
-  "7068c062b61c2fd8e7903c13f24d4e1c": {
-   "id": "7068c062b61c2fd8e7903c13f24d4e1c",
-   "company": "Vistaprint",
-   "role": "Quality Internship - Venlo, Netherlands",
-   "location": "Venlo"
-  },
-  "ceee68625d156c72ab1446f518ee30db": {
-   "id": "ceee68625d156c72ab1446f518ee30db",
-   "company": "Vistaprint",
-   "role": "Supply Chain Data Analytics Internship - Venlo, Netherlands",
-   "location": "Venlo"
-  },
-  "92776a02bdebc6e1942fab75ccd3f60b": {
-   "id": "92776a02bdebc6e1942fab75ccd3f60b",
-   "company": "MSD",
-   "role": "Intern – Pharmacy / Pharmaceutical Sciences – In-market Quality",
-   "location": "Amsterdam"
-  },
-  "633bb3bc48a7f085bf12361097166fbf": {
-   "id": "633bb3bc48a7f085bf12361097166fbf",
-   "company": "Valmont Industries, Inc",
-   "role": "Meewerkstage Marketing Ing Private Banking",
-   "location": "Acanthus"
-  },
-  "f18796a4bb12fd45f7ebf6304fe840d3": {
-   "id": "f18796a4bb12fd45f7ebf6304fe840d3",
-   "company": "Boston Scientific",
-   "role": "Health Economics & Market Access Intern",
-   "location": "Utrecht +1"
-  },
-  "81a7f9237ee5003c159033a9e9fc185b": {
-   "id": "81a7f9237ee5003c159033a9e9fc185b",
-   "company": "Boston Scientific",
-   "role": "Internship Assignment (students Only)- Supply Chain & Freight Analytics Intern",
-   "location": "Kerkrade +1"
-  },
-  "30bdfb008c2af62ef4bbfe87ff6ff5e0": {
-   "id": "30bdfb008c2af62ef4bbfe87ff6ff5e0",
-   "company": "Intelex",
-   "role": "Service Intern",
-   "location": "Eindhoven"
   },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
@@ -740,6 +740,18 @@
    "role": "Business Consulting Traineeship",
    "location": "Randstad"
   },
+  "8240100cabfd0bb4d40cb7809d8fe880": {
+   "id": "8240100cabfd0bb4d40cb7809d8fe880",
+   "company": "Stahl Holdings BV",
+   "role": "Demand & Business Improvement Analyst",
+   "location": "Waalwijk +1"
+  },
+  "820abaaf9bae0bb0f7797f91253127bc": {
+   "id": "820abaaf9bae0bb0f7797f91253127bc",
+   "company": "Accenture",
+   "role": "Sap Analytical Banking – Financial Services",
+   "location": "Amsterdam"
+  },
   "7f491afedbb7a3972f79047b01e13c93": {
    "id": "7f491afedbb7a3972f79047b01e13c93",
    "company": "diversey.si",
@@ -884,23 +896,29 @@
    "role": "Business Analyst",
    "location": "Etten"
   },
-  "8d726848ea70463e51bd18f6947e1eb0": {
-   "id": "8d726848ea70463e51bd18f6947e1eb0",
-   "company": "Jobgether",
-   "role": "Powerpoint Contributor - Consulting And Strategy",
-   "location": "Netherlands"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
   },
+  "1c82b62bfa7b034a703a50b08a1fc341": {
+   "id": "1c82b62bfa7b034a703a50b08a1fc341",
+   "company": "Otis",
+   "role": "Service Monteur Liften - Noord Holland",
+   "location": "Utrecht"
+  },
   "29524658311adb62bfe9f382c9bb1217": {
    "id": "29524658311adb62bfe9f382c9bb1217",
    "company": "Topcon Electronics GmbH",
    "role": "Servicetechnicus Elektronica – Reparatie & Troubleshooting",
    "location": "Alphen Aan Den Rijn"
+  },
+  "40d03a49f3329ee1d8863c86dda434ed": {
+   "id": "40d03a49f3329ee1d8863c86dda434ed",
+   "company": "AkzoNobel N.V.",
+   "role": "Maintenance Technician",
+   "location": "Ammerzoden"
   },
   "6d47c2bab371f424fa8d4b05897f4c56": {
    "id": "6d47c2bab371f424fa8d4b05897f4c56",
@@ -1362,18 +1380,6 @@
    "id": "6d12747b0869099da53e0bc7fff4e5fc",
    "company": "JLL",
    "role": "Facility Technician",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "272e213cf059857d5f85fd916b0b6a27": {
-   "id": "272e213cf059857d5f85fd916b0b6a27",
-   "company": "Verisure S.A.",
-   "role": "Service Monteur Buitendienst Ruurlo/doetinchem/winterswijk",
-   "location": "Ruurlo +3"
-  },
-  "a6f946f70e9666058e61845272cc9bed": {
-   "id": "a6f946f70e9666058e61845272cc9bed",
-   "company": "ABB Ltd",
-   "role": "Service Engineer Marine & Ports Drives",
    "location": "Alphen Aan Den Rijn"
   },
   "f61bde74540b85628142b38cbd220974": {
@@ -1999,12 +2005,6 @@
    "company": "Primark",
    "role": "Parttime Retail Assistant Venlo",
    "location": "Venlo"
-  },
-  "4fd4a6f3bf9f7a672dbf0d5b53026948": {
-   "id": "4fd4a6f3bf9f7a672dbf0d5b53026948",
-   "company": "Primark",
-   "role": "Parttime Retail Assistant Rotterdam Zuidplein",
-   "location": "Alphen Aan Den Rijn"
   },
   "75136906aa2da301902c38be6f43e868": {
    "id": "75136906aa2da301902c38be6f43e868",
