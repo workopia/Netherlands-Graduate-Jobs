@@ -2689,4 +2689,6 @@
 <tr><td>Verisure S.A.</td><td>Service Monteur Buitendienst Ruurlo/doetinchem/winterswijk</td><td>Ruurlo +3</td><td>2026-11-29</td></tr>
 <tr><td>ABB Ltd</td><td>Service Engineer Marine & Ports Drives</td><td>Alphen Aan Den Rijn</td><td>2026-11-29</td></tr>
 <tr><td>Primark</td><td>Parttime Retail Assistant Rotterdam Zuidplein</td><td>Alphen Aan Den Rijn</td><td>2026-11-29</td></tr>
+<tr><td>VistaCreate</td><td>Quality Internship - Venlo, Netherlands</td><td>Venlo</td><td>2026-11-30</td></tr>
+<tr><td>Jobgether</td><td>Data Analyst</td><td>Netherlands</td><td>2026-11-30</td></tr>
 </table>
