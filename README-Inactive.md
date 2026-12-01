@@ -2691,4 +2691,14 @@
 <tr><td>Primark</td><td>Parttime Retail Assistant Rotterdam Zuidplein</td><td>Alphen Aan Den Rijn</td><td>2026-11-29</td></tr>
 <tr><td>VistaCreate</td><td>Quality Internship - Venlo, Netherlands</td><td>Venlo</td><td>2026-11-30</td></tr>
 <tr><td>Jobgether</td><td>Data Analyst</td><td>Netherlands</td><td>2026-11-30</td></tr>
+<tr><td>SAP SE</td><td>Ai & Innovation Intern — Sap Experience Center</td><td>'S-Hertogenbosch +1</td><td>2026-12-01</td></tr>
+<tr><td>PepsiCo Inc</td><td>First Gen: Consumer & Shopper Insights Intern</td><td>Utrecht +1</td><td>2026-12-01</td></tr>
+<tr><td>BeFrank</td><td>Software Engineer Data Platform</td><td>Amsterdam</td><td>2026-12-01</td></tr>
+<tr><td>Basic-Fit</td><td>Hr Data Analyst</td><td>Amsterdam</td><td>2026-12-01</td></tr>
+<tr><td>CGI</td><td>Ervaren Business En Informatie Analist - Banking</td><td>Amsterdam</td><td>2026-12-01</td></tr>
+<tr><td>Flowserve Corporation</td><td>Business Analyst</td><td>Etten</td><td>2026-12-01</td></tr>
+<tr><td>JLL</td><td>Facility Technician</td><td>Alphen Aan Den Rijn</td><td>2026-12-01</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 35h- Concession De Bijenkorf</td><td>Alphen Aan Den Rijn</td><td>2026-12-01</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 21h (temp Contract)</td><td>Amsterdam</td><td>2026-12-01</td></tr>
+<tr><td>Primark</td><td>Parttime Retail Assistant Venlo</td><td>Venlo</td><td>2026-12-01</td></tr>
 </table>
