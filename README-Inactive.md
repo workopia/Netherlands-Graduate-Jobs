@@ -2701,4 +2701,28 @@
 <tr><td>H&M</td><td>Sales Advisor 35h- Concession De Bijenkorf</td><td>Alphen Aan Den Rijn</td><td>2026-12-01</td></tr>
 <tr><td>H&M</td><td>Sales Advisor 21h (temp Contract)</td><td>Amsterdam</td><td>2026-12-01</td></tr>
 <tr><td>Primark</td><td>Parttime Retail Assistant Venlo</td><td>Venlo</td><td>2026-12-01</td></tr>
+<tr><td>Twenty Seven Amsterdam B.V</td><td>Stagiair(e) Butler</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>Twenty Seven Amsterdam B.V</td><td>Stagiair(e) Reserveringen</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>General Management Intern</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>Richemont</td><td>Retail Operations Intern</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>MSD</td><td>Intern – Hbo Ai/machine Learning Or Bachelor Ict Ai – Qa Packaging</td><td>North Brabant +1</td><td>2026-12-02</td></tr>
+<tr><td>Dyson</td><td>Marketing Intern - Home Category (january Start Date)</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>Signify</td><td>Integrity Investigations Internship</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>Signify</td><td>Global Employer Branding Intern</td><td>Amsterdam +1</td><td>2026-12-02</td></tr>
+<tr><td>VANDERLANDE INDUSTRIES</td><td>Internship: Campus Recruitment</td><td>S Hertogenbosch</td><td>2026-12-02</td></tr>
+<tr><td>Sanofi Genzyme</td><td>Social Media & Content Intern</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>itinfinance.nl</td><td>Internship - Interest Rate Risk In The Banking Book</td><td>Cedar</td><td>2026-12-02</td></tr>
+<tr><td>Workwize</td><td>Operations Intern (oem)</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>Coty Inc</td><td>Global Bi &amp; Analytics Internship</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>IKEA</td><td>Procurement Intern</td><td>Haarlem +1</td><td>2026-12-02</td></tr>
+<tr><td>Lummus Technology</td><td>Corporate Internship</td><td>Alphen Aan Den Rijn</td><td>2026-12-02</td></tr>
+<tr><td>Florafoodgroup</td><td>R&d Cx Intern – Cx Academy</td><td>Wageningen +1</td><td>2026-12-02</td></tr>
+<tr><td>Qube Research And Technology</td><td>Software Engineer – Site Reliability Engineering</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>HSBC</td><td>Analyst Corporates</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>EnerSys</td><td>Servicemonteur</td><td>Alphen Aan Den Rijn</td><td>2026-12-02</td></tr>
+<tr><td>Johnson & Johnson</td><td>Maintenance Engineer – Electrical</td><td>Alphen Aan Den Rijn</td><td>2026-12-02</td></tr>
+<tr><td>International Flavors & Fragrances Inc. (IFF)</td><td>Facility Medewerker</td><td>Alphen Aan Den Rijn</td><td>2026-12-02</td></tr>
+<tr><td>Yunex Traffic</td><td>Service Technician Infra</td><td>Alphen Aan Den Rijn</td><td>2026-12-02</td></tr>
+<tr><td>Cartier</td><td>Sales Associate</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 31h</td><td>Amsterdam</td><td>2026-12-02</td></tr>
 </table>
