@@ -2725,4 +2725,16 @@
 <tr><td>Yunex Traffic</td><td>Service Technician Infra</td><td>Alphen Aan Den Rijn</td><td>2026-12-02</td></tr>
 <tr><td>Cartier</td><td>Sales Associate</td><td>Amsterdam</td><td>2026-12-02</td></tr>
 <tr><td>H&M</td><td>Sales Advisor 31h</td><td>Amsterdam</td><td>2026-12-02</td></tr>
+<tr><td>Coty Inc</td><td>Marketing Intern - Consumer Beauty</td><td>Amsterdam</td><td>2026-12-03</td></tr>
+<tr><td>Koos Service Design</td><td>Service Design Intern</td><td>Amsterdam</td><td>2026-12-03</td></tr>
+<tr><td>Damen Global Support B.V</td><td>Internship: Ai Adoption</td><td>S Hertogenbosch</td><td>2026-12-03</td></tr>
+<tr><td>Coty Inc</td><td>Intern Sales Team Prestige Benelux</td><td>Europe</td><td>2026-12-03</td></tr>
+<tr><td>AECOM UK</td><td>Architecture Intern</td><td>Den Haag +1</td><td>2026-12-03</td></tr>
+<tr><td>JDE Peet’s</td><td>Corporate Communications & Content Intern</td><td>Amsterdam</td><td>2026-12-03</td></tr>
+<tr><td>Wakuli Koffie</td><td>Coffee Packaging Specialist Intern (4-6 Months)</td><td>Amsterdam</td><td>2026-12-03</td></tr>
+<tr><td>KraftHeinz</td><td>Procurement Operations And Enablement Intern</td><td>Amsterdam</td><td>2026-12-03</td></tr>
+<tr><td>MEDTRONIC</td><td>Nextgen Academy Intern: Field Support</td><td>Eindhoven</td><td>2026-12-03</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Retail Operations Intern</td><td>Amsterdam</td><td>2026-12-03</td></tr>
+<tr><td>Cartier</td><td>5. marketing & Merchandising Intern (cartier)</td><td>Amsterdam</td><td>2026-12-03</td></tr>
+<tr><td>Eurostars Hotel Company</td><td>Maintenance Technician (medewerker Technische Dienst) - 5* Hotel Rotterdam (opening)</td><td>Alphen Aan Den Rijn</td><td>2026-12-03</td></tr>
 </table>

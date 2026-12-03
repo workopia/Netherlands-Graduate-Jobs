@@ -1,7 +1,67 @@
 {
- "asOf": "2026-12-02",
- "count": 324,
+ "asOf": "2026-12-03",
+ "count": 325,
  "jobs": {
+  "837abfb2b9c3680603bb53feb5b71aba": {
+   "id": "837abfb2b9c3680603bb53feb5b71aba",
+   "company": "Perfetti Van Melle",
+   "role": "Stagiair Packing Development",
+   "location": "Breda +1"
+  },
+  "dbfb3acc1aa2701fb7f1f3efed5535e8": {
+   "id": "dbfb3acc1aa2701fb7f1f3efed5535e8",
+   "company": "Philips Healthcare",
+   "role": "Internship: Data-driven Process Improvement & Process Mining In Finance (non-thesis)",
+   "location": "Eindhoven"
+  },
+  "4129e7bdc6c20494178b7eb0184508a0": {
+   "id": "4129e7bdc6c20494178b7eb0184508a0",
+   "company": "Anna + Nina",
+   "role": "B2b Internfull-timeanna + Nina Hq De Pijp",
+   "location": "Amsterdam"
+  },
+  "ffe606ef1aa12acf88cb32a36d705de0": {
+   "id": "ffe606ef1aa12acf88cb32a36d705de0",
+   "company": "Coty Inc",
+   "role": "Prestige Marketing Education Intern",
+   "location": "Amsterdam"
+  },
+  "ad4d5a86e932cb163aa246b97567bb19": {
+   "id": "ad4d5a86e932cb163aa246b97567bb19",
+   "company": "Coty Inc",
+   "role": "Information Security And It Compliance Intern",
+   "location": "Amsterdam"
+  },
+  "d262c7fb59dfc62138316c58835cb535": {
+   "id": "d262c7fb59dfc62138316c58835cb535",
+   "company": "Coty Inc",
+   "role": "Marketing Intern Prestige Edm",
+   "location": "Amsterdam"
+  },
+  "178ebdc6ab3088208395aef127d17b83": {
+   "id": "178ebdc6ab3088208395aef127d17b83",
+   "company": "Coty Inc",
+   "role": "Facility Management Intern",
+   "location": "Amsterdam +1"
+  },
+  "20921a60438a287efd3b64592ef3ae88": {
+   "id": "20921a60438a287efd3b64592ef3ae88",
+   "company": "Signify",
+   "role": "Marketplace Internship",
+   "location": "Eindhoven"
+  },
+  "9b23d474b0931fef1c637b2a7904bf3e": {
+   "id": "9b23d474b0931fef1c637b2a7904bf3e",
+   "company": "VANDERLANDE INDUSTRIES",
+   "role": "Internship: Finance Process Automation & Ai",
+   "location": "S Hertogenbosch"
+  },
+  "35d3892f9b471f0ea9441ba573609338": {
+   "id": "35d3892f9b471f0ea9441ba573609338",
+   "company": "Accor",
+   "role": "ESG Management Intern",
+   "location": "Amsterdam"
+  },
   "81b49477911f4d0a952562c47b436e7f": {
    "id": "81b49477911f4d0a952562c47b436e7f",
    "company": "Twenty Seven Amsterdam B.V",
@@ -66,6 +126,12 @@
    "id": "97668e1f3087ed8c14f2c6335f4e7822",
    "company": "Sofitel Sydney Wentworth",
    "role": "Front Office Intern (m/f/nb)",
+   "location": "Amsterdam"
+  },
+  "d8283ec3b0617361f28aeb7bc9ecfd46": {
+   "id": "d8283ec3b0617361f28aeb7bc9ecfd46",
+   "company": "Mama Shelter",
+   "role": "Front Office Intern (M/F/NB)",
    "location": "Amsterdam"
   },
   "1b73e5485b5c5c82669ee3c4d612b8b4": {
@@ -414,72 +480,6 @@
    "id": "35d9acbfe66bb4f28af158d53296335d",
    "company": "Coty Inc",
    "role": "Europe Performance &amp; Analytics Intern",
-   "location": "Amsterdam"
-  },
-  "bb934bbbbc78e3e3861bcf37a8a60de3": {
-   "id": "bb934bbbbc78e3e3861bcf37a8a60de3",
-   "company": "Coty Inc",
-   "role": "Marketing Intern - Consumer Beauty",
-   "location": "Amsterdam"
-  },
-  "ed13256f5a6f73f67a41e540d19eed0e": {
-   "id": "ed13256f5a6f73f67a41e540d19eed0e",
-   "company": "Koos Service Design",
-   "role": "Service Design Intern",
-   "location": "Amsterdam"
-  },
-  "a3955eab62c8ce865013ec7f1a6bfb1f": {
-   "id": "a3955eab62c8ce865013ec7f1a6bfb1f",
-   "company": "Damen Global Support B.V",
-   "role": "Internship: Ai Adoption",
-   "location": "S Hertogenbosch"
-  },
-  "28510c1daf0642bfe3471bfeb0892b4d": {
-   "id": "28510c1daf0642bfe3471bfeb0892b4d",
-   "company": "Coty Inc",
-   "role": "Intern Sales Team Prestige Benelux",
-   "location": "Europe"
-  },
-  "73b2dc018cba35d1af6b1b3f1276dd79": {
-   "id": "73b2dc018cba35d1af6b1b3f1276dd79",
-   "company": "AECOM UK",
-   "role": "Architecture Intern",
-   "location": "Den Haag +1"
-  },
-  "4b0ab3d60d1b882b36825a27fc2405be": {
-   "id": "4b0ab3d60d1b882b36825a27fc2405be",
-   "company": "JDE Peet’s",
-   "role": "Corporate Communications & Content Intern",
-   "location": "Amsterdam"
-  },
-  "a924ad927bf3712704175117e2a0b4b2": {
-   "id": "a924ad927bf3712704175117e2a0b4b2",
-   "company": "Wakuli Koffie",
-   "role": "Coffee Packaging Specialist Intern (4-6 Months)",
-   "location": "Amsterdam"
-  },
-  "b3c59b8363a11d5e6869bd218b215bda": {
-   "id": "b3c59b8363a11d5e6869bd218b215bda",
-   "company": "KraftHeinz",
-   "role": "Procurement Operations And Enablement Intern",
-   "location": "Amsterdam"
-  },
-  "ce1b9980bf7c283cff93e380cf506278": {
-   "id": "ce1b9980bf7c283cff93e380cf506278",
-   "company": "MEDTRONIC",
-   "role": "Nextgen Academy Intern: Field Support",
-   "location": "Eindhoven"
-  },
-  "6c2495c884777d3944d3b134a0c91e52": {
-   "id": "6c2495c884777d3944d3b134a0c91e52",
-   "company": "Richemont Australia Pty Ltd",
-   "role": "Retail Operations Intern",
-   "location": "Amsterdam"
-  },
-  "52d2d5f2720f3918feae07d02e4dcfec": {
-   "id": "52d2d5f2720f3918feae07d02e4dcfec",
-   "company": "Cartier",
-   "role": "5. marketing & Merchandising Intern (cartier)",
    "location": "Amsterdam"
   },
   "4479df504e4c9731d0edc314bf928813": {
@@ -865,6 +865,12 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "3aa2b78de5ce9d1ea6db782c3bbe3c0f": {
+   "id": "3aa2b78de5ce9d1ea6db782c3bbe3c0f",
+   "company": "Water-link",
+   "role": "Technieker Elektromechanica",
+   "location": "Ranst"
   },
   "0ba5428c46ff71149fa96ba9bb4dc24d": {
    "id": "0ba5428c46ff71149fa96ba9bb4dc24d",
@@ -1340,12 +1346,6 @@
    "role": "Maintenance Technician X3",
    "location": "Venlo"
   },
-  "e716a033627f4b4cdd39d4fcae7c8592": {
-   "id": "e716a033627f4b4cdd39d4fcae7c8592",
-   "company": "Eurostars Hotel Company",
-   "role": "Maintenance Technician (medewerker Technische Dienst) - 5* Hotel Rotterdam (opening)",
-   "location": "Alphen Aan Den Rijn"
-  },
   "f61bde74540b85628142b38cbd220974": {
    "id": "f61bde74540b85628142b38cbd220974",
    "company": "H&M",
@@ -1783,6 +1783,12 @@
    "company": "Breitling SA",
    "role": "Sales Associate (f/m/x)",
    "location": "Amsterdam"
+  },
+  "be853d972e6c4cf31d0bc7f0374df068": {
+   "id": "be853d972e6c4cf31d0bc7f0374df068",
+   "company": "International Flavors & Fragrances",
+   "role": "Administrative Assistant Quality Control (24 Uur)",
+   "location": "Tilburg +1"
   },
   "f12c913e1b68f51b2d86c4f678fa1e1a": {
    "id": "f12c913e1b68f51b2d86c4f678fa1e1a",
