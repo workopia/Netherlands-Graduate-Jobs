@@ -2737,4 +2737,21 @@
 <tr><td>Richemont Australia Pty Ltd</td><td>Retail Operations Intern</td><td>Amsterdam</td><td>2026-12-03</td></tr>
 <tr><td>Cartier</td><td>5. marketing & Merchandising Intern (cartier)</td><td>Amsterdam</td><td>2026-12-03</td></tr>
 <tr><td>Eurostars Hotel Company</td><td>Maintenance Technician (medewerker Technische Dienst) - 5* Hotel Rotterdam (opening)</td><td>Alphen Aan Den Rijn</td><td>2026-12-03</td></tr>
+<tr><td>DEPT</td><td>Influencer Marketing Intern</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>Golden Palms Rehabilitation and Retirement</td><td>Stagiair(e) F&b Management</td><td>Slagharen</td><td>2026-12-04</td></tr>
+<tr><td>MediamarktSaturn</td><td>Internship Learning & Development</td><td>Rotterdam +1</td><td>2026-12-04</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>F&b Operations Intern</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>Accor</td><td>F&B Operations Intern</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>Ardena</td><td>Intern Precision Medicines Chemistry, Nanomedicine</td><td>Oss +1</td><td>2026-12-04</td></tr>
+<tr><td>NielsenIQ</td><td>Client Analyst Intern</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>WRI</td><td>Champ Events Intern</td><td>Alphen Aan Den Rijn</td><td>2026-12-04</td></tr>
+<tr><td>WRI</td><td>Champ Communications Intern</td><td>Alphen Aan Den Rijn</td><td>2026-12-04</td></tr>
+<tr><td>Getbux</td><td>Office Manager Intern</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>Insify</td><td>Product Building Intern - Insurance</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>Coty Inc</td><td>Europe Performance &amp; Analytics Intern</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>Fugro</td><td>Mechanisch Monteur</td><td>Alphen Aan Den Rijn</td><td>2026-12-04</td></tr>
+<tr><td>Vistaprint</td><td>Maintenance Technician X3</td><td>Venlo</td><td>2026-12-04</td></tr>
+<tr><td>JYSK</td><td>Verkoopmedewerker Met Ambitie</td><td>Alphen Aan Den Rijn</td><td>2026-12-04</td></tr>
+<tr><td>Nespresso</td><td>Verkoopmedewerker Nespresso Amstelveen Stadshart</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>Breitling SA</td><td>Sales Associate (f/m/x)</td><td>Amsterdam</td><td>2026-12-04</td></tr>
 </table>

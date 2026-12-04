@@ -1,7 +1,55 @@
 {
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "count": 325,
  "jobs": {
+  "e7dca0a8e31116c0f14d57b56326d8cd": {
+   "id": "e7dca0a8e31116c0f14d57b56326d8cd",
+   "company": "KnowBe4",
+   "role": "Demand Generation Intern (fluent In French) (located In The Netherlands)",
+   "location": "Utrecht +1"
+  },
+  "deec3b47e45742f0852713fbd828145f": {
+   "id": "deec3b47e45742f0852713fbd828145f",
+   "company": "Stora Enso Oyj",
+   "role": "Stagiair Sustainability",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "93f3c986ebf11f403b93a2bebc702cab": {
+   "id": "93f3c986ebf11f403b93a2bebc702cab",
+   "company": "IKEA",
+   "role": "Programme Management Intern – Ikea Social Entrepreneurship",
+   "location": "Delft +1"
+  },
+  "e69dd685b6764cd524152c9f8358e2db": {
+   "id": "e69dd685b6764cd524152c9f8358e2db",
+   "company": "Kraft Heinz",
+   "role": "R&d Technologist Intern",
+   "location": "Nijmegen +1"
+  },
+  "cab2c86d02a6e5a747cba8a50c3f2d65": {
+   "id": "cab2c86d02a6e5a747cba8a50c3f2d65",
+   "company": "traineekraftheinz.com",
+   "role": "Away From Home Trade Marketing Intern",
+   "location": "Amsterdam"
+  },
+  "ab808e091c527c932d879c0cce62dd70": {
+   "id": "ab808e091c527c932d879c0cce62dd70",
+   "company": "Kraft Heinz",
+   "role": "Trade Marketing Intern",
+   "location": "Amsterdam"
+  },
+  "b4854dcf1f79f537a98a972ebaa47785": {
+   "id": "b4854dcf1f79f537a98a972ebaa47785",
+   "company": "Accenture",
+   "role": "Brand & Creative Internship - Marketing Practice",
+   "location": "Amsterdam"
+  },
+  "7cc4efe559e9ae78e3837e167bcbf63b": {
+   "id": "7cc4efe559e9ae78e3837e167bcbf63b",
+   "company": "Accenture",
+   "role": "Corporate Marketing & Communications Intern, Accenture Song",
+   "location": "Amsterdam"
+  },
   "837abfb2b9c3680603bb53feb5b71aba": {
    "id": "837abfb2b9c3680603bb53feb5b71aba",
    "company": "Perfetti Van Melle",
@@ -13,6 +61,12 @@
    "company": "Philips Healthcare",
    "role": "Internship: Data-driven Process Improvement & Process Mining In Finance (non-thesis)",
    "location": "Eindhoven"
+  },
+  "5f73d9f8631a0328b9f7a51b72b5f2d0": {
+   "id": "5f73d9f8631a0328b9f7a51b72b5f2d0",
+   "company": "Microsoft",
+   "role": "Critical Environment Technician Intern",
+   "location": "Middenmeer"
   },
   "4129e7bdc6c20494178b7eb0184508a0": {
    "id": "4129e7bdc6c20494178b7eb0184508a0",
@@ -55,6 +109,18 @@
    "company": "VANDERLANDE INDUSTRIES",
    "role": "Internship: Finance Process Automation & Ai",
    "location": "S Hertogenbosch"
+  },
+  "c03879090afc6002d1d11f0d1ead165d": {
+   "id": "c03879090afc6002d1d11f0d1ead165d",
+   "company": "Just Eat Takeaway",
+   "role": "Intern O2c Corporate Clients & Collections",
+   "location": "Amsterdam"
+  },
+  "f0be09709d4894a7b4f1d2577f7285cc": {
+   "id": "f0be09709d4894a7b4f1d2577f7285cc",
+   "company": "Microsoft",
+   "role": "Business Program Management INTERN",
+   "location": "Noord-Holland +2"
   },
   "35d3892f9b471f0ea9441ba573609338": {
    "id": "35d3892f9b471f0ea9441ba573609338",
@@ -146,6 +212,12 @@
    "role": "General Management Intern",
    "location": "Amsterdam"
   },
+  "c773a312d2335a386eb0dd3ee527ac48": {
+   "id": "c773a312d2335a386eb0dd3ee527ac48",
+   "company": "Accor",
+   "role": "General Management Intern",
+   "location": "Amsterdam"
+  },
   "e3dab55561d0e19297f94794e7a584f1": {
    "id": "e3dab55561d0e19297f94794e7a584f1",
    "company": "Ryan Specialty",
@@ -163,6 +235,12 @@
    "company": "PSV Eindhoven",
    "role": "Stage Psv Soccer School",
    "location": "Eindhoven"
+  },
+  "e08b3beecce448ea109a11f7a3d59cda": {
+   "id": "e08b3beecce448ea109a11f7a3d59cda",
+   "company": "MediamarktSaturn - Webshop Foundation",
+   "role": "Internship Customer Care Marketplace",
+   "location": "Rotterdam +1"
   },
   "b2afc69f877997f368a512aedefbd79a": {
    "id": "b2afc69f877997f368a512aedefbd79a",
@@ -402,84 +480,6 @@
    "id": "bbea098013fdbd1f749e49de465f4af6",
    "company": "Sanofi Genzyme",
    "role": "Market Access Intern – Health Economics & Policy Research",
-   "location": "Amsterdam"
-  },
-  "e88f1aeaa22ef689ef5bc741ccc13129": {
-   "id": "e88f1aeaa22ef689ef5bc741ccc13129",
-   "company": "DEPT",
-   "role": "Influencer Marketing Intern",
-   "location": "Amsterdam"
-  },
-  "ee61ca19e86052911de00c7a38124bbf": {
-   "id": "ee61ca19e86052911de00c7a38124bbf",
-   "company": "Golden Palms Rehabilitation and Retirement",
-   "role": "Stagiair(e) F&b Management",
-   "location": "Slagharen"
-  },
-  "3e90693b12a20c65941267838ea73b0e": {
-   "id": "3e90693b12a20c65941267838ea73b0e",
-   "company": "MediamarktSaturn",
-   "role": "Internship Learning & Development",
-   "location": "Rotterdam +1"
-  },
-  "c773a312d2335a386eb0dd3ee527ac48": {
-   "id": "c773a312d2335a386eb0dd3ee527ac48",
-   "company": "Accor",
-   "role": "General Management Intern",
-   "location": "Amsterdam"
-  },
-  "4a7decbec8159fbc501769af08e01e01": {
-   "id": "4a7decbec8159fbc501769af08e01e01",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "F&b Operations Intern",
-   "location": "Amsterdam"
-  },
-  "e2cfee0c125cccd7cc924d6fb11e6b7a": {
-   "id": "e2cfee0c125cccd7cc924d6fb11e6b7a",
-   "company": "Accor",
-   "role": "F&B Operations Intern",
-   "location": "Amsterdam"
-  },
-  "eef1832aa6c1bad73060ab86673a1740": {
-   "id": "eef1832aa6c1bad73060ab86673a1740",
-   "company": "Ardena",
-   "role": "Intern Precision Medicines Chemistry, Nanomedicine",
-   "location": "Oss +1"
-  },
-  "a41b73e80875e0a63816a3abaf2243d0": {
-   "id": "a41b73e80875e0a63816a3abaf2243d0",
-   "company": "NielsenIQ",
-   "role": "Client Analyst Intern",
-   "location": "Amsterdam"
-  },
-  "2187254713bd274236e4b6c4bc9f7f7f": {
-   "id": "2187254713bd274236e4b6c4bc9f7f7f",
-   "company": "WRI",
-   "role": "Champ Events Intern",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "261bf76f8ab8acdeb065d9b5791ad2d9": {
-   "id": "261bf76f8ab8acdeb065d9b5791ad2d9",
-   "company": "WRI",
-   "role": "Champ Communications Intern",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "a33d05034df5b60b092a6eb33cb26819": {
-   "id": "a33d05034df5b60b092a6eb33cb26819",
-   "company": "Getbux",
-   "role": "Office Manager Intern",
-   "location": "Amsterdam"
-  },
-  "9dc4bba9da4992ff4fa54a1acd2ef10f": {
-   "id": "9dc4bba9da4992ff4fa54a1acd2ef10f",
-   "company": "Insify",
-   "role": "Product Building Intern - Insurance",
-   "location": "Amsterdam"
-  },
-  "35d9acbfe66bb4f28af158d53296335d": {
-   "id": "35d9acbfe66bb4f28af158d53296335d",
-   "company": "Coty Inc",
-   "role": "Europe Performance &amp; Analytics Intern",
    "location": "Amsterdam"
   },
   "4479df504e4c9731d0edc314bf928813": {
@@ -734,6 +734,12 @@
    "role": "Sap Analytical Banking – Financial Services",
    "location": "Amsterdam"
   },
+  "7f7c542ca54658108dc416acfbb7d953": {
+   "id": "7f7c542ca54658108dc416acfbb7d953",
+   "company": "Portbase",
+   "role": "Business Analist",
+   "location": "Rotterdam +1"
+  },
   "7f491afedbb7a3972f79047b01e13c93": {
    "id": "7f491afedbb7a3972f79047b01e13c93",
    "company": "diversey.si",
@@ -865,6 +871,18 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "438c3513003dfd42216e7cde4206bf7b": {
+   "id": "438c3513003dfd42216e7cde4206bf7b",
+   "company": "SteelcoBelimed",
+   "role": "Field Service Engineer (regio West-midden-oost Nederland)",
+   "location": "West-Midden-Oost Nederland"
+  },
+  "01f544ceec9bbbe8d9666c3c36c3fa15": {
+   "id": "01f544ceec9bbbe8d9666c3c36c3fa15",
+   "company": "Otis",
+   "role": "Servicemonteur Roltrappen",
+   "location": "Utrecht"
   },
   "3aa2b78de5ce9d1ea6db782c3bbe3c0f": {
    "id": "3aa2b78de5ce9d1ea6db782c3bbe3c0f",
@@ -1334,17 +1352,11 @@
    "role": "Field Service Technician",
    "location": "Nieuw-Amsterdam"
   },
-  "8f1710028f679547e4814fb1481bb29d": {
-   "id": "8f1710028f679547e4814fb1481bb29d",
-   "company": "Fugro",
-   "role": "Mechanisch Monteur",
+  "e79c6f43a5a068b9cb04cdbc77f9fb59": {
+   "id": "e79c6f43a5a068b9cb04cdbc77f9fb59",
+   "company": "JYSK",
+   "role": "Verkoopmedewerker Met Ambitie",
    "location": "Alphen Aan Den Rijn"
-  },
-  "34948f1cb75ac0e77c04364cbe7a6ded": {
-   "id": "34948f1cb75ac0e77c04364cbe7a6ded",
-   "company": "Vistaprint",
-   "role": "Maintenance Technician X3",
-   "location": "Venlo"
   },
   "f61bde74540b85628142b38cbd220974": {
    "id": "f61bde74540b85628142b38cbd220974",
@@ -1465,12 +1477,6 @@
    "company": "Sixt",
    "role": "Parttime Rental Sales Agent (m/v/d) - Amsterdam Centraal Station",
    "location": "Amsterdam"
-  },
-  "80a001ba43d33f945c6b18b54688d5af": {
-   "id": "80a001ba43d33f945c6b18b54688d5af",
-   "company": "JYSK",
-   "role": "Verkoopmedewerker Met Ambitie",
-   "location": "Alphen Aan Den Rijn"
   },
   "8a80b78c9d32485266507f0520b118e9": {
    "id": "8a80b78c9d32485266507f0520b118e9",
@@ -1772,17 +1778,11 @@
    "role": "Verkoopmedewerker - Amsterdam Maison De Bonneterie (26 Uur)",
    "location": "Amsterdam"
   },
-  "f55685e99d9841c34a299169ab346e9d": {
-   "id": "f55685e99d9841c34a299169ab346e9d",
-   "company": "Nespresso",
-   "role": "Verkoopmedewerker Nespresso Amstelveen Stadshart",
-   "location": "Amsterdam"
-  },
-  "d3462b603bc6e8ad792e19b05edf378b": {
-   "id": "d3462b603bc6e8ad792e19b05edf378b",
-   "company": "Breitling SA",
-   "role": "Sales Associate (f/m/x)",
-   "location": "Amsterdam"
+  "8139f2f03e752fb5b8e4e60112769981": {
+   "id": "8139f2f03e752fb5b8e4e60112769981",
+   "company": "Primark",
+   "role": "Parttime Retail Assistant Weekend Zaandam",
+   "location": "Zaandam +1"
   },
   "be853d972e6c4cf31d0bc7f0374df068": {
    "id": "be853d972e6c4cf31d0bc7f0374df068",
