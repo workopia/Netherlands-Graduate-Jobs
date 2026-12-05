@@ -2754,4 +2754,22 @@
 <tr><td>JYSK</td><td>Verkoopmedewerker Met Ambitie</td><td>Alphen Aan Den Rijn</td><td>2026-12-04</td></tr>
 <tr><td>Nespresso</td><td>Verkoopmedewerker Nespresso Amstelveen Stadshart</td><td>Amsterdam</td><td>2026-12-04</td></tr>
 <tr><td>Breitling SA</td><td>Sales Associate (f/m/x)</td><td>Amsterdam</td><td>2026-12-04</td></tr>
+<tr><td>Aquablu B.V</td><td>Product Marketing Intern</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>Philips</td><td>Internship: Operational Material Management</td><td>Eindhoven</td><td>2026-12-05</td></tr>
+<tr><td>Philips Healthcare</td><td>Internship: Program Ai Enablement (master, Non-thesis)</td><td>Eindhoven</td><td>2026-12-05</td></tr>
+<tr><td>WRI</td><td>Eu Funding And Engagement Intern</td><td>Alphen Aan Den Rijn</td><td>2026-12-05</td></tr>
+<tr><td>NXP Semiconductors N.V.</td><td>Software, Electrical, Industrial Or Computer Engineering Ai Internship</td><td>Eindhoven +1</td><td>2026-12-05</td></tr>
+<tr><td>Agrifirm Group</td><td>Intern Accountmanager Inkoop</td><td>S Hertogenbosch</td><td>2026-12-05</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Internship Marketing Let's Go Mobile</td><td>Rotterdam</td><td>2026-12-05</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Marketing & Pr Intern</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Internship At Global Fraud Prevention</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>Sanofi Genzyme</td><td>Market Access Intern – Health Economics & Policy Research</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>Equinix Inc.</td><td>Corporate Development Analyst, Xscale</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>Citi</td><td>Banking, Corporate Banking, Full Time Analyst, Amsterdam - Netherlands, 2027</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>TechnipFMC</td><td>Field Service Technician</td><td>Nieuw-Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Amsterdam Osdorp (vakantiehulp)</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Amsterdam Dam Square (vakantiehulp)</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Zaandam (vakantiehulp)</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Purmerend (21/26 Uur)</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Amsterdam Maison De Bonneterie (26 Uur)</td><td>Amsterdam</td><td>2026-12-05</td></tr>
 </table>

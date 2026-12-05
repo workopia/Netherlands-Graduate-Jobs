@@ -1,12 +1,66 @@
 {
- "asOf": "2026-12-04",
- "count": 325,
+ "asOf": "2026-12-05",
+ "count": 324,
  "jobs": {
+  "ce3f98c7bfc2b6193e127bc4f2b05974": {
+   "id": "ce3f98c7bfc2b6193e127bc4f2b05974",
+   "company": "Philips Healthcare",
+   "role": "Internship: Sales - Tiktok Shop Western Europe",
+   "location": "Amsterdam"
+  },
+  "26824fe94f603705fc2424405cfe2575": {
+   "id": "26824fe94f603705fc2424405cfe2575",
+   "company": "Philips Healthcare",
+   "role": "Internship: Ai Tool Development (non-thesis)",
+   "location": "Eindhoven"
+  },
+  "74918e291e6072f09f0b3974609aa537": {
+   "id": "74918e291e6072f09f0b3974609aa537",
+   "company": "Richemont",
+   "role": "Logistics Intern",
+   "location": "Amsterdam"
+  },
+  "19c17c981f35c00a68cea1610fb994ed": {
+   "id": "19c17c981f35c00a68cea1610fb994ed",
+   "company": "VANDERLANDE INDUSTRIES",
+   "role": "Internship: Integrated Financial & Sustainability Analytics",
+   "location": "S Hertogenbosch"
+  },
+  "bd523158e6be00f2d6060befc638f39a": {
+   "id": "bd523158e6be00f2d6060befc638f39a",
+   "company": "Euronext Technologies SaS",
+   "role": "Euronext Membership Intern",
+   "location": "Amsterdam"
+  },
+  "f0d7002ccf482e4641eddc420be7c9e9": {
+   "id": "f0d7002ccf482e4641eddc420be7c9e9",
+   "company": "ESCO Group LLC",
+   "role": "Practicante De Seguridad Y Medio Ambiente",
+   "location": "Apodaca"
+  },
+  "b00a68b3cd9ba2600fd5b70d06cfa4b8": {
+   "id": "b00a68b3cd9ba2600fd5b70d06cfa4b8",
+   "company": "IKEA",
+   "role": "Hr Stage",
+   "location": "Alphen Aan Den Rijn"
+  },
   "e7dca0a8e31116c0f14d57b56326d8cd": {
    "id": "e7dca0a8e31116c0f14d57b56326d8cd",
    "company": "KnowBe4",
    "role": "Demand Generation Intern (fluent In French) (located In The Netherlands)",
    "location": "Utrecht +1"
+  },
+  "5cb2d40ec57411892a74424b0abd6a3b": {
+   "id": "5cb2d40ec57411892a74424b0abd6a3b",
+   "company": "Bynder",
+   "role": "Sales Enablement Intern",
+   "location": "Amsterdam"
+  },
+  "8471775ca6703fe9f5cde449da725945": {
+   "id": "8471775ca6703fe9f5cde449da725945",
+   "company": "McArthurGlen Group",
+   "role": "Marketing Intern",
+   "location": "Roermond +1"
   },
   "deec3b47e45742f0852713fbd828145f": {
    "id": "deec3b47e45742f0852713fbd828145f",
@@ -36,6 +90,12 @@
    "id": "ab808e091c527c932d879c0cce62dd70",
    "company": "Kraft Heinz",
    "role": "Trade Marketing Intern",
+   "location": "Amsterdam"
+  },
+  "cc5167e573c9bbac645a4e7ba63f14b5": {
+   "id": "cc5167e573c9bbac645a4e7ba63f14b5",
+   "company": "Danone",
+   "role": "Internship (medical Affairs): Medical Affairs Intern – Epilepsy",
    "location": "Amsterdam"
   },
   "b4854dcf1f79f537a98a972ebaa47785": {
@@ -422,66 +482,6 @@
    "role": "Operations Intern, Oem Partnerships",
    "location": "Amsterdam"
   },
-  "531a4c17c3756639d08bf5a46d286bbb": {
-   "id": "531a4c17c3756639d08bf5a46d286bbb",
-   "company": "Aquablu B.V",
-   "role": "Product Marketing Intern",
-   "location": "Amsterdam"
-  },
-  "1ddf51d4039c37bc7d8e45f68be4d617": {
-   "id": "1ddf51d4039c37bc7d8e45f68be4d617",
-   "company": "Philips",
-   "role": "Internship: Operational Material Management",
-   "location": "Eindhoven"
-  },
-  "422d66db8e115a9a8949b8d09a32505a": {
-   "id": "422d66db8e115a9a8949b8d09a32505a",
-   "company": "Philips Healthcare",
-   "role": "Internship: Program Ai Enablement (master, Non-thesis)",
-   "location": "Eindhoven"
-  },
-  "efe4e96a1608e2abb5129f71de45ef22": {
-   "id": "efe4e96a1608e2abb5129f71de45ef22",
-   "company": "WRI",
-   "role": "Eu Funding And Engagement Intern",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "0e2e2a5c5664ecf537d18a2e2d8f4a71": {
-   "id": "0e2e2a5c5664ecf537d18a2e2d8f4a71",
-   "company": "NXP Semiconductors N.V.",
-   "role": "Software, Electrical, Industrial Or Computer Engineering Ai Internship",
-   "location": "Eindhoven +1"
-  },
-  "d833f204dccbb7c05b6585866f9fbb34": {
-   "id": "d833f204dccbb7c05b6585866f9fbb34",
-   "company": "Agrifirm Group",
-   "role": "Intern Accountmanager Inkoop",
-   "location": "S Hertogenbosch"
-  },
-  "a33e4843282f0353a854e81169b4f73a": {
-   "id": "a33e4843282f0353a854e81169b4f73a",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Internship Marketing Let's Go Mobile",
-   "location": "Rotterdam"
-  },
-  "fb7c3f555ecd926680e74c52a391217b": {
-   "id": "fb7c3f555ecd926680e74c52a391217b",
-   "company": "Richemont Australia Pty Ltd",
-   "role": "Marketing & Pr Intern",
-   "location": "Amsterdam"
-  },
-  "ce54daa271e185d3a8a42493f45088ad": {
-   "id": "ce54daa271e185d3a8a42493f45088ad",
-   "company": "Valmont Industries, Inc",
-   "role": "Internship At Global Fraud Prevention",
-   "location": "Amsterdam"
-  },
-  "bbea098013fdbd1f749e49de465f4af6": {
-   "id": "bbea098013fdbd1f749e49de465f4af6",
-   "company": "Sanofi Genzyme",
-   "role": "Market Access Intern – Health Economics & Policy Research",
-   "location": "Amsterdam"
-  },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
    "company": "Booking Holdings",
@@ -498,6 +498,12 @@
    "id": "4ddaf8138deeda90fa3902cd7efdef40",
    "company": "Databricks Lakehouse",
    "role": "Software Engineer - New Grad (2027 Start) - Amsterdam",
+   "location": "Amsterdam"
+  },
+  "dcda95b72b6d7a1dd15b696b82a11782": {
+   "id": "dcda95b72b6d7a1dd15b696b82a11782",
+   "company": "Milence",
+   "role": "Software Engineer (customer Experience)",
    "location": "Amsterdam"
   },
   "fd5339641f44cf5f9399b61320aad466": {
@@ -854,23 +860,17 @@
    "role": "Banking, Corporate Banking, Full Time Analyst, Amsterdam - Netherlands, 2027",
    "location": "Amsterdam"
   },
-  "0e111152d6d93c498fe8ae71686dd5f5": {
-   "id": "0e111152d6d93c498fe8ae71686dd5f5",
-   "company": "Equinix Inc.",
-   "role": "Corporate Development Analyst, Xscale",
-   "location": "Amsterdam"
-  },
-  "27cfb1df603475baffa8b7a7caad43e4": {
-   "id": "27cfb1df603475baffa8b7a7caad43e4",
-   "company": "Citi",
-   "role": "Banking, Corporate Banking, Full Time Analyst, Amsterdam - Netherlands, 2027",
-   "location": "Amsterdam"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "96fcad8db9b52bb13d4afcaf472e541c": {
+   "id": "96fcad8db9b52bb13d4afcaf472e541c",
+   "company": "VANDERLANDE INDUSTRIES",
+   "role": "Field Service Specialist",
+   "location": "Veghel +1"
   },
   "438c3513003dfd42216e7cde4206bf7b": {
    "id": "438c3513003dfd42216e7cde4206bf7b",
@@ -1346,23 +1346,41 @@
    "role": "Allround Onderhoudsmonteur",
    "location": "Wanssum"
   },
-  "f19e3179e99b367fe8156c23e997c2ed": {
-   "id": "f19e3179e99b367fe8156c23e997c2ed",
-   "company": "TechnipFMC",
-   "role": "Field Service Technician",
-   "location": "Nieuw-Amsterdam"
+  "fb01aff99faf19686a5435b757e82c2d": {
+   "id": "fb01aff99faf19686a5435b757e82c2d",
+   "company": "IKEA",
+   "role": "Verkoopmedewerker (bijbaan & Parttime)",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "709a3d0a31dac8e2c5c7297111da5edc": {
+   "id": "709a3d0a31dac8e2c5c7297111da5edc",
+   "company": "H&M",
+   "role": "Verkoopmedewerker - Purmerend (21/26 Uur)",
+   "location": "Amsterdam"
+  },
+  "f1743215b3eabe9478bbf34d3997f981": {
+   "id": "f1743215b3eabe9478bbf34d3997f981",
+   "company": "H&M",
+   "role": "Verkoopmedewerker - Zaandam (vakantiehulp)",
+   "location": "Amsterdam"
+  },
+  "e20d646b05d7a5c9c2777deedb663ed9": {
+   "id": "e20d646b05d7a5c9c2777deedb663ed9",
+   "company": "H&M",
+   "role": "Verkoopmedewerker - Amsterdam Dam Square (vakantiehulp)",
+   "location": "Amsterdam"
+  },
+  "3d3d98038dd7d128f913cef21a9e828a": {
+   "id": "3d3d98038dd7d128f913cef21a9e828a",
+   "company": "H&M",
+   "role": "Verkoopmedewerker - Amsterdam Osdorp (vakantiehulp)",
+   "location": "Amsterdam"
   },
   "e79c6f43a5a068b9cb04cdbc77f9fb59": {
    "id": "e79c6f43a5a068b9cb04cdbc77f9fb59",
    "company": "JYSK",
    "role": "Verkoopmedewerker Met Ambitie",
    "location": "Alphen Aan Den Rijn"
-  },
-  "f61bde74540b85628142b38cbd220974": {
-   "id": "f61bde74540b85628142b38cbd220974",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Amsterdam Osdorp (vakantiehulp)",
-   "location": "Amsterdam"
   },
   "19e22aa1c7f4ade1c8e05b1d9c9dbbb0": {
    "id": "19e22aa1c7f4ade1c8e05b1d9c9dbbb0",
@@ -1380,12 +1398,6 @@
    "id": "a70ddaa7a0ebd73adabdbd09e62b2e2f",
    "company": "Estée Lauder",
    "role": "Le Labo Beauty Advisor/artist Sales Associate De Bijenkorf Amsterdam (16)",
-   "location": "Amsterdam"
-  },
-  "9a5136de217c150d1615019cd676b90f": {
-   "id": "9a5136de217c150d1615019cd676b90f",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Amsterdam Dam Square (vakantiehulp)",
    "location": "Amsterdam"
   },
   "c393d92d19e6f52d6be40a792ac7b956": {
@@ -1430,12 +1442,6 @@
    "role": "Sales Stylist 24h",
    "location": "Amsterdam"
   },
-  "4e926f2f751d88b0009a145000f45e06": {
-   "id": "4e926f2f751d88b0009a145000f45e06",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Zaandam (vakantiehulp)",
-   "location": "Amsterdam"
-  },
   "44606a98411875a7e35c536269e2a0af": {
    "id": "44606a98411875a7e35c536269e2a0af",
    "company": "H&M",
@@ -1446,12 +1452,6 @@
    "id": "1e903efbc49cc499b7c8dd4bfc488b09",
    "company": "Levi Strauss & Co.",
    "role": "Sales Stylist 16h",
-   "location": "Amsterdam"
-  },
-  "858cad6b5c57b768e849f83c1e503ff5": {
-   "id": "858cad6b5c57b768e849f83c1e503ff5",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Purmerend (21/26 Uur)",
    "location": "Amsterdam"
   },
   "1353f52b46aff32756047b3cb8a92ea5": {
@@ -1770,12 +1770,6 @@
    "id": "92974c273051daf0abb846b4f3d810c7",
    "company": "H&M",
    "role": "Sales Advisor 26h",
-   "location": "Amsterdam"
-  },
-  "9ae2fc49cac3faf498a5989d5774a796": {
-   "id": "9ae2fc49cac3faf498a5989d5774a796",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Amsterdam Maison De Bonneterie (26 Uur)",
    "location": "Amsterdam"
   },
   "8139f2f03e752fb5b8e4e60112769981": {
