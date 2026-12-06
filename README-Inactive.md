@@ -2772,4 +2772,17 @@
 <tr><td>H&M</td><td>Verkoopmedewerker - Zaandam (vakantiehulp)</td><td>Amsterdam</td><td>2026-12-05</td></tr>
 <tr><td>H&M</td><td>Verkoopmedewerker - Purmerend (21/26 Uur)</td><td>Amsterdam</td><td>2026-12-05</td></tr>
 <tr><td>H&M</td><td>Verkoopmedewerker - Amsterdam Maison De Bonneterie (26 Uur)</td><td>Amsterdam</td><td>2026-12-05</td></tr>
+<tr><td>Danone</td><td>Internship: Campus Recruitment &amp; Employer Branding (dutch Speaker)</td><td>Hoofddorp +2</td><td>2026-12-06</td></tr>
+<tr><td>Coty Inc</td><td>Logistics Procurement Intern</td><td>Amsterdam</td><td>2026-12-06</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Creative Videographer Internship</td><td>Acanthus</td><td>2026-12-06</td></tr>
+<tr><td>ING</td><td>Creative Design Intern-1</td><td>Acanthus</td><td>2026-12-06</td></tr>
+<tr><td>ING</td><td>Creative Producer Intern</td><td>Acanthus</td><td>2026-12-06</td></tr>
+<tr><td>IKEA</td><td>Intern</td><td>Delft +1</td><td>2026-12-06</td></tr>
+<tr><td>Workwize</td><td>Operations Intern, Oem Partnerships</td><td>Amsterdam</td><td>2026-12-06</td></tr>
+<tr><td>Avanade</td><td>Afstudeerstage Data & Ai / Functional / Data Analyst / Visualization</td><td>Amsterdam</td><td>2026-12-06</td></tr>
+<tr><td>Publix Serving (Civica)</td><td>Banking, Corporate Banking, Full Time Analyst, Amsterdam - Netherlands, 2027</td><td>Amsterdam</td><td>2026-12-06</td></tr>
+<tr><td>Agrifirm Group</td><td>Allround Onderhoudsmonteur</td><td>Wanssum</td><td>2026-12-06</td></tr>
+<tr><td>JYSK</td><td>Verkoopmedewerker Met Ambitie</td><td>Alphen Aan Den Rijn</td><td>2026-12-06</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker – Schiedam (weekend/bijbaan)</td><td>Alphen Aan Den Rijn</td><td>2026-12-06</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 26h</td><td>Amsterdam</td><td>2026-12-06</td></tr>
 </table>

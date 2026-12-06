@@ -1,7 +1,37 @@
 {
- "asOf": "2026-12-05",
- "count": 324,
+ "asOf": "2026-12-06",
+ "count": 323,
  "jobs": {
+  "7f251c81706caaf36a0a11e0e7482cb9": {
+   "id": "7f251c81706caaf36a0a11e0e7482cb9",
+   "company": "Men's Wearhouse",
+   "role": "Finance Intern",
+   "location": "Eindhoven"
+  },
+  "437afa57bfc7275f2d407dc123674fe8": {
+   "id": "437afa57bfc7275f2d407dc123674fe8",
+   "company": "International Flavors & Fragrances Inc. (IFF)",
+   "role": "Intern Personal Care Applications",
+   "location": "Leiden +1"
+  },
+  "cbe33cea97758cc02438c90a60e08665": {
+   "id": "cbe33cea97758cc02438c90a60e08665",
+   "company": "Valmont Industries, Inc",
+   "role": "Internship – Wb Global Client Implementation Management",
+   "location": "Cedar"
+  },
+  "3119d718f855823cadbab4512458ed00": {
+   "id": "3119d718f855823cadbab4512458ed00",
+   "company": "Valmont Industries, Inc",
+   "role": "Internship - Innovation - Ai & Automation",
+   "location": "Acanthus"
+  },
+  "0d19ac2f8dbcf6208bcecc0a61a621b2": {
+   "id": "0d19ac2f8dbcf6208bcecc0a61a621b2",
+   "company": "Miele X B.V.",
+   "role": "E-commerce And Digital Marketing Intern B2b",
+   "location": "Amsterdam"
+  },
   "ce3f98c7bfc2b6193e127bc4f2b05974": {
    "id": "ce3f98c7bfc2b6193e127bc4f2b05974",
    "company": "Philips Healthcare",
@@ -14,10 +44,22 @@
    "role": "Internship: Ai Tool Development (non-thesis)",
    "location": "Eindhoven"
   },
+  "243a608035ba9be411af04650207fd3e": {
+   "id": "243a608035ba9be411af04650207fd3e",
+   "company": "Catawiki",
+   "role": "Talent Management Intern",
+   "location": "Amsterdam +1"
+  },
   "74918e291e6072f09f0b3974609aa537": {
    "id": "74918e291e6072f09f0b3974609aa537",
    "company": "Richemont",
    "role": "Logistics Intern",
+   "location": "Amsterdam"
+  },
+  "fe7753c30e629029870d2885c96c0186": {
+   "id": "fe7753c30e629029870d2885c96c0186",
+   "company": "Danone",
+   "role": "Internship: Strategy And New Business Development",
    "location": "Amsterdam"
   },
   "19c17c981f35c00a68cea1610fb994ed": {
@@ -440,48 +482,6 @@
    "role": "Commercial Operations & Client Services Intern",
    "location": "Amsterdam"
   },
-  "6a0cada8defb3ebb5dc7a4da380726cb": {
-   "id": "6a0cada8defb3ebb5dc7a4da380726cb",
-   "company": "Danone",
-   "role": "Internship: Campus Recruitment &amp; Employer Branding (dutch Speaker)",
-   "location": "Hoofddorp +2"
-  },
-  "716bc5654adada2eb75fefbcb991e2b4": {
-   "id": "716bc5654adada2eb75fefbcb991e2b4",
-   "company": "Coty Inc",
-   "role": "Logistics Procurement Intern",
-   "location": "Amsterdam"
-  },
-  "f093c683d75a3f4ec670d20ee1ba20e5": {
-   "id": "f093c683d75a3f4ec670d20ee1ba20e5",
-   "company": "Valmont Industries, Inc",
-   "role": "Creative Videographer Internship",
-   "location": "Acanthus"
-  },
-  "b2a3b6601c5c86f7fcc630bbffbf1529": {
-   "id": "b2a3b6601c5c86f7fcc630bbffbf1529",
-   "company": "ING",
-   "role": "Creative Design Intern-1",
-   "location": "Acanthus"
-  },
-  "0ff0ce38782701c6cfb91d774c03c57d": {
-   "id": "0ff0ce38782701c6cfb91d774c03c57d",
-   "company": "ING",
-   "role": "Creative Producer Intern",
-   "location": "Acanthus"
-  },
-  "75c7471c367e2eeac5e1a76ca5becd6a": {
-   "id": "75c7471c367e2eeac5e1a76ca5becd6a",
-   "company": "IKEA",
-   "role": "Intern",
-   "location": "Delft +1"
-  },
-  "d504f5a9eb40e950f25360be73760485": {
-   "id": "d504f5a9eb40e950f25360be73760485",
-   "company": "Workwize",
-   "role": "Operations Intern, Oem Partnerships",
-   "location": "Amsterdam"
-  },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
    "company": "Booking Holdings",
@@ -534,12 +534,6 @@
    "id": "8d5d7844917911ddcdd14d9919d2198b",
    "company": "Monks",
    "role": "Backend Developer (Typescript/Python)",
-   "location": "Amsterdam"
-  },
-  "8ff74f34fb1b27e3851b8c003d79e570": {
-   "id": "8ff74f34fb1b27e3851b8c003d79e570",
-   "company": "Avanade",
-   "role": "Afstudeerstage Data & Ai / Functional / Data Analyst / Visualization",
    "location": "Amsterdam"
   },
   "2cf0d16f28fb55ce53486bbf8c16c2b4": {
@@ -728,6 +722,12 @@
    "role": "Business Consulting Traineeship",
    "location": "Randstad"
   },
+  "2b7cd0ecbd399b7a64eaf48409b7b974": {
+   "id": "2b7cd0ecbd399b7a64eaf48409b7b974",
+   "company": "Morgana Nederland B.V",
+   "role": "Stage Bedrijfskunde / Procesoptimalisatie & Commerciële Analyse",
+   "location": "Amersfoort"
+  },
   "8240100cabfd0bb4d40cb7809d8fe880": {
    "id": "8240100cabfd0bb4d40cb7809d8fe880",
    "company": "Stahl Holdings BV",
@@ -854,17 +854,17 @@
    "role": "Business Analist - Payments",
    "location": "Randstad"
   },
-  "49dbba37829fc10287bd5fa09eda90f2": {
-   "id": "49dbba37829fc10287bd5fa09eda90f2",
-   "company": "Publix Serving (Civica)",
-   "role": "Banking, Corporate Banking, Full Time Analyst, Amsterdam - Netherlands, 2027",
-   "location": "Amsterdam"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "2d1e09a3b45be7faef995f811ae87e59": {
+   "id": "2d1e09a3b45be7faef995f811ae87e59",
+   "company": "Air Products",
+   "role": "Onderhoudsmonteur (voertuigen & Materieel)",
+   "location": "Alphen Aan Den Rijn"
   },
   "96fcad8db9b52bb13d4afcaf472e541c": {
    "id": "96fcad8db9b52bb13d4afcaf472e541c",
@@ -1340,11 +1340,23 @@
    "role": "Technical Employee",
    "location": "All"
   },
-  "0915529b5be18e09055c32c23874458e": {
-   "id": "0915529b5be18e09055c32c23874458e",
-   "company": "Agrifirm Group",
-   "role": "Allround Onderhoudsmonteur",
-   "location": "Wanssum"
+  "84831df06014be09978a75d656dfdbe7": {
+   "id": "84831df06014be09978a75d656dfdbe7",
+   "company": "H&M",
+   "role": "Verkoopmedewerker - Schiedam (21 Uur)",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "c1e703f727499eee56017c8d55d48936": {
+   "id": "c1e703f727499eee56017c8d55d48936",
+   "company": "H&M",
+   "role": "Verkoopmedewerker – Schiedam (weekend/bijbaan)",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "121ff6e121a8eb6bbbe77ddabffa083e": {
+   "id": "121ff6e121a8eb6bbbe77ddabffa083e",
+   "company": "JYSK",
+   "role": "Verkoopmedewerker Met Ambitie",
+   "location": "Alphen Aan Den Rijn"
   },
   "fb01aff99faf19686a5435b757e82c2d": {
    "id": "fb01aff99faf19686a5435b757e82c2d",
@@ -1376,12 +1388,6 @@
    "role": "Verkoopmedewerker - Amsterdam Osdorp (vakantiehulp)",
    "location": "Amsterdam"
   },
-  "e79c6f43a5a068b9cb04cdbc77f9fb59": {
-   "id": "e79c6f43a5a068b9cb04cdbc77f9fb59",
-   "company": "JYSK",
-   "role": "Verkoopmedewerker Met Ambitie",
-   "location": "Alphen Aan Den Rijn"
-  },
   "19e22aa1c7f4ade1c8e05b1d9c9dbbb0": {
    "id": "19e22aa1c7f4ade1c8e05b1d9c9dbbb0",
    "company": "H&M",
@@ -1399,12 +1405,6 @@
    "company": "Estée Lauder",
    "role": "Le Labo Beauty Advisor/artist Sales Associate De Bijenkorf Amsterdam (16)",
    "location": "Amsterdam"
-  },
-  "c393d92d19e6f52d6be40a792ac7b956": {
-   "id": "c393d92d19e6f52d6be40a792ac7b956",
-   "company": "H&M",
-   "role": "Verkoopmedewerker – Schiedam (weekend/bijbaan)",
-   "location": "Alphen Aan Den Rijn"
   },
   "6ae7d704dd3cf85c5dd199e1ba9387a9": {
    "id": "6ae7d704dd3cf85c5dd199e1ba9387a9",
@@ -1764,12 +1764,6 @@
    "id": "a54e196104e51ce199afd649f39ae731",
    "company": "JYSK",
    "role": "Bijbaan Verkoopmedewerker Fy25",
-   "location": "Amsterdam"
-  },
-  "92974c273051daf0abb846b4f3d810c7": {
-   "id": "92974c273051daf0abb846b4f3d810c7",
-   "company": "H&M",
-   "role": "Sales Advisor 26h",
    "location": "Amsterdam"
   },
   "8139f2f03e752fb5b8e4e60112769981": {
