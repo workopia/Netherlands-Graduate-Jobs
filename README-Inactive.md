@@ -2785,4 +2785,8 @@
 <tr><td>JYSK</td><td>Verkoopmedewerker Met Ambitie</td><td>Alphen Aan Den Rijn</td><td>2026-12-06</td></tr>
 <tr><td>H&M</td><td>Verkoopmedewerker – Schiedam (weekend/bijbaan)</td><td>Alphen Aan Den Rijn</td><td>2026-12-06</td></tr>
 <tr><td>H&M</td><td>Sales Advisor 26h</td><td>Amsterdam</td><td>2026-12-06</td></tr>
+<tr><td>PepsiCo Inc</td><td>First Gen: Ehs Intern - Operational Safety</td><td>Amsterdam</td><td>2026-12-07</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Commercial Operations & Client Services Intern</td><td>Amsterdam</td><td>2026-12-07</td></tr>
+<tr><td>Fiskars Group</td><td>Sales Advisor Iittala, Amsterdam (part-time)</td><td>Amsterdam</td><td>2026-12-07</td></tr>
+<tr><td>JYSK</td><td>Bijbaan Verkoopmedewerker Fy25</td><td>Amsterdam</td><td>2026-12-07</td></tr>
 </table>

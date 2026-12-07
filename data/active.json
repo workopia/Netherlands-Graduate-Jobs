@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-06",
- "count": 323,
+ "asOf": "2026-12-07",
+ "count": 321,
  "jobs": {
+  "a6ddac8ec8e86123bd809ff3de9e15ac": {
+   "id": "a6ddac8ec8e86123bd809ff3de9e15ac",
+   "company": "Heineken International BV",
+   "role": "Internship - Strategic Business Control",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "e5f68235e486c08b8c76bc3ffb329ca1": {
+   "id": "e5f68235e486c08b8c76bc3ffb329ca1",
+   "company": "Software Improvement Group",
+   "role": "Events & Webinars / Customer & Partner Marketing Intern",
+   "location": "Amsterdam +1"
+  },
   "7f251c81706caaf36a0a11e0e7482cb9": {
    "id": "7f251c81706caaf36a0a11e0e7482cb9",
    "company": "Men's Wearhouse",
@@ -469,18 +481,6 @@
    "company": "CRH plc",
    "role": "Procurement Internship 2027",
    "location": "Netherlands"
-  },
-  "ffa734f7ef5f2dc43b06327a66d772dc": {
-   "id": "ffa734f7ef5f2dc43b06327a66d772dc",
-   "company": "PepsiCo Inc",
-   "role": "First Gen: Ehs Intern - Operational Safety",
-   "location": "Amsterdam"
-  },
-  "551066e8452ad7ca809792246234f88a": {
-   "id": "551066e8452ad7ca809792246234f88a",
-   "company": "Richemont Australia Pty Ltd",
-   "role": "Commercial Operations & Client Services Intern",
-   "location": "Amsterdam"
   },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
@@ -1752,18 +1752,6 @@
    "id": "c2e86a4761c415d94473aad5119b6da7",
    "company": "H&M",
    "role": "Verkoopmedewerker - Amsterdam Noord (31 Uur)",
-   "location": "Amsterdam"
-  },
-  "b5637698495a5cb8c60bddc6b40d0fc2": {
-   "id": "b5637698495a5cb8c60bddc6b40d0fc2",
-   "company": "Fiskars Group",
-   "role": "Sales Advisor Iittala, Amsterdam (part-time)",
-   "location": "Amsterdam"
-  },
-  "a54e196104e51ce199afd649f39ae731": {
-   "id": "a54e196104e51ce199afd649f39ae731",
-   "company": "JYSK",
-   "role": "Bijbaan Verkoopmedewerker Fy25",
    "location": "Amsterdam"
   },
   "8139f2f03e752fb5b8e4e60112769981": {
