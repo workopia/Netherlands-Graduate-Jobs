@@ -1,12 +1,36 @@
 {
- "asOf": "2026-12-07",
- "count": 321,
+ "asOf": "2026-12-08",
+ "count": 320,
  "jobs": {
+  "525a598b5fe6f6b7909ccdf43794d6c4": {
+   "id": "525a598b5fe6f6b7909ccdf43794d6c4",
+   "company": "Philips Healthcare",
+   "role": "Internship: Mergers And Acquisitions (non-thesis)",
+   "location": "Amsterdam"
+  },
+  "18b47a5179853e960753635d89fd5f1c": {
+   "id": "18b47a5179853e960753635d89fd5f1c",
+   "company": "Cencora",
+   "role": "Intern",
+   "location": "Veghel Campus"
+  },
+  "bb7eed36ccb774dc1a0e172111169b92": {
+   "id": "bb7eed36ccb774dc1a0e172111169b92",
+   "company": "NEM Energy B.V.",
+   "role": "Marketing Intern",
+   "location": "Zoeterwoude +1"
+  },
   "a6ddac8ec8e86123bd809ff3de9e15ac": {
    "id": "a6ddac8ec8e86123bd809ff3de9e15ac",
    "company": "Heineken International BV",
    "role": "Internship - Strategic Business Control",
    "location": "Alphen Aan Den Rijn"
+  },
+  "838d5e12ce704fcc680eb2e35b921279": {
+   "id": "838d5e12ce704fcc680eb2e35b921279",
+   "company": "Amazon",
+   "role": "Risk Specialist Intern 2027",
+   "location": "Amsterdam"
   },
   "e5f68235e486c08b8c76bc3ffb329ca1": {
    "id": "e5f68235e486c08b8c76bc3ffb329ca1",
@@ -458,30 +482,6 @@
    "role": "Business Transformation Intern",
    "location": "Amsterdam"
   },
-  "1dcf9ead8fd97039bfd41f6f1e7e9155": {
-   "id": "1dcf9ead8fd97039bfd41f6f1e7e9155",
-   "company": "Heineken International BV",
-   "role": "Internship - Tracking &amp; Tracing Grondstromen Brouwen",
-   "location": "Zoeterwoude"
-  },
-  "e460224a00817d77d4682f9acecd1ef2": {
-   "id": "e460224a00817d77d4682f9acecd1ef2",
-   "company": "Heineken International BV",
-   "role": "Internship - Category Management",
-   "location": "Leiden +1"
-  },
-  "aef20071da41cffa1778bb57d55184ba": {
-   "id": "aef20071da41cffa1778bb57d55184ba",
-   "company": "sligrofoodgroup",
-   "role": "Meewerkstage Marketing Instore Communicatie, Events & Promoties / Sligro / Veghel",
-   "location": "Veghel"
-  },
-  "cd2740f200aed6ba737871732af61625": {
-   "id": "cd2740f200aed6ba737871732af61625",
-   "company": "CRH plc",
-   "role": "Procurement Internship 2027",
-   "location": "Netherlands"
-  },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
    "company": "Booking Holdings",
@@ -637,12 +637,6 @@
    "company": "Booking Holdings",
    "role": "Data Scientist Ii - Finance Payments",
    "location": "Amsterdam"
-  },
-  "656103437c99664fa1663336f0ae63ff": {
-   "id": "656103437c99664fa1663336f0ae63ff",
-   "company": "TELUS Digital",
-   "role": "Online Data Analyst - Dutch Speakers In Netherlands - Telus Digital - Remote",
-   "location": "Netherlands"
   },
   "4eb7262f5298f3c8533a863266dc0e09": {
    "id": "4eb7262f5298f3c8533a863266dc0e09",
@@ -848,12 +842,6 @@
    "role": "Mgmt Consulting - Commerce Advisory",
    "location": "Amsterdam"
   },
-  "0d3c407bba12269b8e52bc2cbd11c528": {
-   "id": "0d3c407bba12269b8e52bc2cbd11c528",
-   "company": "CGI",
-   "role": "Business Analist - Payments",
-   "location": "Randstad"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
@@ -1057,6 +1045,12 @@
    "company": "Dura Vermeer Techniek",
    "role": "Werkvoorbereider Elektrotechniek",
    "location": "Almelo"
+  },
+  "0f2ba1a6685d5d381557c2836337d022": {
+   "id": "0f2ba1a6685d5d381557c2836337d022",
+   "company": "Exotec",
+   "role": "Field Maintenance Technician / Netherlands",
+   "location": "Tilburg +1"
   },
   "00a8281580426c9caab357bbf294ae7a": {
    "id": "00a8281580426c9caab357bbf294ae7a",
@@ -1334,11 +1328,17 @@
    "role": "Monteur Facility & Technische Dienst",
    "location": "Venlo"
   },
-  "c673bba887e2b732f5c2586ed4864995": {
-   "id": "c673bba887e2b732f5c2586ed4864995",
-   "company": "Vandemoortele NV",
-   "role": "Technical Employee",
-   "location": "All"
+  "d75cc72fdc88a68e8cb39566dee65efc": {
+   "id": "d75cc72fdc88a68e8cb39566dee65efc",
+   "company": "Skechers",
+   "role": "Sales Associate",
+   "location": "Amsterdam"
+  },
+  "a5129b5e223530c4af5f4c9b86fd073e": {
+   "id": "a5129b5e223530c4af5f4c9b86fd073e",
+   "company": "Skechers U.S.A.",
+   "role": "Sales Associate",
+   "location": "Amsterdam"
   },
   "84831df06014be09978a75d656dfdbe7": {
    "id": "84831df06014be09978a75d656dfdbe7",
@@ -1746,12 +1746,6 @@
    "id": "a0942c9b815ca34fc853d33f62fe42dc",
    "company": "Capri",
    "role": "Part Time Sales Associate 8h",
-   "location": "Amsterdam"
-  },
-  "c2e86a4761c415d94473aad5119b6da7": {
-   "id": "c2e86a4761c415d94473aad5119b6da7",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Amsterdam Noord (31 Uur)",
    "location": "Amsterdam"
   },
   "8139f2f03e752fb5b8e4e60112769981": {

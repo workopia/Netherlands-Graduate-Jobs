@@ -2789,4 +2789,12 @@
 <tr><td>Richemont Australia Pty Ltd</td><td>Commercial Operations & Client Services Intern</td><td>Amsterdam</td><td>2026-12-07</td></tr>
 <tr><td>Fiskars Group</td><td>Sales Advisor Iittala, Amsterdam (part-time)</td><td>Amsterdam</td><td>2026-12-07</td></tr>
 <tr><td>JYSK</td><td>Bijbaan Verkoopmedewerker Fy25</td><td>Amsterdam</td><td>2026-12-07</td></tr>
+<tr><td>Heineken International BV</td><td>Internship - Tracking &amp; Tracing Grondstromen Brouwen</td><td>Zoeterwoude</td><td>2026-12-08</td></tr>
+<tr><td>Heineken International BV</td><td>Internship - Category Management</td><td>Leiden +1</td><td>2026-12-08</td></tr>
+<tr><td>sligrofoodgroup</td><td>Meewerkstage Marketing Instore Communicatie, Events & Promoties / Sligro / Veghel</td><td>Veghel</td><td>2026-12-08</td></tr>
+<tr><td>CRH plc</td><td>Procurement Internship 2027</td><td>Netherlands</td><td>2026-12-08</td></tr>
+<tr><td>TELUS Digital</td><td>Online Data Analyst - Dutch Speakers In Netherlands - Telus Digital - Remote</td><td>Netherlands</td><td>2026-12-08</td></tr>
+<tr><td>CGI</td><td>Business Analist - Payments</td><td>Randstad</td><td>2026-12-08</td></tr>
+<tr><td>Vandemoortele NV</td><td>Technical Employee</td><td>All</td><td>2026-12-08</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Amsterdam Noord (31 Uur)</td><td>Amsterdam</td><td>2026-12-08</td></tr>
 </table>
