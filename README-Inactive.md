@@ -2797,4 +2797,12 @@
 <tr><td>CGI</td><td>Business Analist - Payments</td><td>Randstad</td><td>2026-12-08</td></tr>
 <tr><td>Vandemoortele NV</td><td>Technical Employee</td><td>All</td><td>2026-12-08</td></tr>
 <tr><td>H&M</td><td>Verkoopmedewerker - Amsterdam Noord (31 Uur)</td><td>Amsterdam</td><td>2026-12-08</td></tr>
+<tr><td>Twenty Seven Amsterdam B.V</td><td>Stagiair(e) Butler</td><td>Amsterdam</td><td>2026-12-09</td></tr>
+<tr><td>Twenty Seven Amsterdam B.V</td><td>Stagiair(e) Reserveringen</td><td>Amsterdam</td><td>2026-12-09</td></tr>
+<tr><td>NN Group</td><td>Hbo Meewerkstage Klantteam Individueel Pensioen</td><td>Rotterdam +1</td><td>2026-12-09</td></tr>
+<tr><td>VANDERLANDE INDUSTRIES</td><td>Internship: Ict Service Centre Support Engineer</td><td>S Hertogenbosch</td><td>2026-12-09</td></tr>
+<tr><td>GXO Logistics</td><td>Internship - Hr Support</td><td>Eindhoven</td><td>2026-12-09</td></tr>
+<tr><td>Media Ltd</td><td>B2b Marketing Intern</td><td>Amsterdam</td><td>2026-12-09</td></tr>
+<tr><td>Sanofi UK</td><td>Business Transformation Intern</td><td>Amsterdam</td><td>2026-12-09</td></tr>
+<tr><td>DSV Panalpina AS</td><td>Monteur Facility & Technische Dienst</td><td>Venlo</td><td>2026-12-09</td></tr>
 </table>

@@ -1,7 +1,43 @@
 {
- "asOf": "2026-12-08",
- "count": 320,
+ "asOf": "2026-12-09",
+ "count": 322,
  "jobs": {
+  "80d06971c4962cf61a2dbffd4ebd5329": {
+   "id": "80d06971c4962cf61a2dbffd4ebd5329",
+   "company": "Koninklijke Philips",
+   "role": "Internship: Ai Agents For Systems Quality Engineering",
+   "location": "Eindhoven"
+  },
+  "2a06589a883aba8b00a1c9de7cfe671f": {
+   "id": "2a06589a883aba8b00a1c9de7cfe671f",
+   "company": "Bynder",
+   "role": "Customer Onboarding Intern",
+   "location": "Amsterdam"
+  },
+  "db6501e76407459b35e2ef7736298c44": {
+   "id": "db6501e76407459b35e2ef7736298c44",
+   "company": "HSBC",
+   "role": "Internship Program - Trade Finance",
+   "location": "Amsterdam"
+  },
+  "e8e06b0d40164ec57365cf579fd03931": {
+   "id": "e8e06b0d40164ec57365cf579fd03931",
+   "company": "MSD",
+   "role": "Intern - Bsc Or Msc Chemistry/ Chemical Engineering/ Biomedical Sciences/ Life Sciences- Pharmaceutical Technology Solutions",
+   "location": "North Brabant"
+  },
+  "53cd81bae49c3135266e9fdf0040a8e3": {
+   "id": "53cd81bae49c3135266e9fdf0040a8e3",
+   "company": "Twenty Seven Amsterdam B.V",
+   "role": "Stagiair(e) Butler",
+   "location": "Amsterdam"
+  },
+  "a0050a83cb93731abbbea2e31d9d82ce": {
+   "id": "a0050a83cb93731abbbea2e31d9d82ce",
+   "company": "Twenty Seven Amsterdam B.V",
+   "role": "Stagiair(e) Reserveringen",
+   "location": "Amsterdam"
+  },
   "525a598b5fe6f6b7909ccdf43794d6c4": {
    "id": "525a598b5fe6f6b7909ccdf43794d6c4",
    "company": "Philips Healthcare",
@@ -19,6 +55,12 @@
    "company": "NEM Energy B.V.",
    "role": "Marketing Intern",
    "location": "Zoeterwoude +1"
+  },
+  "6c05930f9b0828e32c521c9e3341826e": {
+   "id": "6c05930f9b0828e32c521c9e3341826e",
+   "company": "Danone",
+   "role": "Internship: Global Marketing Innovation - Aptamil",
+   "location": "Hoofddorp +1"
   },
   "a6ddac8ec8e86123bd809ff3de9e15ac": {
    "id": "a6ddac8ec8e86123bd809ff3de9e15ac",
@@ -266,18 +308,6 @@
    "role": "ESG Management Intern",
    "location": "Amsterdam"
   },
-  "81b49477911f4d0a952562c47b436e7f": {
-   "id": "81b49477911f4d0a952562c47b436e7f",
-   "company": "Twenty Seven Amsterdam B.V",
-   "role": "Stagiair(e) Butler",
-   "location": "Amsterdam"
-  },
-  "b0c4a21d49926b103619cad14ca7112f": {
-   "id": "b0c4a21d49926b103619cad14ca7112f",
-   "company": "Twenty Seven Amsterdam B.V",
-   "role": "Stagiair(e) Reserveringen",
-   "location": "Amsterdam"
-  },
   "297e79ebdf264ec1874ed7155b1dfe5b": {
    "id": "297e79ebdf264ec1874ed7155b1dfe5b",
    "company": "Hotelschool The Hague",
@@ -451,36 +481,6 @@
    "company": "NN Group",
    "role": "Hbo Meewerkstage Nn Pensioen",
    "location": "The Hague +1"
-  },
-  "e2851715f0ffccffdcc4cbff34155136": {
-   "id": "e2851715f0ffccffdcc4cbff34155136",
-   "company": "NN Group",
-   "role": "Hbo Meewerkstage Klantteam Individueel Pensioen",
-   "location": "Rotterdam +1"
-  },
-  "9a3b9a9fcf03afd57e068c2da4e407ea": {
-   "id": "9a3b9a9fcf03afd57e068c2da4e407ea",
-   "company": "VANDERLANDE INDUSTRIES",
-   "role": "Internship: Ict Service Centre Support Engineer",
-   "location": "S Hertogenbosch"
-  },
-  "7c9e1b8f3d7f3ba857cf1ece92bdcfed": {
-   "id": "7c9e1b8f3d7f3ba857cf1ece92bdcfed",
-   "company": "GXO Logistics",
-   "role": "Internship - Hr Support",
-   "location": "Eindhoven"
-  },
-  "417e89b6495a87bd1444edaecb8b61bb": {
-   "id": "417e89b6495a87bd1444edaecb8b61bb",
-   "company": "Media Ltd",
-   "role": "B2b Marketing Intern",
-   "location": "Amsterdam"
-  },
-  "950ed7f3c4d747f7dbac0cae7c062226": {
-   "id": "950ed7f3c4d747f7dbac0cae7c062226",
-   "company": "Sanofi UK",
-   "role": "Business Transformation Intern",
-   "location": "Amsterdam"
   },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
@@ -847,6 +847,12 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "3fff91fc6da2cf27c9f4d999e058692b": {
+   "id": "3fff91fc6da2cf27c9f4d999e058692b",
+   "company": "International Flavors & Fragrances Inc. (IFF)",
+   "role": "Facility Medewerker",
+   "location": "Alphen Aan Den Rijn"
   },
   "2d1e09a3b45be7faef995f811ae87e59": {
    "id": "2d1e09a3b45be7faef995f811ae87e59",
@@ -1322,12 +1328,6 @@
    "role": "Maintenance Mechanic",
    "location": "Venlo"
   },
-  "536baa72cb3fdb6425022c9db6dbba23": {
-   "id": "536baa72cb3fdb6425022c9db6dbba23",
-   "company": "DSV Panalpina AS",
-   "role": "Monteur Facility & Technische Dienst",
-   "location": "Venlo"
-  },
   "d75cc72fdc88a68e8cb39566dee65efc": {
    "id": "d75cc72fdc88a68e8cb39566dee65efc",
    "company": "Skechers",
@@ -1747,6 +1747,18 @@
    "company": "Capri",
    "role": "Part Time Sales Associate 8h",
    "location": "Amsterdam"
+  },
+  "b28e90bc942d0069ae63a2e6cc2ae0f0": {
+   "id": "b28e90bc942d0069ae63a2e6cc2ae0f0",
+   "company": "Nestlé",
+   "role": "Logistiek Administratief Medewerker",
+   "location": "Almere +1"
+  },
+  "4e550b0178d904aef41c4e927705c034": {
+   "id": "4e550b0178d904aef41c4e927705c034",
+   "company": "Heineken International BV",
+   "role": "Warehouse Administrative Assistant",
+   "location": "Kilinto"
   },
   "8139f2f03e752fb5b8e4e60112769981": {
    "id": "8139f2f03e752fb5b8e4e60112769981",
