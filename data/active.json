@@ -1,7 +1,37 @@
 {
- "asOf": "2026-12-09",
- "count": 322,
+ "asOf": "2026-12-10",
+ "count": 325,
  "jobs": {
+  "96744d67c00e2ec09b45485b11292949": {
+   "id": "96744d67c00e2ec09b45485b11292949",
+   "company": "Arcadis",
+   "role": "Internship - Ai Afstudeerstage",
+   "location": "Arnhem"
+  },
+  "d3662f5aca55e231d11daf4e36008aea": {
+   "id": "d3662f5aca55e231d11daf4e36008aea",
+   "company": "Koninklijke Philips",
+   "role": "Internship - People Function Pd",
+   "location": "Eindhoven"
+  },
+  "2aff6cda566ff26c29e7b49ff856c976": {
+   "id": "2aff6cda566ff26c29e7b49ff856c976",
+   "company": "Keune Australia",
+   "role": "Marketing Campaign & Communications Intern",
+   "location": "Amersfoort"
+  },
+  "b4af2b966ad12114ac0b0188945f4e99": {
+   "id": "b4af2b966ad12114ac0b0188945f4e99",
+   "company": "armaokchapter.com",
+   "role": "Internship - Ing Financial Markets",
+   "location": "Amsterdam"
+  },
+  "5f73d9f8631a0328b9f7a51b72b5f2d0": {
+   "id": "5f73d9f8631a0328b9f7a51b72b5f2d0",
+   "company": "Microsoft",
+   "role": "Critical Environment Technician Intern",
+   "location": "Middenmeer"
+  },
   "80d06971c4962cf61a2dbffd4ebd5329": {
    "id": "80d06971c4962cf61a2dbffd4ebd5329",
    "company": "Koninklijke Philips",
@@ -242,12 +272,6 @@
    "role": "Internship: Data-driven Process Improvement & Process Mining In Finance (non-thesis)",
    "location": "Eindhoven"
   },
-  "5f73d9f8631a0328b9f7a51b72b5f2d0": {
-   "id": "5f73d9f8631a0328b9f7a51b72b5f2d0",
-   "company": "Microsoft",
-   "role": "Critical Environment Technician Intern",
-   "location": "Middenmeer"
-  },
   "4129e7bdc6c20494178b7eb0184508a0": {
    "id": "4129e7bdc6c20494178b7eb0184508a0",
    "company": "Anna + Nina",
@@ -457,30 +481,6 @@
    "company": "Coty Inc",
    "role": "Procurement Intern",
    "location": "Amsterdam"
-  },
-  "39967b9f5d7f465a08af326f306f3a6c": {
-   "id": "39967b9f5d7f465a08af326f306f3a6c",
-   "company": "Coty Inc",
-   "role": "Marketing Intern",
-   "location": "Amsterdam"
-  },
-  "473cb74afab5c14df3ddf9500c6b73f0": {
-   "id": "473cb74afab5c14df3ddf9500c6b73f0",
-   "company": "Nestlé",
-   "role": "Intern Demand & Supply Planning - Operations",
-   "location": "Amstelveen"
-  },
-  "d5e7e13a5438646e228c33a82f43de12": {
-   "id": "d5e7e13a5438646e228c33a82f43de12",
-   "company": "Signify",
-   "role": "Intern Growwise Horticulture",
-   "location": "Eindhoven"
-  },
-  "d3c0890049aeda3972ab7ee98b2d7f62": {
-   "id": "d3c0890049aeda3972ab7ee98b2d7f62",
-   "company": "NN Group",
-   "role": "Hbo Meewerkstage Nn Pensioen",
-   "location": "The Hague +1"
   },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
@@ -836,23 +836,35 @@
    "role": "Investment Banking Interninternshipamsterdam, Zuidas",
    "location": "Amsterdam"
   },
-  "d7efd10a4c816742101b408d34ef93c4": {
-   "id": "d7efd10a4c816742101b408d34ef93c4",
-   "company": "Accenture Australia",
-   "role": "Mgmt Consulting - Commerce Advisory",
-   "location": "Amsterdam"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
   },
+  "0d986fe5f584083bf4927f1dea88f297": {
+   "id": "0d986fe5f584083bf4927f1dea88f297",
+   "company": "DePuy Synthes (Johnson & Johnson)",
+   "role": "Maintenance Technician",
+   "location": "Alphen Aan Den Rijn"
+  },
   "3fff91fc6da2cf27c9f4d999e058692b": {
    "id": "3fff91fc6da2cf27c9f4d999e058692b",
    "company": "International Flavors & Fragrances Inc. (IFF)",
    "role": "Facility Medewerker",
    "location": "Alphen Aan Den Rijn"
+  },
+  "98194b6b4cc52faebe903d1a9c7b420b": {
+   "id": "98194b6b4cc52faebe903d1a9c7b420b",
+   "company": "Eurofins Scientific",
+   "role": "Technisch Onderhoudsmedewerker",
+   "location": "Amersfoort +1"
+  },
+  "06fff57f593bbd304842cc99babb323f": {
+   "id": "06fff57f593bbd304842cc99babb323f",
+   "company": "Controlant hf",
+   "role": "Service Center Technician",
+   "location": "Amsterdam"
   },
   "2d1e09a3b45be7faef995f811ae87e59": {
    "id": "2d1e09a3b45be7faef995f811ae87e59",
@@ -1310,23 +1322,23 @@
    "role": "Reparatie & Servicemedewerker Elektronica Barendrecht",
    "location": "Alphen Aan Den Rijn"
   },
-  "7c36d98dbc8907e835529a84b4aeaa8b": {
-   "id": "7c36d98dbc8907e835529a84b4aeaa8b",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Reparatie & Servicemedewerker Elektronica Rotterdam The Corner",
-   "location": "Alphen Aan Den Rijn"
+  "9fc1a797e0cf8e6776e6bb5199919203": {
+   "id": "9fc1a797e0cf8e6776e6bb5199919203",
+   "company": "Ralph Lauren",
+   "role": "Sales Associate - 32h - Dbk Amsterdam",
+   "location": "Amsterdam"
   },
-  "f5af82d31aeba96e194e1c29d20e9627": {
-   "id": "f5af82d31aeba96e194e1c29d20e9627",
-   "company": "Johnson & Johnson UK",
-   "role": "Utility Operator (shifts, 24/7)",
-   "location": "Alphen Aan Den Rijn"
+  "1ea3d2cdb9e79f5f39c6ffc1f88b2cb7": {
+   "id": "1ea3d2cdb9e79f5f39c6ffc1f88b2cb7",
+   "company": "Vuori",
+   "role": "Retail Sales Associate, Part Time (amsterdam, 24 Hrs Per Week)",
+   "location": "Amsterdam"
   },
-  "b1b745df8899ebcd6ba0b9e447253aac": {
-   "id": "b1b745df8899ebcd6ba0b9e447253aac",
-   "company": "Michael Kors",
-   "role": "Maintenance Mechanic",
-   "location": "Venlo"
+  "fbb26451fd9aeff36ded52fe2c5d8446": {
+   "id": "fbb26451fd9aeff36ded52fe2c5d8446",
+   "company": "Vuori",
+   "role": "Retail Sales Associate, Part Time (amsterdam, 16 Hrs Per Week)",
+   "location": "Amsterdam"
   },
   "d75cc72fdc88a68e8cb39566dee65efc": {
    "id": "d75cc72fdc88a68e8cb39566dee65efc",
@@ -1747,6 +1759,12 @@
    "company": "Capri",
    "role": "Part Time Sales Associate 8h",
    "location": "Amsterdam"
+  },
+  "a845f3c07e9e40c4922069ac21174d9f": {
+   "id": "a845f3c07e9e40c4922069ac21174d9f",
+   "company": "Konnekt",
+   "role": "EMA Administrative Assistant - Interim Support (Talent Pool)",
+   "location": "Netherlands"
   },
   "b28e90bc942d0069ae63a2e6cc2ae0f0": {
    "id": "b28e90bc942d0069ae63a2e6cc2ae0f0",

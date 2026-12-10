@@ -2805,4 +2805,12 @@
 <tr><td>Media Ltd</td><td>B2b Marketing Intern</td><td>Amsterdam</td><td>2026-12-09</td></tr>
 <tr><td>Sanofi UK</td><td>Business Transformation Intern</td><td>Amsterdam</td><td>2026-12-09</td></tr>
 <tr><td>DSV Panalpina AS</td><td>Monteur Facility & Technische Dienst</td><td>Venlo</td><td>2026-12-09</td></tr>
+<tr><td>Coty Inc</td><td>Marketing Intern</td><td>Amsterdam</td><td>2026-12-10</td></tr>
+<tr><td>Nestlé</td><td>Intern Demand & Supply Planning - Operations</td><td>Amstelveen</td><td>2026-12-10</td></tr>
+<tr><td>Signify</td><td>Intern Growwise Horticulture</td><td>Eindhoven</td><td>2026-12-10</td></tr>
+<tr><td>NN Group</td><td>Hbo Meewerkstage Nn Pensioen</td><td>The Hague +1</td><td>2026-12-10</td></tr>
+<tr><td>Accenture Australia</td><td>Mgmt Consulting - Commerce Advisory</td><td>Amsterdam</td><td>2026-12-10</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Reparatie & Servicemedewerker Elektronica Rotterdam The Corner</td><td>Alphen Aan Den Rijn</td><td>2026-12-10</td></tr>
+<tr><td>Johnson & Johnson UK</td><td>Utility Operator (shifts, 24/7)</td><td>Alphen Aan Den Rijn</td><td>2026-12-10</td></tr>
+<tr><td>Michael Kors</td><td>Maintenance Mechanic</td><td>Venlo</td><td>2026-12-10</td></tr>
 </table>
