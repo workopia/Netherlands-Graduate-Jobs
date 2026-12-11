@@ -2813,4 +2813,23 @@
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Reparatie & Servicemedewerker Elektronica Rotterdam The Corner</td><td>Alphen Aan Den Rijn</td><td>2026-12-10</td></tr>
 <tr><td>Johnson & Johnson UK</td><td>Utility Operator (shifts, 24/7)</td><td>Alphen Aan Den Rijn</td><td>2026-12-10</td></tr>
 <tr><td>Michael Kors</td><td>Maintenance Mechanic</td><td>Venlo</td><td>2026-12-10</td></tr>
+<tr><td>Ryan Specialty</td><td>Intern</td><td>Amsterdam</td><td>2026-12-11</td></tr>
+<tr><td>Philips Healthcare</td><td>Internship: Sports Analytics From 3d Video (master)</td><td>Eindhoven</td><td>2026-12-11</td></tr>
+<tr><td>PSV Eindhoven</td><td>Stage Psv Soccer School</td><td>Eindhoven</td><td>2026-12-11</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Internship Customer Care Marketplace</td><td>Rotterdam +1</td><td>2026-12-11</td></tr>
+<tr><td>Avery Dennison Corp</td><td>Internship: Chemical/polymer Engineering</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
+<tr><td>Avery Dennison</td><td>Internship: Chemical/polymer Engineering</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
+<tr><td>Caldic B.V</td><td>Pricing Intern</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
+<tr><td>Vistaprint</td><td>Supply Chain Data Analytics Internship - Venlo, Netherlands</td><td>Venlo +1</td><td>2026-12-11</td></tr>
+<tr><td>Vistaprint</td><td>Quality Internship - Venlo, Netherlands</td><td>Venlo +1</td><td>2026-12-11</td></tr>
+<tr><td>Vistaprint</td><td>Manufacturing Scrap & Reprint Reduction Internship / Venlo, Netherlands</td><td>Venlo</td><td>2026-12-11</td></tr>
+<tr><td>Coty Inc</td><td>Marketing Prestige Intern - Skincare &amp; Kylie</td><td>Amsterdam</td><td>2026-12-11</td></tr>
+<tr><td>Coty Inc</td><td>Procurement Intern</td><td>Amsterdam</td><td>2026-12-11</td></tr>
+<tr><td>GEA</td><td>Field Service Engineer</td><td>De Rijp</td><td>2026-12-11</td></tr>
+<tr><td>OTIS</td><td>Reparatiemonteur Liften</td><td>Utrecht</td><td>2026-12-11</td></tr>
+<tr><td>BESIX Watpac</td><td>Onderhoudsmonteur/machinemonteur</td><td>Venlo</td><td>2026-12-11</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Reparatie Specialist The Wall</td><td>Utrecht</td><td>2026-12-11</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Reparatie & Servicemedewerker Elektronica Barendrecht</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
+<tr><td>JYSK</td><td>Verkoopmedewerker Met Ambitie</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Den Haag (vakantiehulp)</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
 </table>

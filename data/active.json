@@ -1,12 +1,72 @@
 {
- "asOf": "2026-12-10",
- "count": 325,
+ "asOf": "2026-12-11",
+ "count": 328,
  "jobs": {
+  "e3e7c79c44a47311194d4c8faf37363c": {
+   "id": "e3e7c79c44a47311194d4c8faf37363c",
+   "company": "Arcadis",
+   "role": "Internship - Stagiair Oppervlaktewater Modellering",
+   "location": "Arnhem"
+  },
+  "7ba0e6e128ae25cf609296ddbf9ac6a2": {
+   "id": "7ba0e6e128ae25cf609296ddbf9ac6a2",
+   "company": "PPD (Thermo Fisher)",
+   "role": "Service Automation Intern",
+   "location": "Eindhoven +1"
+  },
+  "0455da8436e71f888d601e67bd0d10f9": {
+   "id": "0455da8436e71f888d601e67bd0d10f9",
+   "company": "Airi Quideer",
+   "role": "Intern Hr",
+   "location": "Lelystad +1"
+  },
+  "72c1e6308204e14c629cd1631365a752": {
+   "id": "72c1e6308204e14c629cd1631365a752",
+   "company": "adidas AG",
+   "role": "Intern - Global Ecom Trading",
+   "location": "Amsterdam"
+  },
+  "58a17a64dba8a6a370be5b15f3cdc5c1": {
+   "id": "58a17a64dba8a6a370be5b15f3cdc5c1",
+   "company": "VANDERLANDE INDUSTRIES",
+   "role": "Internship: Building The Future Of Work With Low-code Ai Skills For Vanderlande",
+   "location": "S Hertogenbosch"
+  },
+  "d181268d4a10e4bc908f86b6f48cd7a2": {
+   "id": "d181268d4a10e4bc908f86b6f48cd7a2",
+   "company": "NXP Semiconductors",
+   "role": "Internship - Heatsink Application On Advanced Ic Packages",
+   "location": "Arnhem"
+  },
+  "2ddc8f7cb8afe840caac3fb48f02b57f": {
+   "id": "2ddc8f7cb8afe840caac3fb48f02b57f",
+   "company": "NXP Semiconductors",
+   "role": "Intern",
+   "location": "Eindhoven"
+  },
+  "bac576ca68f956356e3fa84bc3f151af": {
+   "id": "bac576ca68f956356e3fa84bc3f151af",
+   "company": "Butternut Box",
+   "role": "Influencer Marketing Intern",
+   "location": "Amsterdam"
+  },
   "96744d67c00e2ec09b45485b11292949": {
    "id": "96744d67c00e2ec09b45485b11292949",
    "company": "Arcadis",
    "role": "Internship - Ai Afstudeerstage",
    "location": "Arnhem"
+  },
+  "edd222f2e2c24fb643f30687830a5852": {
+   "id": "edd222f2e2c24fb643f30687830a5852",
+   "company": "Avery Dennison Corp",
+   "role": "Internship: Product Management & Marketing Operations",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "3f93b44164ed07c589afa8cb9869183a": {
+   "id": "3f93b44164ed07c589afa8cb9869183a",
+   "company": "Avery Dennison",
+   "role": "Internship: Product Management & Marketing Operations",
+   "location": "Alphen Aan Den Rijn"
   },
   "d3662f5aca55e231d11daf4e36008aea": {
    "id": "d3662f5aca55e231d11daf4e36008aea",
@@ -19,6 +79,18 @@
    "company": "Keune Australia",
    "role": "Marketing Campaign & Communications Intern",
    "location": "Amersfoort"
+  },
+  "e4092b09f77b4d078f652c18352c8f37": {
+   "id": "e4092b09f77b4d078f652c18352c8f37",
+   "company": "Danone",
+   "role": "Internship: Brand Management Hipro",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "0e3642998f6786fd36ee694587e6efc3": {
+   "id": "0e3642998f6786fd36ee694587e6efc3",
+   "company": "Danone",
+   "role": "Internship (finance): Eu Logistics Finance Intern",
+   "location": "Hoofddorp +1"
   },
   "b4af2b966ad12114ac0b0188945f4e99": {
    "id": "b4af2b966ad12114ac0b0188945f4e99",
@@ -410,78 +482,6 @@
    "role": "General Management Intern",
    "location": "Amsterdam"
   },
-  "e3dab55561d0e19297f94794e7a584f1": {
-   "id": "e3dab55561d0e19297f94794e7a584f1",
-   "company": "Ryan Specialty",
-   "role": "Intern",
-   "location": "Amsterdam"
-  },
-  "8590aba4066f3597ed1c2c6b36ebd2d0": {
-   "id": "8590aba4066f3597ed1c2c6b36ebd2d0",
-   "company": "Philips Healthcare",
-   "role": "Internship: Sports Analytics From 3d Video (master)",
-   "location": "Eindhoven"
-  },
-  "7222c92ba6ce6024f4aeedfc382e2768": {
-   "id": "7222c92ba6ce6024f4aeedfc382e2768",
-   "company": "PSV Eindhoven",
-   "role": "Stage Psv Soccer School",
-   "location": "Eindhoven"
-  },
-  "e08b3beecce448ea109a11f7a3d59cda": {
-   "id": "e08b3beecce448ea109a11f7a3d59cda",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Internship Customer Care Marketplace",
-   "location": "Rotterdam +1"
-  },
-  "b2afc69f877997f368a512aedefbd79a": {
-   "id": "b2afc69f877997f368a512aedefbd79a",
-   "company": "Avery Dennison Corp",
-   "role": "Internship: Chemical/polymer Engineering",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "b5812c43595843f7c653cdec1b886645": {
-   "id": "b5812c43595843f7c653cdec1b886645",
-   "company": "Avery Dennison",
-   "role": "Internship: Chemical/polymer Engineering",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "566befe1f901aba6ff0731a1c6db8592": {
-   "id": "566befe1f901aba6ff0731a1c6db8592",
-   "company": "Caldic B.V",
-   "role": "Pricing Intern",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "5a6003486ee44da87c52804def8d873f": {
-   "id": "5a6003486ee44da87c52804def8d873f",
-   "company": "Vistaprint",
-   "role": "Supply Chain Data Analytics Internship - Venlo, Netherlands",
-   "location": "Venlo +1"
-  },
-  "da8ce5f55a9e1560ffb104e0c8223bad": {
-   "id": "da8ce5f55a9e1560ffb104e0c8223bad",
-   "company": "Vistaprint",
-   "role": "Quality Internship - Venlo, Netherlands",
-   "location": "Venlo +1"
-  },
-  "c7f258ad9651f3af0d38d1c081082bc3": {
-   "id": "c7f258ad9651f3af0d38d1c081082bc3",
-   "company": "Vistaprint",
-   "role": "Manufacturing Scrap & Reprint Reduction Internship / Venlo, Netherlands",
-   "location": "Venlo"
-  },
-  "7b83f7bdf5a0eadc20e25faf76355708": {
-   "id": "7b83f7bdf5a0eadc20e25faf76355708",
-   "company": "Coty Inc",
-   "role": "Marketing Prestige Intern - Skincare &amp; Kylie",
-   "location": "Amsterdam"
-  },
-  "87d59a9b57e8d81e9daad755719a99b1": {
-   "id": "87d59a9b57e8d81e9daad755719a99b1",
-   "company": "Coty Inc",
-   "role": "Procurement Intern",
-   "location": "Amsterdam"
-  },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
    "company": "Booking Holdings",
@@ -716,6 +716,18 @@
    "role": "Business Consulting Traineeship",
    "location": "Randstad"
   },
+  "d67d35210a88d30a2b0ce8b3b8edd8ae": {
+   "id": "d67d35210a88d30a2b0ce8b3b8edd8ae",
+   "company": "MOBS Lab",
+   "role": "Assoc. Spclst, Business Consulting",
+   "location": "North Brabant +1"
+  },
+  "2787fac7b8eb4bdb2d326bcad659aad6": {
+   "id": "2787fac7b8eb4bdb2d326bcad659aad6",
+   "company": "ING",
+   "role": "Customer Journey Expert – Business Insurance",
+   "location": "Acanthus"
+  },
   "2b7cd0ecbd399b7a64eaf48409b7b974": {
    "id": "2b7cd0ecbd399b7a64eaf48409b7b974",
    "company": "Morgana Nederland B.V",
@@ -841,6 +853,36 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "3777eeba9392c190469bc4953d633046": {
+   "id": "3777eeba9392c190469bc4953d633046",
+   "company": "Yunex Traffic",
+   "role": "Maintenance Engineer",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "2a66667d85cc7a6c8461aecc35730920": {
+   "id": "2a66667d85cc7a6c8461aecc35730920",
+   "company": "Yunex Traffic",
+   "role": "Service Technician Infra",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "d82b4e44760bfa7fead6324c2925317e": {
+   "id": "d82b4e44760bfa7fead6324c2925317e",
+   "company": "Yunex Traffic",
+   "role": "Service Engineer",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "881fe113735e6ccd7c0bec4e167cb30b": {
+   "id": "881fe113735e6ccd7c0bec4e167cb30b",
+   "company": "Rovensa - Well Balanced Agriculture",
+   "role": "Tecnico De Mantenimiento - Planta San Nicolas, Mx.",
+   "location": "San NicoláS De Los Garza"
+  },
+  "729c6d6356f18dd59e1750d4a17097fb": {
+   "id": "729c6d6356f18dd59e1750d4a17097fb",
+   "company": "GEA",
+   "role": "Field Service Engineer",
+   "location": "Numansdorp"
   },
   "0d986fe5f584083bf4927f1dea88f297": {
    "id": "0d986fe5f584083bf4927f1dea88f297",
@@ -1256,12 +1298,6 @@
    "role": "Reparatie & Servicemedewerker Elektronica Amsterdam West",
    "location": "Amsterdam"
   },
-  "7ecdf7b8c8a1d5b0baba3fb0982fd61f": {
-   "id": "7ecdf7b8c8a1d5b0baba3fb0982fd61f",
-   "company": "GEA",
-   "role": "Field Service Engineer",
-   "location": "De Rijp"
-  },
   "146661a105c0dc2966c8decc0d962ef9": {
    "id": "146661a105c0dc2966c8decc0d962ef9",
    "company": "Heineken International BV",
@@ -1298,28 +1334,22 @@
    "role": "Maintenance Specialist (mfd)",
    "location": "Netherlands"
   },
-  "7a5b7c7885abe652325e86561632817d": {
-   "id": "7a5b7c7885abe652325e86561632817d",
-   "company": "OTIS",
-   "role": "Reparatiemonteur Liften",
-   "location": "Utrecht"
+  "a764a2ad3d74051af0719b4ec11cb273": {
+   "id": "a764a2ad3d74051af0719b4ec11cb273",
+   "company": "JYSK",
+   "role": "Verkoopmedewerker Met Ambitie",
+   "location": "Amsterdam"
   },
-  "d10c88706008401d2797dcfaec7eaf82": {
-   "id": "d10c88706008401d2797dcfaec7eaf82",
-   "company": "BESIX Watpac",
-   "role": "Onderhoudsmonteur/machinemonteur",
-   "location": "Venlo"
+  "bf51aa5f3f8c287dddf29a2e09063ffa": {
+   "id": "bf51aa5f3f8c287dddf29a2e09063ffa",
+   "company": "H&M",
+   "role": "Verkoopmedewerker - Den Haag (vakantiehulp)",
+   "location": "Alphen Aan Den Rijn"
   },
-  "b948e286be15f409f1c45cff1a91257c": {
-   "id": "b948e286be15f409f1c45cff1a91257c",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Reparatie Specialist The Wall",
-   "location": "Utrecht"
-  },
-  "e5411a8eae8bde058b170175ff8ae74c": {
-   "id": "e5411a8eae8bde058b170175ff8ae74c",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Reparatie & Servicemedewerker Elektronica Barendrecht",
+  "d869d7ecb6726e01b4cb63137ffbc6c7": {
+   "id": "d869d7ecb6726e01b4cb63137ffbc6c7",
+   "company": "Free People (URBN)",
+   "role": "Urban Outfitters Sales Associate - Den Haag Vlamingstraat, Nl",
    "location": "Alphen Aan Den Rijn"
   },
   "9fc1a797e0cf8e6776e6bb5199919203": {
@@ -1362,12 +1392,6 @@
    "id": "c1e703f727499eee56017c8d55d48936",
    "company": "H&M",
    "role": "Verkoopmedewerker – Schiedam (weekend/bijbaan)",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "121ff6e121a8eb6bbbe77ddabffa083e": {
-   "id": "121ff6e121a8eb6bbbe77ddabffa083e",
-   "company": "JYSK",
-   "role": "Verkoopmedewerker Met Ambitie",
    "location": "Alphen Aan Den Rijn"
   },
   "fb01aff99faf19686a5435b757e82c2d": {
@@ -1465,12 +1489,6 @@
    "company": "Levi Strauss & Co.",
    "role": "Sales Stylist 16h",
    "location": "Amsterdam"
-  },
-  "1353f52b46aff32756047b3cb8a92ea5": {
-   "id": "1353f52b46aff32756047b3cb8a92ea5",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Den Haag (vakantiehulp)",
-   "location": "Alphen Aan Den Rijn"
   },
   "d889d14357ce714612493787e39e25ba": {
    "id": "d889d14357ce714612493787e39e25ba",
