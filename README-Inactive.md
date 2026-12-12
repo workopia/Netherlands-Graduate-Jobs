@@ -2832,4 +2832,19 @@
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Reparatie & Servicemedewerker Elektronica Barendrecht</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
 <tr><td>JYSK</td><td>Verkoopmedewerker Met Ambitie</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
 <tr><td>H&M</td><td>Verkoopmedewerker - Den Haag (vakantiehulp)</td><td>Alphen Aan Den Rijn</td><td>2026-12-11</td></tr>
+<tr><td>Accor</td><td>ESG Management Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>Hotelschool The Hague</td><td>Content Marketing &amp; Communications Intern</td><td>The Hague +1</td><td>2026-12-12</td></tr>
+<tr><td>Richemont</td><td>Security & Hse Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Store Design Planning & Visual Merchandising Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>Richemont Australia Pty Ltd</td><td>Client Engagement Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>KRAFT HEINZ</td><td>Analytical Labs Intern</td><td>Arnhem</td><td>2026-12-12</td></tr>
+<tr><td>Bentley Systems</td><td>Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>Irdeto</td><td>Procurement Transformation, Digital Enablement Intern</td><td>Hoofddorp +1</td><td>2026-12-12</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Internship - Financial Crime Compliance Specialist - Fcc Wb Nl Escalations</td><td>Acanthus</td><td>2026-12-12</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>Front Office Intern (m/f/nb)</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>Mama Shelter</td><td>Front Office Intern (M/F/NB)</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>Stichting Kwadraad</td><td>Stagiair(e) Pedagoog & Groepswerk Jeugd - Hbo - (24 Uur) - Gouda</td><td>Alphen Aan Den Rijn</td><td>2026-12-12</td></tr>
+<tr><td>Sofitel Sydney Wentworth</td><td>General Management Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>Accor</td><td>General Management Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>Oaklins International Inc</td><td>Investment Banking Interninternshipamsterdam, Zuidas</td><td>Amsterdam</td><td>2026-12-12</td></tr>
 </table>

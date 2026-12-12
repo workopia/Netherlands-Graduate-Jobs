@@ -1,7 +1,73 @@
 {
- "asOf": "2026-12-11",
- "count": 328,
+ "asOf": "2026-12-12",
+ "count": 327,
  "jobs": {
+  "50ee745bcf312257d99df6ec58211dbc": {
+   "id": "50ee745bcf312257d99df6ec58211dbc",
+   "company": "MediamarktSaturn",
+   "role": "Internship Controlling",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "24f3ca977485e8bc4f8362d4b3855ba2": {
+   "id": "24f3ca977485e8bc4f8362d4b3855ba2",
+   "company": "Royal Agrifirm Group",
+   "role": "Stage Mest En Mineralen Oss",
+   "location": "Oss +1"
+  },
+  "28abcc02f2a74c31459f89815bfa9e9c": {
+   "id": "28abcc02f2a74c31459f89815bfa9e9c",
+   "company": "GlobalFoundries",
+   "role": "Intern - Ai Runtime Software",
+   "location": "Eindhoven"
+  },
+  "0c1827db978489d8d14250d6ae719c51": {
+   "id": "0c1827db978489d8d14250d6ae719c51",
+   "company": "itinfinance.nl",
+   "role": "Internship - Innovation - Process Optimisation",
+   "location": "Acanthus"
+  },
+  "025e93f72d9f10ed0768442191d91b1c": {
+   "id": "025e93f72d9f10ed0768442191d91b1c",
+   "company": "Park Hyatt Melbourne",
+   "role": "Sales & Marketing Internship",
+   "location": "Amsterdam +1"
+  },
+  "ab5184ae59b23a12ebab63bfa2e3cbad": {
+   "id": "ab5184ae59b23a12ebab63bfa2e3cbad",
+   "company": "Dow Jones and Company",
+   "role": "Spring 2027 Internship Program - People Team Intern",
+   "location": "Netherlands"
+  },
+  "d3142ec9c38ca5fe6a71d07dfea5f7ab": {
+   "id": "d3142ec9c38ca5fe6a71d07dfea5f7ab",
+   "company": "Dow Jones and Company",
+   "role": "Spring 2027 Internship Program - Client Support Intern",
+   "location": "Netherlands"
+  },
+  "b8e7226827e7e4919e870756c2206912": {
+   "id": "b8e7226827e7e4919e870756c2206912",
+   "company": "Signify",
+   "role": "Service Excellence Intern",
+   "location": "Eindhoven"
+  },
+  "1c851df7977f97138a8120d45396b135": {
+   "id": "1c851df7977f97138a8120d45396b135",
+   "company": "Damen Global Support B.V",
+   "role": "Internship: Solution Developer",
+   "location": "S Hertogenbosch"
+  },
+  "0d76ce1beac830953f22d6301b004231": {
+   "id": "0d76ce1beac830953f22d6301b004231",
+   "company": "Bdrthermeagroup",
+   "role": "Hr Stagiair",
+   "location": "Apeldoorn +1"
+  },
+  "f7de18483fcbc8a4d83eeed3cea9c579": {
+   "id": "f7de18483fcbc8a4d83eeed3cea9c579",
+   "company": "Secrid",
+   "role": "Stagiair Concept Designstagesecrid Hq",
+   "location": "Den Haag"
+  },
   "e3e7c79c44a47311194d4c8faf37363c": {
    "id": "e3e7c79c44a47311194d4c8faf37363c",
    "company": "Arcadis",
@@ -44,11 +110,29 @@
    "role": "Intern",
    "location": "Eindhoven"
   },
+  "8b2218e356cce6fda9b9a88084752c17": {
+   "id": "8b2218e356cce6fda9b9a88084752c17",
+   "company": "DNV",
+   "role": "Finance & Digital Transformation Intern",
+   "location": "Rotterdam +1"
+  },
+  "8a9b08f74231f5114b8693e52bfb4048": {
+   "id": "8a9b08f74231f5114b8693e52bfb4048",
+   "company": "Thermo Fisher Scientific",
+   "role": "Service Automation Intern",
+   "location": "Eindhoven +1"
+  },
   "bac576ca68f956356e3fa84bc3f151af": {
    "id": "bac576ca68f956356e3fa84bc3f151af",
    "company": "Butternut Box",
    "role": "Influencer Marketing Intern",
    "location": "Amsterdam"
+  },
+  "edcd1cec050adecacaca9d98bd004040": {
+   "id": "edcd1cec050adecacaca9d98bd004040",
+   "company": "Publicis Sapient",
+   "role": "Intern Retail Media",
+   "location": "Rijnsburgstraat 9"
   },
   "96744d67c00e2ec09b45485b11292949": {
    "id": "96744d67c00e2ec09b45485b11292949",
@@ -397,90 +481,6 @@
    "company": "Microsoft",
    "role": "Business Program Management INTERN",
    "location": "Noord-Holland +2"
-  },
-  "35d3892f9b471f0ea9441ba573609338": {
-   "id": "35d3892f9b471f0ea9441ba573609338",
-   "company": "Accor",
-   "role": "ESG Management Intern",
-   "location": "Amsterdam"
-  },
-  "297e79ebdf264ec1874ed7155b1dfe5b": {
-   "id": "297e79ebdf264ec1874ed7155b1dfe5b",
-   "company": "Hotelschool The Hague",
-   "role": "Content Marketing &amp; Communications Intern",
-   "location": "The Hague +1"
-  },
-  "a9b4b16c25337395ce33a6aa150a4a2b": {
-   "id": "a9b4b16c25337395ce33a6aa150a4a2b",
-   "company": "Richemont",
-   "role": "Security & Hse Intern",
-   "location": "Amsterdam"
-  },
-  "feb363ad1d7874b0d7cecfa5fcfe4cae": {
-   "id": "feb363ad1d7874b0d7cecfa5fcfe4cae",
-   "company": "Richemont Australia Pty Ltd",
-   "role": "Store Design Planning & Visual Merchandising Intern",
-   "location": "Amsterdam"
-  },
-  "d4b0836b2f3584eea99266ddb033f30b": {
-   "id": "d4b0836b2f3584eea99266ddb033f30b",
-   "company": "Richemont Australia Pty Ltd",
-   "role": "Client Engagement Intern",
-   "location": "Amsterdam"
-  },
-  "7a778d91029a50b04ef90a6c8832248f": {
-   "id": "7a778d91029a50b04ef90a6c8832248f",
-   "company": "KRAFT HEINZ",
-   "role": "Analytical Labs Intern",
-   "location": "Arnhem"
-  },
-  "fbcf9d997c73ea6a9c755da1b370ade0": {
-   "id": "fbcf9d997c73ea6a9c755da1b370ade0",
-   "company": "Bentley Systems",
-   "role": "Intern",
-   "location": "Amsterdam"
-  },
-  "f9f3903d10be4f27625e15c0a3f89f1d": {
-   "id": "f9f3903d10be4f27625e15c0a3f89f1d",
-   "company": "Irdeto",
-   "role": "Procurement Transformation, Digital Enablement Intern",
-   "location": "Hoofddorp +1"
-  },
-  "71dfff6fcc0d02686103f3da8c810243": {
-   "id": "71dfff6fcc0d02686103f3da8c810243",
-   "company": "Valmont Industries, Inc",
-   "role": "Internship - Financial Crime Compliance Specialist - Fcc Wb Nl Escalations",
-   "location": "Acanthus"
-  },
-  "97668e1f3087ed8c14f2c6335f4e7822": {
-   "id": "97668e1f3087ed8c14f2c6335f4e7822",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "Front Office Intern (m/f/nb)",
-   "location": "Amsterdam"
-  },
-  "d8283ec3b0617361f28aeb7bc9ecfd46": {
-   "id": "d8283ec3b0617361f28aeb7bc9ecfd46",
-   "company": "Mama Shelter",
-   "role": "Front Office Intern (M/F/NB)",
-   "location": "Amsterdam"
-  },
-  "1b73e5485b5c5c82669ee3c4d612b8b4": {
-   "id": "1b73e5485b5c5c82669ee3c4d612b8b4",
-   "company": "Stichting Kwadraad",
-   "role": "Stagiair(e) Pedagoog & Groepswerk Jeugd - Hbo - (24 Uur) - Gouda",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "cf0a5fd65b8fc5f55618173d6a186a7c": {
-   "id": "cf0a5fd65b8fc5f55618173d6a186a7c",
-   "company": "Sofitel Sydney Wentworth",
-   "role": "General Management Intern",
-   "location": "Amsterdam"
-  },
-  "c773a312d2335a386eb0dd3ee527ac48": {
-   "id": "c773a312d2335a386eb0dd3ee527ac48",
-   "company": "Accor",
-   "role": "General Management Intern",
-   "location": "Amsterdam"
   },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",
@@ -840,12 +840,6 @@
    "id": "b5ad4572b372a0b97521de7ff0317900",
    "company": "MSX International Ltd",
    "role": "Business Analyst Nissan Nl",
-   "location": "Amsterdam"
-  },
-  "e2eb4fe7e58d2d49a278025f6de6869b": {
-   "id": "e2eb4fe7e58d2d49a278025f6de6869b",
-   "company": "Oaklins International Inc",
-   "role": "Investment Banking Interninternshipamsterdam, Zuidas",
    "location": "Amsterdam"
   },
   "fd9c52cda4bcc15776672b242106ca83": {
