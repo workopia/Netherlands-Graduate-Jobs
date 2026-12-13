@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-12",
+ "asOf": "2026-12-13",
  "count": 327,
  "jobs": {
+  "43721b1a19bfe67253dba4cdfa84fe5e": {
+   "id": "43721b1a19bfe67253dba4cdfa84fe5e",
+   "company": "Signify",
+   "role": "Intern Artificial Intelligence Hue Quality",
+   "location": "Eindhoven +1"
+  },
+  "0dbafb3c6afb6d4c75990c431219f9cd": {
+   "id": "0dbafb3c6afb6d4c75990c431219f9cd",
+   "company": "Dyson",
+   "role": "E-commerce Intern (january Start Date)",
+   "location": "Amsterdam"
+  },
   "50ee745bcf312257d99df6ec58211dbc": {
    "id": "50ee745bcf312257d99df6ec58211dbc",
    "company": "MediamarktSaturn",
@@ -49,6 +61,12 @@
    "company": "Signify",
    "role": "Service Excellence Intern",
    "location": "Eindhoven"
+  },
+  "30441aaa1211ef4a4e1fa09717a48a29": {
+   "id": "30441aaa1211ef4a4e1fa09717a48a29",
+   "company": "Danone",
+   "role": "Microbiology &amp; Fermentation Intern",
+   "location": "Utrecht +1"
   },
   "1c851df7977f97138a8120d45396b135": {
    "id": "1c851df7977f97138a8120d45396b135",
@@ -463,24 +481,6 @@
    "company": "Signify",
    "role": "Marketplace Internship",
    "location": "Eindhoven"
-  },
-  "9b23d474b0931fef1c637b2a7904bf3e": {
-   "id": "9b23d474b0931fef1c637b2a7904bf3e",
-   "company": "VANDERLANDE INDUSTRIES",
-   "role": "Internship: Finance Process Automation & Ai",
-   "location": "S Hertogenbosch"
-  },
-  "c03879090afc6002d1d11f0d1ead165d": {
-   "id": "c03879090afc6002d1d11f0d1ead165d",
-   "company": "Just Eat Takeaway",
-   "role": "Intern O2c Corporate Clients & Collections",
-   "location": "Amsterdam"
-  },
-  "f0be09709d4894a7b4f1d2577f7285cc": {
-   "id": "f0be09709d4894a7b4f1d2577f7285cc",
-   "company": "Microsoft",
-   "role": "Business Program Management INTERN",
-   "location": "Noord-Holland +2"
   },
   "4479df504e4c9731d0edc314bf928813": {
    "id": "4479df504e4c9731d0edc314bf928813",

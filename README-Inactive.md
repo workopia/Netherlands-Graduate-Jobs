@@ -2847,4 +2847,7 @@
 <tr><td>Sofitel Sydney Wentworth</td><td>General Management Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
 <tr><td>Accor</td><td>General Management Intern</td><td>Amsterdam</td><td>2026-12-12</td></tr>
 <tr><td>Oaklins International Inc</td><td>Investment Banking Interninternshipamsterdam, Zuidas</td><td>Amsterdam</td><td>2026-12-12</td></tr>
+<tr><td>VANDERLANDE INDUSTRIES</td><td>Internship: Finance Process Automation & Ai</td><td>S Hertogenbosch</td><td>2026-12-13</td></tr>
+<tr><td>Just Eat Takeaway</td><td>Intern O2c Corporate Clients & Collections</td><td>Amsterdam</td><td>2026-12-13</td></tr>
+<tr><td>Microsoft</td><td>Business Program Management INTERN</td><td>Noord-Holland +2</td><td>2026-12-13</td></tr>
 </table>
