@@ -2850,4 +2850,7 @@
 <tr><td>VANDERLANDE INDUSTRIES</td><td>Internship: Finance Process Automation & Ai</td><td>S Hertogenbosch</td><td>2026-12-13</td></tr>
 <tr><td>Just Eat Takeaway</td><td>Intern O2c Corporate Clients & Collections</td><td>Amsterdam</td><td>2026-12-13</td></tr>
 <tr><td>Microsoft</td><td>Business Program Management INTERN</td><td>Noord-Holland +2</td><td>2026-12-13</td></tr>
+<tr><td>itinfinance.nl</td><td>Internship Financial Institutions Lending</td><td>Amsterdam</td><td>2026-12-14</td></tr>
+<tr><td>MSX International Ltd</td><td>Business Analyst Nissan Nl</td><td>Amsterdam</td><td>2026-12-14</td></tr>
+<tr><td>Capri</td><td>Part Time Sales Associate 8h</td><td>Amsterdam</td><td>2026-12-14</td></tr>
 </table>

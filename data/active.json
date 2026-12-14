@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-13",
- "count": 327,
+ "asOf": "2026-12-14",
+ "count": 324,
  "jobs": {
   "43721b1a19bfe67253dba4cdfa84fe5e": {
    "id": "43721b1a19bfe67253dba4cdfa84fe5e",
@@ -698,12 +698,6 @@
    "role": "Afstudeerstage Digital Enterprise Advisory / Business Consulting Voor Digitale Transformatie",
    "location": "Amsterdam"
   },
-  "73e0e2f53100af75e567189a8c5ff930": {
-   "id": "73e0e2f53100af75e567189a8c5ff930",
-   "company": "itinfinance.nl",
-   "role": "Internship Financial Institutions Lending",
-   "location": "Amsterdam"
-  },
   "bbbb7815b8b491c67e32170205a615fb": {
    "id": "bbbb7815b8b491c67e32170205a615fb",
    "company": "FTI Consulting",
@@ -834,12 +828,6 @@
    "id": "ddd6e7ab7204c343aadc71d2e96f6627",
    "company": "Altman Solon",
    "role": "Business Analyst Tmt (m/f/d)",
-   "location": "Amsterdam"
-  },
-  "b5ad4572b372a0b97521de7ff0317900": {
-   "id": "b5ad4572b372a0b97521de7ff0317900",
-   "company": "MSX International Ltd",
-   "role": "Business Analyst Nissan Nl",
    "location": "Amsterdam"
   },
   "fd9c52cda4bcc15776672b242106ca83": {
@@ -1764,12 +1752,6 @@
    "id": "7ed86536257911236feb51d8344e15a0",
    "company": "Nestle Ltd",
    "role": "Verkoopmedewerker Nespresso Amsterdam",
-   "location": "Amsterdam"
-  },
-  "a0942c9b815ca34fc853d33f62fe42dc": {
-   "id": "a0942c9b815ca34fc853d33f62fe42dc",
-   "company": "Capri",
-   "role": "Part Time Sales Associate 8h",
    "location": "Amsterdam"
   },
   "a845f3c07e9e40c4922069ac21174d9f": {

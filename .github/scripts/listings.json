@@ -9,11 +9,11 @@
   "site_slug": "netherlands",
   "lang": "nl",
   "site_live": false,
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 2587,
-  "generated_at": "2026-12-13T00:09:00.168Z"
+  "country_live_total": 2585,
+  "generated_at": "2026-12-14T00:07:05.881Z"
  },
  "categories": [
   {
@@ -2048,23 +2048,6 @@
   },
   {
    "salary_display": null,
-   "id": "73e0e2f53100af75e567189a8c5ff930",
-   "source": "Workopia",
-   "company_name": "itinfinance.nl",
-   "company_hi_slug": "itinfinance-nl",
-   "title": "Internship Financial Institutions Lending",
-   "location": "Amsterdam",
-   "skills": "Credit analysis, Risk rating",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-14T00:37:04.131Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/73e0e2f53100af75e567189a8c5ff930",
-   "category": "finance",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
    "id": "bbbb7815b8b491c67e32170205a615fb",
    "source": "Workopia",
    "company_name": "FTI Consulting",
@@ -2434,23 +2417,6 @@
    "date_posted": "2026-10-15T06:46:51.000Z",
    "active": true,
    "url": "https://workopia.io/jobs/ddd6e7ab7204c343aadc71d2e96f6627",
-   "category": "finance",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": null,
-   "id": "b5ad4572b372a0b97521de7ff0317900",
-   "source": "Workopia",
-   "company_name": "MSX International Ltd",
-   "company_hi_slug": "msx-international-ltd",
-   "title": "Business Analyst Nissan Nl",
-   "location": "Amsterdam",
-   "skills": "Nederlands en Engels, analytische vaardighed",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-14T09:45:59.581Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/b5ad4572b372a0b97521de7ff0317900",
    "category": "finance",
    "tier": "Entry-level"
   },
@@ -5069,23 +5035,6 @@
    "date_posted": "2026-10-15T21:50:35.495Z",
    "active": true,
    "url": "https://workopia.io/jobs/7ed86536257911236feb51d8344e15a0",
-   "category": "sales",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": "€31,500–36,500",
-   "id": "a0942c9b815ca34fc853d33f62fe42dc",
-   "source": "Workopia",
-   "company_name": "Capri",
-   "company_hi_slug": "capri",
-   "title": "Part Time Sales Associate 8h",
-   "location": "Amsterdam",
-   "skills": "Customer service excel, Retail sales experienc",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-14T04:02:25.507Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/a0942c9b815ca34fc853d33f62fe42dc",
    "category": "sales",
    "tier": "Entry-level"
   },
