@@ -2853,4 +2853,20 @@
 <tr><td>itinfinance.nl</td><td>Internship Financial Institutions Lending</td><td>Amsterdam</td><td>2026-12-14</td></tr>
 <tr><td>MSX International Ltd</td><td>Business Analyst Nissan Nl</td><td>Amsterdam</td><td>2026-12-14</td></tr>
 <tr><td>Capri</td><td>Part Time Sales Associate 8h</td><td>Amsterdam</td><td>2026-12-14</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Service Automation Intern</td><td>Eindhoven +1</td><td>2026-12-15</td></tr>
+<tr><td>Coty Inc</td><td>Information Security And It Compliance Intern</td><td>Amsterdam</td><td>2026-12-15</td></tr>
+<tr><td>Coty Inc</td><td>Marketing Intern Prestige Edm</td><td>Amsterdam</td><td>2026-12-15</td></tr>
+<tr><td>Coty Inc</td><td>Facility Management Intern</td><td>Amsterdam +1</td><td>2026-12-15</td></tr>
+<tr><td>Signify</td><td>Marketplace Internship</td><td>Eindhoven</td><td>2026-12-15</td></tr>
+<tr><td>Booking Holdings</td><td>Junior Software Engineer I - Summer Internship 2027 (amsterdam)</td><td>Amsterdam</td><td>2026-12-15</td></tr>
+<tr><td>Booking</td><td>Data Scientist Ii - Finance Payments</td><td>Amsterdam</td><td>2026-12-15</td></tr>
+<tr><td>Booking Holdings</td><td>Data Scientist Ii - Finance Payments</td><td>Amsterdam</td><td>2026-12-15</td></tr>
+<tr><td>Altman Solon</td><td>Business Analyst Tmt (m/f/d)</td><td>Amsterdam</td><td>2026-12-15</td></tr>
+<tr><td>Canon Production Printing Netherlands B.V</td><td>Maintenance Specialist (mfd)</td><td>Netherlands</td><td>2026-12-15</td></tr>
+<tr><td>Nestle Ltd</td><td>Verkoopmedewerker Nespresso Amstelveen Stadshart</td><td>Amsterdam</td><td>2026-12-15</td></tr>
+<tr><td>Nestle Ltd</td><td>Verkoopmedewerker Nespresso Amsterdam</td><td>Amsterdam</td><td>2026-12-15</td></tr>
+<tr><td>Siemens</td><td>Team Assistant Customer Service</td><td>Alphen Aan Den Rijn</td><td>2026-12-15</td></tr>
+<tr><td>DHL Group</td><td>Sheq Coordinator</td><td>Veenendaal</td><td>2026-12-15</td></tr>
+<tr><td>GenScript USA Inc</td><td>Administrative Assistant</td><td>Alphen Aan Den Rijn</td><td>2026-12-15</td></tr>
+<tr><td>Wolters Kluwer</td><td>Content Coordinator</td><td>Nld</td><td>2026-12-15</td></tr>
 </table>

@@ -1,7 +1,31 @@
 {
- "asOf": "2026-12-14",
- "count": 324,
+ "asOf": "2026-12-15",
+ "count": 316,
  "jobs": {
+  "c26ffb2f52aff77aafb68045f64a6078": {
+   "id": "c26ffb2f52aff77aafb68045f64a6078",
+   "company": "ING",
+   "role": "Internship - Global Capital Markets",
+   "location": "Amsterdam"
+  },
+  "8ef360897270df308abcb85fed06725b": {
+   "id": "8ef360897270df308abcb85fed06725b",
+   "company": "Kraft Heinz",
+   "role": "Process Modelling Intern",
+   "location": "Nijmegen +1"
+  },
+  "6ed5014addb3bcec37bec996ae767c37": {
+   "id": "6ed5014addb3bcec37bec996ae767c37",
+   "company": "TEAM LEWIS",
+   "role": "Pr Intern",
+   "location": "Amsterdam"
+  },
+  "dd2f6af13067c2ad7f6df3e413132a0d": {
+   "id": "dd2f6af13067c2ad7f6df3e413132a0d",
+   "company": "Mars Inc",
+   "role": "Internship - Quality & Food Safety Stagair(e) - Compliance En Verbetering - January 2027",
+   "location": "Oud"
+  },
   "43721b1a19bfe67253dba4cdfa84fe5e": {
    "id": "43721b1a19bfe67253dba4cdfa84fe5e",
    "company": "Signify",
@@ -128,17 +152,17 @@
    "role": "Intern",
    "location": "Eindhoven"
   },
+  "298c2aa6f78905363e1f3988cf43da0d": {
+   "id": "298c2aa6f78905363e1f3988cf43da0d",
+   "company": "Thermo Fisher Scientific",
+   "role": "Service Automation Intern",
+   "location": "Eindhoven"
+  },
   "8b2218e356cce6fda9b9a88084752c17": {
    "id": "8b2218e356cce6fda9b9a88084752c17",
    "company": "DNV",
    "role": "Finance & Digital Transformation Intern",
    "location": "Rotterdam +1"
-  },
-  "8a9b08f74231f5114b8693e52bfb4048": {
-   "id": "8a9b08f74231f5114b8693e52bfb4048",
-   "company": "Thermo Fisher Scientific",
-   "role": "Service Automation Intern",
-   "location": "Eindhoven +1"
   },
   "bac576ca68f956356e3fa84bc3f151af": {
    "id": "bac576ca68f956356e3fa84bc3f151af",
@@ -458,36 +482,6 @@
    "role": "Prestige Marketing Education Intern",
    "location": "Amsterdam"
   },
-  "ad4d5a86e932cb163aa246b97567bb19": {
-   "id": "ad4d5a86e932cb163aa246b97567bb19",
-   "company": "Coty Inc",
-   "role": "Information Security And It Compliance Intern",
-   "location": "Amsterdam"
-  },
-  "d262c7fb59dfc62138316c58835cb535": {
-   "id": "d262c7fb59dfc62138316c58835cb535",
-   "company": "Coty Inc",
-   "role": "Marketing Intern Prestige Edm",
-   "location": "Amsterdam"
-  },
-  "178ebdc6ab3088208395aef127d17b83": {
-   "id": "178ebdc6ab3088208395aef127d17b83",
-   "company": "Coty Inc",
-   "role": "Facility Management Intern",
-   "location": "Amsterdam +1"
-  },
-  "20921a60438a287efd3b64592ef3ae88": {
-   "id": "20921a60438a287efd3b64592ef3ae88",
-   "company": "Signify",
-   "role": "Marketplace Internship",
-   "location": "Eindhoven"
-  },
-  "4479df504e4c9731d0edc314bf928813": {
-   "id": "4479df504e4c9731d0edc314bf928813",
-   "company": "Booking Holdings",
-   "role": "Junior Software Engineer I - Summer Internship 2027 (amsterdam)",
-   "location": "Amsterdam"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -626,18 +620,6 @@
    "role": "Data Scientist",
    "location": "Amsterdam"
   },
-  "f09ca2e77fd0db4bc9a418b2e23e6e68": {
-   "id": "f09ca2e77fd0db4bc9a418b2e23e6e68",
-   "company": "Booking",
-   "role": "Data Scientist Ii - Finance Payments",
-   "location": "Amsterdam"
-  },
-  "1e5eac7b1f5faedfcb86ac30f6e2f878": {
-   "id": "1e5eac7b1f5faedfcb86ac30f6e2f878",
-   "company": "Booking Holdings",
-   "role": "Data Scientist Ii - Finance Payments",
-   "location": "Amsterdam"
-  },
   "4eb7262f5298f3c8533a863266dc0e09": {
    "id": "4eb7262f5298f3c8533a863266dc0e09",
    "company": "Valmont Industries, Inc",
@@ -710,6 +692,12 @@
    "role": "Business Consulting Traineeship",
    "location": "Randstad"
   },
+  "1db76bc8ed067dfce8cda465ccb171ae": {
+   "id": "1db76bc8ed067dfce8cda465ccb171ae",
+   "company": "STILL GmbH",
+   "role": "Regional Key User Asset And Contract Management",
+   "location": "Hendrik +1"
+  },
   "d67d35210a88d30a2b0ce8b3b8edd8ae": {
    "id": "d67d35210a88d30a2b0ce8b3b8edd8ae",
    "company": "MOBS Lab",
@@ -721,6 +709,12 @@
    "company": "ING",
    "role": "Customer Journey Expert – Business Insurance",
    "location": "Acanthus"
+  },
+  "8155ae8fd7f6d65bf4a96f1b54bc5906": {
+   "id": "8155ae8fd7f6d65bf4a96f1b54bc5906",
+   "company": "4C Associates",
+   "role": "Sap &amp; Business Transformation Specialists - Netherlands",
+   "location": "Eindhoven"
   },
   "2b7cd0ecbd399b7a64eaf48409b7b974": {
    "id": "2b7cd0ecbd399b7a64eaf48409b7b974",
@@ -824,17 +818,17 @@
    "role": "Plm Business Analyst & Trade Support Role - Cocoa Products",
    "location": "Amsterdam"
   },
-  "ddd6e7ab7204c343aadc71d2e96f6627": {
-   "id": "ddd6e7ab7204c343aadc71d2e96f6627",
-   "company": "Altman Solon",
-   "role": "Business Analyst Tmt (m/f/d)",
-   "location": "Amsterdam"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "5cca8dcf391148037cc1bfb1540c05fa": {
+   "id": "5cca8dcf391148037cc1bfb1540c05fa",
+   "company": "KONE France",
+   "role": "Reparatie Monteur Roltrappen",
+   "location": "Den Haag +1"
   },
   "3777eeba9392c190469bc4953d633046": {
    "id": "3777eeba9392c190469bc4953d633046",
@@ -1310,12 +1304,6 @@
    "role": "Agv-monteur Ploegendienst 16/5 - Rotterdam World Gateway Maasvlakte 2",
    "location": "Alphen Aan Den Rijn"
   },
-  "bf8ac43bcc4f577607eb9ef50a88bd52": {
-   "id": "bf8ac43bcc4f577607eb9ef50a88bd52",
-   "company": "Canon Production Printing Netherlands B.V",
-   "role": "Maintenance Specialist (mfd)",
-   "location": "Netherlands"
-  },
   "a764a2ad3d74051af0719b4ec11cb273": {
    "id": "a764a2ad3d74051af0719b4ec11cb273",
    "company": "JYSK",
@@ -1742,18 +1730,6 @@
    "role": "Sales Advisor (16 Hours), Tommy Jeans - Kalverstraat Amsterdam",
    "location": "Amsterdam"
   },
-  "1ede1c0d6ef78cd982ff9663ca3d23e9": {
-   "id": "1ede1c0d6ef78cd982ff9663ca3d23e9",
-   "company": "Nestle Ltd",
-   "role": "Verkoopmedewerker Nespresso Amstelveen Stadshart",
-   "location": "Amsterdam"
-  },
-  "7ed86536257911236feb51d8344e15a0": {
-   "id": "7ed86536257911236feb51d8344e15a0",
-   "company": "Nestle Ltd",
-   "role": "Verkoopmedewerker Nespresso Amsterdam",
-   "location": "Amsterdam"
-  },
   "a845f3c07e9e40c4922069ac21174d9f": {
    "id": "a845f3c07e9e40c4922069ac21174d9f",
    "company": "Konnekt",
@@ -1915,30 +1891,6 @@
    "company": "Den Hartogh Liquid Logistics",
    "role": "Logistiek Administratief Medewerker",
    "location": "Veenendaal"
-  },
-  "afb0e00e9d9e857456cbb3f32e78eb1a": {
-   "id": "afb0e00e9d9e857456cbb3f32e78eb1a",
-   "company": "Siemens",
-   "role": "Team Assistant Customer Service",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "614d1b8bfe67ad881b275092c6a1379b": {
-   "id": "614d1b8bfe67ad881b275092c6a1379b",
-   "company": "DHL Group",
-   "role": "Sheq Coordinator",
-   "location": "Veenendaal"
-  },
-  "98259a4baed38a5fea8838627d7181fe": {
-   "id": "98259a4baed38a5fea8838627d7181fe",
-   "company": "GenScript USA Inc",
-   "role": "Administrative Assistant",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "22957d83dbf0f8c06a22286181e2a15a": {
-   "id": "22957d83dbf0f8c06a22286181e2a15a",
-   "company": "Wolters Kluwer",
-   "role": "Content Coordinator",
-   "location": "Nld"
   },
   "75136906aa2da301902c38be6f43e868": {
    "id": "75136906aa2da301902c38be6f43e868",
