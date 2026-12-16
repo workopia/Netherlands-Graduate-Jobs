@@ -2869,4 +2869,19 @@
 <tr><td>DHL Group</td><td>Sheq Coordinator</td><td>Veenendaal</td><td>2026-12-15</td></tr>
 <tr><td>GenScript USA Inc</td><td>Administrative Assistant</td><td>Alphen Aan Den Rijn</td><td>2026-12-15</td></tr>
 <tr><td>Wolters Kluwer</td><td>Content Coordinator</td><td>Nld</td><td>2026-12-15</td></tr>
+<tr><td>Kraft Heinz</td><td>R&d Technologist Intern</td><td>Nijmegen +1</td><td>2026-12-16</td></tr>
+<tr><td>traineekraftheinz.com</td><td>Away From Home Trade Marketing Intern</td><td>Amsterdam</td><td>2026-12-16</td></tr>
+<tr><td>Kraft Heinz</td><td>Trade Marketing Intern</td><td>Amsterdam</td><td>2026-12-16</td></tr>
+<tr><td>Danone</td><td>Internship (medical Affairs): Medical Affairs Intern – Epilepsy</td><td>Amsterdam</td><td>2026-12-16</td></tr>
+<tr><td>Accenture</td><td>Brand & Creative Internship - Marketing Practice</td><td>Amsterdam</td><td>2026-12-16</td></tr>
+<tr><td>Accenture</td><td>Corporate Marketing & Communications Intern, Accenture Song</td><td>Amsterdam</td><td>2026-12-16</td></tr>
+<tr><td>Perfetti Van Melle</td><td>Stagiair Packing Development</td><td>Breda +1</td><td>2026-12-16</td></tr>
+<tr><td>Philips Healthcare</td><td>Internship: Data-driven Process Improvement & Process Mining In Finance (non-thesis)</td><td>Eindhoven</td><td>2026-12-16</td></tr>
+<tr><td>Anna + Nina</td><td>B2b Internfull-timeanna + Nina Hq De Pijp</td><td>Amsterdam</td><td>2026-12-16</td></tr>
+<tr><td>Coty Inc</td><td>Prestige Marketing Education Intern</td><td>Amsterdam</td><td>2026-12-16</td></tr>
+<tr><td>Konecranes</td><td>Agv-monteur Ploegendienst 16/5 - Rotterdam World Gateway Maasvlakte 2</td><td>Alphen Aan Den Rijn</td><td>2026-12-16</td></tr>
+<tr><td>DSV Panalpina AS</td><td>Administrative Assistant</td><td>Hapert</td><td>2026-12-16</td></tr>
+<tr><td>PALFINGER AG</td><td>Service Coordinator (m/f/d)</td><td>Alphen Aan Den Rijn</td><td>2026-12-16</td></tr>
+<tr><td>GXO Logistics</td><td>Hr Administrative</td><td>Alphen Aan Den Rijn</td><td>2026-12-16</td></tr>
+<tr><td>Den Hartogh Liquid Logistics</td><td>Logistiek Administratief Medewerker</td><td>Veenendaal</td><td>2026-12-16</td></tr>
 </table>

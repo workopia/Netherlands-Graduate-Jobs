@@ -1,7 +1,61 @@
 {
- "asOf": "2026-12-15",
- "count": 316,
+ "asOf": "2026-12-16",
+ "count": 313,
  "jobs": {
+  "5b082733c10008d0b218d62f9efd2acb": {
+   "id": "5b082733c10008d0b218d62f9efd2acb",
+   "company": "Heineken International BV",
+   "role": "Internship - European Cs&amp;l Excellence &amp; Productivity",
+   "location": "Netherlands"
+  },
+  "c82ec68ae7ad8fccc9538c01a18ed781": {
+   "id": "c82ec68ae7ad8fccc9538c01a18ed781",
+   "company": "ING",
+   "role": "Internship Ing Global Events & Experiences - Global Communications, Brand And Marcom",
+   "location": "Cedar"
+  },
+  "6e0bc2ce0d0eb6dedbeaa5c39f464d14": {
+   "id": "6e0bc2ce0d0eb6dedbeaa5c39f464d14",
+   "company": "Stryker Corp",
+   "role": "Finance Intern - Fp&a",
+   "location": "Amsterdam"
+  },
+  "41622c3d58d7eec77b72a307f0d7956d": {
+   "id": "41622c3d58d7eec77b72a307f0d7956d",
+   "company": "Stryker Corp",
+   "role": "Emea Marketing Intern, Trauma And Extremities",
+   "location": "Amsterdam"
+  },
+  "dc6acfe826e446f952115c76769cd492": {
+   "id": "dc6acfe826e446f952115c76769cd492",
+   "company": "Mars",
+   "role": "Internship - Quality & Food Safety Stagair(e) - Compliance En Verbetering - January 2027",
+   "location": "South Holland"
+  },
+  "f9c5199996a4d8575b5fc0d544ada405": {
+   "id": "f9c5199996a4d8575b5fc0d544ada405",
+   "company": "Kraft Heinz",
+   "role": "Brand & Shopper Marketing Intern - Drinks & Brunch",
+   "location": "Amsterdam"
+  },
+  "900ffae9a45ac77adac630c7f8665402": {
+   "id": "900ffae9a45ac77adac630c7f8665402",
+   "company": "Coty Inc",
+   "role": "Tpm Color Cosmetics Procurement Intern",
+   "location": "Amsterdam-Zuid"
+  },
+  "8990fc8967897a0c1eea4eea27a9ae24": {
+   "id": "8990fc8967897a0c1eea4eea27a9ae24",
+   "company": "JBT Marel",
+   "role": "Intern - Samen Sterk",
+   "location": "Netherlands"
+  },
+  "f004d1ffa8b6bae21b1ee88f394a738b": {
+   "id": "f004d1ffa8b6bae21b1ee88f394a738b",
+   "company": "Basic-Fit",
+   "role": "Intern purchase To Pay",
+   "location": "Hoofddorp +1"
+  },
   "c26ffb2f52aff77aafb68045f64a6078": {
    "id": "c26ffb2f52aff77aafb68045f64a6078",
    "company": "ING",
@@ -18,6 +72,12 @@
    "id": "6ed5014addb3bcec37bec996ae767c37",
    "company": "TEAM LEWIS",
    "role": "Pr Intern",
+   "location": "Amsterdam"
+  },
+  "9026a6f0f9d67f288ab6540f43077976": {
+   "id": "9026a6f0f9d67f288ab6540f43077976",
+   "company": "PPG Industries",
+   "role": "Intern",
    "location": "Amsterdam"
   },
   "dd2f6af13067c2ad7f6df3e413132a0d": {
@@ -422,66 +482,6 @@
    "role": "Programme Management Intern – Ikea Social Entrepreneurship",
    "location": "Delft +1"
   },
-  "e69dd685b6764cd524152c9f8358e2db": {
-   "id": "e69dd685b6764cd524152c9f8358e2db",
-   "company": "Kraft Heinz",
-   "role": "R&d Technologist Intern",
-   "location": "Nijmegen +1"
-  },
-  "cab2c86d02a6e5a747cba8a50c3f2d65": {
-   "id": "cab2c86d02a6e5a747cba8a50c3f2d65",
-   "company": "traineekraftheinz.com",
-   "role": "Away From Home Trade Marketing Intern",
-   "location": "Amsterdam"
-  },
-  "ab808e091c527c932d879c0cce62dd70": {
-   "id": "ab808e091c527c932d879c0cce62dd70",
-   "company": "Kraft Heinz",
-   "role": "Trade Marketing Intern",
-   "location": "Amsterdam"
-  },
-  "cc5167e573c9bbac645a4e7ba63f14b5": {
-   "id": "cc5167e573c9bbac645a4e7ba63f14b5",
-   "company": "Danone",
-   "role": "Internship (medical Affairs): Medical Affairs Intern – Epilepsy",
-   "location": "Amsterdam"
-  },
-  "b4854dcf1f79f537a98a972ebaa47785": {
-   "id": "b4854dcf1f79f537a98a972ebaa47785",
-   "company": "Accenture",
-   "role": "Brand & Creative Internship - Marketing Practice",
-   "location": "Amsterdam"
-  },
-  "7cc4efe559e9ae78e3837e167bcbf63b": {
-   "id": "7cc4efe559e9ae78e3837e167bcbf63b",
-   "company": "Accenture",
-   "role": "Corporate Marketing & Communications Intern, Accenture Song",
-   "location": "Amsterdam"
-  },
-  "837abfb2b9c3680603bb53feb5b71aba": {
-   "id": "837abfb2b9c3680603bb53feb5b71aba",
-   "company": "Perfetti Van Melle",
-   "role": "Stagiair Packing Development",
-   "location": "Breda +1"
-  },
-  "dbfb3acc1aa2701fb7f1f3efed5535e8": {
-   "id": "dbfb3acc1aa2701fb7f1f3efed5535e8",
-   "company": "Philips Healthcare",
-   "role": "Internship: Data-driven Process Improvement & Process Mining In Finance (non-thesis)",
-   "location": "Eindhoven"
-  },
-  "4129e7bdc6c20494178b7eb0184508a0": {
-   "id": "4129e7bdc6c20494178b7eb0184508a0",
-   "company": "Anna + Nina",
-   "role": "B2b Internfull-timeanna + Nina Hq De Pijp",
-   "location": "Amsterdam"
-  },
-  "ffe606ef1aa12acf88cb32a36d705de0": {
-   "id": "ffe606ef1aa12acf88cb32a36d705de0",
-   "company": "Coty Inc",
-   "role": "Prestige Marketing Education Intern",
-   "location": "Amsterdam"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -618,6 +618,12 @@
    "id": "19996d6b1599b37e796c58599b6a6990",
    "company": "dentsu",
    "role": "Data Scientist",
+   "location": "Amsterdam"
+  },
+  "e66614a9f8b069b1eaf2dfb3fada6c8f": {
+   "id": "e66614a9f8b069b1eaf2dfb3fada6c8f",
+   "company": "Sia Partners",
+   "role": "Consultant Intern In Energy And Utilities",
    "location": "Amsterdam"
   },
   "4eb7262f5298f3c8533a863266dc0e09": {
@@ -823,6 +829,12 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "c5278273281da87921b58b3c8dd6b711": {
+   "id": "c5278273281da87921b58b3c8dd6b711",
+   "company": "TechnipFMC",
+   "role": "Field Service Technician",
+   "location": "Nieuw-Amsterdam/Veenoord"
   },
   "5cca8dcf391148037cc1bfb1540c05fa": {
    "id": "5cca8dcf391148037cc1bfb1540c05fa",
@@ -1297,12 +1309,6 @@
    "company": "leHACK",
    "role": "Technician",
    "location": "Venlo"
-  },
-  "550db522e6590c79c16ee8bc174207c6": {
-   "id": "550db522e6590c79c16ee8bc174207c6",
-   "company": "Konecranes",
-   "role": "Agv-monteur Ploegendienst 16/5 - Rotterdam World Gateway Maasvlakte 2",
-   "location": "Alphen Aan Den Rijn"
   },
   "a764a2ad3d74051af0719b4ec11cb273": {
    "id": "a764a2ad3d74051af0719b4ec11cb273",
@@ -1867,30 +1873,6 @@
    "company": "yacht.nl",
    "role": "Administratief Medewerker Operations",
    "location": "Amsterdam"
-  },
-  "79e45f2b032d1422a68ee7c31ce7ba3a": {
-   "id": "79e45f2b032d1422a68ee7c31ce7ba3a",
-   "company": "DSV Panalpina AS",
-   "role": "Administrative Assistant",
-   "location": "Hapert"
-  },
-  "9c47dd7d57c799090522acc5e1e3ffd2": {
-   "id": "9c47dd7d57c799090522acc5e1e3ffd2",
-   "company": "PALFINGER AG",
-   "role": "Service Coordinator (m/f/d)",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "8fad68b49b65759e76d5b79ab43997b7": {
-   "id": "8fad68b49b65759e76d5b79ab43997b7",
-   "company": "GXO Logistics",
-   "role": "Hr Administrative",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "3a376df33a24e2623bf3a135db3b23b6": {
-   "id": "3a376df33a24e2623bf3a135db3b23b6",
-   "company": "Den Hartogh Liquid Logistics",
-   "role": "Logistiek Administratief Medewerker",
-   "location": "Veenendaal"
   },
   "75136906aa2da301902c38be6f43e868": {
    "id": "75136906aa2da301902c38be6f43e868",
