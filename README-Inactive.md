@@ -2884,4 +2884,34 @@
 <tr><td>PALFINGER AG</td><td>Service Coordinator (m/f/d)</td><td>Alphen Aan Den Rijn</td><td>2026-12-16</td></tr>
 <tr><td>GXO Logistics</td><td>Hr Administrative</td><td>Alphen Aan Den Rijn</td><td>2026-12-16</td></tr>
 <tr><td>Den Hartogh Liquid Logistics</td><td>Logistiek Administratief Medewerker</td><td>Veenendaal</td><td>2026-12-16</td></tr>
+<tr><td>Twenty Seven Amsterdam B.V</td><td>Stagiair(e) Reserveringen</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>Danone</td><td>Internship: Strategy And New Business Development</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>VANDERLANDE INDUSTRIES</td><td>Internship: Integrated Financial & Sustainability Analytics</td><td>S Hertogenbosch</td><td>2026-12-17</td></tr>
+<tr><td>Euronext Technologies SaS</td><td>Euronext Membership Intern</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>ESCO Group LLC</td><td>Practicante De Seguridad Y Medio Ambiente</td><td>Apodaca</td><td>2026-12-17</td></tr>
+<tr><td>IKEA</td><td>Hr Stage</td><td>Alphen Aan Den Rijn</td><td>2026-12-17</td></tr>
+<tr><td>KnowBe4</td><td>Demand Generation Intern (fluent In French) (located In The Netherlands)</td><td>Utrecht +1</td><td>2026-12-17</td></tr>
+<tr><td>Bynder</td><td>Sales Enablement Intern</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>McArthurGlen Group</td><td>Marketing Intern</td><td>Roermond +1</td><td>2026-12-17</td></tr>
+<tr><td>Stora Enso Oyj</td><td>Stagiair Sustainability</td><td>Alphen Aan Den Rijn</td><td>2026-12-17</td></tr>
+<tr><td>IKEA</td><td>Programme Management Intern – Ikea Social Entrepreneurship</td><td>Delft +1</td><td>2026-12-17</td></tr>
+<tr><td>Sitedish</td><td>Php Developer (api)fulltime / Parttimeamsterdam</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>dentsu</td><td>Data Scientist</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>Avanade</td><td>Afstudeerstage Digital Enterprise Advisory / Business Consulting Voor Digitale Transformatie</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>olam food ingredients (ofi)</td><td>Plm Business Analyst & Trade Support Role - Cocoa Products</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>CAF</td><td>Assistant Technician</td><td>Leidschendam</td><td>2026-12-17</td></tr>
+<tr><td>leHACK</td><td>Technician</td><td>Venlo</td><td>2026-12-17</td></tr>
+<tr><td>Columbia Sportswear Company</td><td>Sales Associate</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>MKC Moto</td><td>Verkoopmedewerkerfulltimenl - Uithoorn</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>Levis</td><td>Sales Stylist 16h</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>Tommy Hilfiger</td><td>Sales Advisor (8 Hours), Tommy Hilfiger/calvin Klein - De Bijenkorf - Rotterdam</td><td>Alphen Aan Den Rijn</td><td>2026-12-17</td></tr>
+<tr><td>Tommy Hilfiger</td><td>Sales Advisor (16 Hours), Tommy Hilfiger/calvin Klein - De Bijenkorf - Rotterdam</td><td>Alphen Aan Den Rijn</td><td>2026-12-17</td></tr>
+<tr><td>Dmhvh</td><td>Sales Advisor (oproep), Tommy Hilfiger/calvin Klein - De Bijenkorf Rotterdam</td><td>Alphen Aan Den Rijn</td><td>2026-12-17</td></tr>
+<tr><td>De Bijenkorf</td><td>Sales Advisor (16 Hours), Tommy Hilfiger/calvin Klein - De Bijenkorf - Amsterdam</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>Calvin Klein</td><td>Sales Advisor (oproep), Tommy Hilfiger/calvin Klein - De Bijenkorf Den Haag (dutch Speaking)</td><td>Alphen Aan Den Rijn</td><td>2026-12-17</td></tr>
+<tr><td>Dmhvh</td><td>Sales Advisor (oproep), Tommy Hilfiger/calvin Klein - De Bijenkorf Amsterdam (dutch Speaking)</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>PVH</td><td>Sales Advisor (oproep), Tommy Hilfiger/calvin Klein - De Bijenkorf Amstelveen</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>Dmhvh</td><td>Part Time Sales Associate, (8 Hours), Tommy Hilfiger & Calvin Klein - De Bijenkorf - Amstelveen (dutch Speaking)</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>Tommy Jeans</td><td>Sales Advisor (16 Hours), Tommy Jeans - Kalverstraat Amsterdam</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>yacht.nl</td><td>Administratief Medewerker Operations</td><td>Amsterdam</td><td>2026-12-17</td></tr>
 </table>

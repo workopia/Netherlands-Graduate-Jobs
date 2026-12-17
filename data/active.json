@@ -1,7 +1,37 @@
 {
- "asOf": "2026-12-16",
- "count": 313,
+ "asOf": "2026-12-17",
+ "count": 298,
  "jobs": {
+  "e4af85595d435b535d193d340a168b0c": {
+   "id": "e4af85595d435b535d193d340a168b0c",
+   "company": "Publicis Sapient",
+   "role": "Intern Creative",
+   "location": "Rijnsburgstraat 9"
+  },
+  "1a3ff88623bb002396e7eea6d51ea9c3": {
+   "id": "1a3ff88623bb002396e7eea6d51ea9c3",
+   "company": "HSBC",
+   "role": "Subsidiary Banking Internship",
+   "location": "Amsterdam"
+  },
+  "b6ea8762f4ee5b15036de523bfd1094d": {
+   "id": "b6ea8762f4ee5b15036de523bfd1094d",
+   "company": "JBT Marel",
+   "role": "Hbo Internship: It Project Support Intern",
+   "location": "Eindhoven"
+  },
+  "63c6f983689c6aa123115d8a5565dc2c": {
+   "id": "63c6f983689c6aa123115d8a5565dc2c",
+   "company": "Twenty Seven Amsterdam B.V",
+   "role": "Hr Stagiair(e)",
+   "location": "Amsterdam"
+  },
+  "c8d379368c0247f49373d6e29c59ddd2": {
+   "id": "c8d379368c0247f49373d6e29c59ddd2",
+   "company": "Accenture",
+   "role": "Working Internship - Program Management: Refugee Talent Hub",
+   "location": "Amsterdam"
+  },
   "5b082733c10008d0b218d62f9efd2acb": {
    "id": "5b082733c10008d0b218d62f9efd2acb",
    "company": "Heineken International BV",
@@ -26,6 +56,30 @@
    "role": "Emea Marketing Intern, Trauma And Extremities",
    "location": "Amsterdam"
   },
+  "5f73d9f8631a0328b9f7a51b72b5f2d0": {
+   "id": "5f73d9f8631a0328b9f7a51b72b5f2d0",
+   "company": "Microsoft",
+   "role": "Critical Environment Technician Intern",
+   "location": "Middenmeer"
+  },
+  "04953a80daaf1315fbe107a2d5ea2d35": {
+   "id": "04953a80daaf1315fbe107a2d5ea2d35",
+   "company": "Avery Dennison Corp",
+   "role": "Internship: Product Stewardship/compliance",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "5ad1f81ed69e3b6074c9810c87298904": {
+   "id": "5ad1f81ed69e3b6074c9810c87298904",
+   "company": "Avery Dennison",
+   "role": "Internship: Product Stewardship/compliance",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "bcec745f99df4496d87ff5376aeb2510": {
+   "id": "bcec745f99df4496d87ff5376aeb2510",
+   "company": "Twenty Seven Amsterdam B.V",
+   "role": "Stagiair(e) Reserveringen",
+   "location": "Amsterdam"
+  },
   "dc6acfe826e446f952115c76769cd492": {
    "id": "dc6acfe826e446f952115c76769cd492",
    "company": "Mars",
@@ -44,17 +98,35 @@
    "role": "Tpm Color Cosmetics Procurement Intern",
    "location": "Amsterdam-Zuid"
   },
+  "0a242b13ef5b05ff81b56c1275fb7b49": {
+   "id": "0a242b13ef5b05ff81b56c1275fb7b49",
+   "company": "Squla",
+   "role": "Legal Intern",
+   "location": "Amsterdam"
+  },
   "8990fc8967897a0c1eea4eea27a9ae24": {
    "id": "8990fc8967897a0c1eea4eea27a9ae24",
    "company": "JBT Marel",
    "role": "Intern - Samen Sterk",
    "location": "Netherlands"
   },
+  "5f7f47fca51e9baa7651a2da884152e4": {
+   "id": "5f7f47fca51e9baa7651a2da884152e4",
+   "company": "Orbia Advance Corporation, S.A.B. de C.V",
+   "role": "Marketing Stagiair(e)",
+   "location": "Maasdijk"
+  },
   "f004d1ffa8b6bae21b1ee88f394a738b": {
    "id": "f004d1ffa8b6bae21b1ee88f394a738b",
    "company": "Basic-Fit",
    "role": "Intern purchase To Pay",
    "location": "Hoofddorp +1"
+  },
+  "0fe7a514225fc3d256e0be7764f1ed3b": {
+   "id": "0fe7a514225fc3d256e0be7764f1ed3b",
+   "company": "HOYA Vision Care",
+   "role": "Accounting & Reporting Intern",
+   "location": "Amsterdam"
   },
   "c26ffb2f52aff77aafb68045f64a6078": {
    "id": "c26ffb2f52aff77aafb68045f64a6078",
@@ -284,12 +356,6 @@
    "role": "Internship - Ing Financial Markets",
    "location": "Amsterdam"
   },
-  "5f73d9f8631a0328b9f7a51b72b5f2d0": {
-   "id": "5f73d9f8631a0328b9f7a51b72b5f2d0",
-   "company": "Microsoft",
-   "role": "Critical Environment Technician Intern",
-   "location": "Middenmeer"
-  },
   "80d06971c4962cf61a2dbffd4ebd5329": {
    "id": "80d06971c4962cf61a2dbffd4ebd5329",
    "company": "Koninklijke Philips",
@@ -318,12 +384,6 @@
    "id": "53cd81bae49c3135266e9fdf0040a8e3",
    "company": "Twenty Seven Amsterdam B.V",
    "role": "Stagiair(e) Butler",
-   "location": "Amsterdam"
-  },
-  "a0050a83cb93731abbbea2e31d9d82ce": {
-   "id": "a0050a83cb93731abbbea2e31d9d82ce",
-   "company": "Twenty Seven Amsterdam B.V",
-   "role": "Stagiair(e) Reserveringen",
    "location": "Amsterdam"
   },
   "525a598b5fe6f6b7909ccdf43794d6c4": {
@@ -422,66 +482,6 @@
    "role": "Logistics Intern",
    "location": "Amsterdam"
   },
-  "fe7753c30e629029870d2885c96c0186": {
-   "id": "fe7753c30e629029870d2885c96c0186",
-   "company": "Danone",
-   "role": "Internship: Strategy And New Business Development",
-   "location": "Amsterdam"
-  },
-  "19c17c981f35c00a68cea1610fb994ed": {
-   "id": "19c17c981f35c00a68cea1610fb994ed",
-   "company": "VANDERLANDE INDUSTRIES",
-   "role": "Internship: Integrated Financial & Sustainability Analytics",
-   "location": "S Hertogenbosch"
-  },
-  "bd523158e6be00f2d6060befc638f39a": {
-   "id": "bd523158e6be00f2d6060befc638f39a",
-   "company": "Euronext Technologies SaS",
-   "role": "Euronext Membership Intern",
-   "location": "Amsterdam"
-  },
-  "f0d7002ccf482e4641eddc420be7c9e9": {
-   "id": "f0d7002ccf482e4641eddc420be7c9e9",
-   "company": "ESCO Group LLC",
-   "role": "Practicante De Seguridad Y Medio Ambiente",
-   "location": "Apodaca"
-  },
-  "b00a68b3cd9ba2600fd5b70d06cfa4b8": {
-   "id": "b00a68b3cd9ba2600fd5b70d06cfa4b8",
-   "company": "IKEA",
-   "role": "Hr Stage",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "e7dca0a8e31116c0f14d57b56326d8cd": {
-   "id": "e7dca0a8e31116c0f14d57b56326d8cd",
-   "company": "KnowBe4",
-   "role": "Demand Generation Intern (fluent In French) (located In The Netherlands)",
-   "location": "Utrecht +1"
-  },
-  "5cb2d40ec57411892a74424b0abd6a3b": {
-   "id": "5cb2d40ec57411892a74424b0abd6a3b",
-   "company": "Bynder",
-   "role": "Sales Enablement Intern",
-   "location": "Amsterdam"
-  },
-  "8471775ca6703fe9f5cde449da725945": {
-   "id": "8471775ca6703fe9f5cde449da725945",
-   "company": "McArthurGlen Group",
-   "role": "Marketing Intern",
-   "location": "Roermond +1"
-  },
-  "deec3b47e45742f0852713fbd828145f": {
-   "id": "deec3b47e45742f0852713fbd828145f",
-   "company": "Stora Enso Oyj",
-   "role": "Stagiair Sustainability",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "93f3c986ebf11f403b93a2bebc702cab": {
-   "id": "93f3c986ebf11f403b93a2bebc702cab",
-   "company": "IKEA",
-   "role": "Programme Management Intern – Ikea Social Entrepreneurship",
-   "location": "Delft +1"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -516,12 +516,6 @@
    "id": "b086feb9855f4983dd08d509fbffd7ef",
    "company": "Techsyndicate Inc",
    "role": "Software Engineering - Development Specialist",
-   "location": "Amsterdam"
-  },
-  "262e4cda291f65c4dfad99889a12b9ff": {
-   "id": "262e4cda291f65c4dfad99889a12b9ff",
-   "company": "Sitedish",
-   "role": "Php Developer (api)fulltime / Parttimeamsterdam",
    "location": "Amsterdam"
   },
   "8d5d7844917911ddcdd14d9919d2198b": {
@@ -614,12 +608,6 @@
    "role": "Data Scientist Ii - Finance",
    "location": "Amsterdam"
   },
-  "19996d6b1599b37e796c58599b6a6990": {
-   "id": "19996d6b1599b37e796c58599b6a6990",
-   "company": "dentsu",
-   "role": "Data Scientist",
-   "location": "Amsterdam"
-  },
   "e66614a9f8b069b1eaf2dfb3fada6c8f": {
    "id": "e66614a9f8b069b1eaf2dfb3fada6c8f",
    "company": "Sia Partners",
@@ -678,12 +666,6 @@
    "id": "f3adb0f682a5f9a9ab8287b966dfe009",
    "company": "Schneider Electric",
    "role": "Access To Energy Business & Financial Analyst Intern",
-   "location": "Amsterdam"
-  },
-  "6c10e87a66585e2aed7e85bb440eb957": {
-   "id": "6c10e87a66585e2aed7e85bb440eb957",
-   "company": "Avanade",
-   "role": "Afstudeerstage Digital Enterprise Advisory / Business Consulting Voor Digitale Transformatie",
    "location": "Amsterdam"
   },
   "bbbb7815b8b491c67e32170205a615fb": {
@@ -818,17 +800,23 @@
    "role": "Internships Equity Capital Markets",
    "location": "Amsterdam"
   },
-  "dc8436c782dcb127b753995f3da92861": {
-   "id": "dc8436c782dcb127b753995f3da92861",
-   "company": "olam food ingredients (ofi)",
-   "role": "Plm Business Analyst & Trade Support Role - Cocoa Products",
-   "location": "Amsterdam"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "4e1d563bc86f82489eea89069f387056": {
+   "id": "4e1d563bc86f82489eea89069f387056",
+   "company": "Bdrthermeagroup",
+   "role": "Service Technicus Warmtepompen - Regio Den Haag",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "de2e06aaa995318f017a7c91cc344dc5": {
+   "id": "de2e06aaa995318f017a7c91cc344dc5",
+   "company": "CAF",
+   "role": "Assistant Technician",
+   "location": "Leidschendam"
   },
   "c5278273281da87921b58b3c8dd6b711": {
    "id": "c5278273281da87921b58b3c8dd6b711",
@@ -1118,12 +1106,6 @@
    "role": "Mobiele Service Monteur",
    "location": "Amsterdam"
   },
-  "60365474db233b38cf82ea49405d063b": {
-   "id": "60365474db233b38cf82ea49405d063b",
-   "company": "CAF",
-   "role": "Assistant Technician",
-   "location": "Leidschendam"
-  },
   "3994df80d9f4182221ab021fa78647f5": {
    "id": "3994df80d9f4182221ab021fa78647f5",
    "company": "Weatherford International",
@@ -1304,11 +1286,11 @@
    "role": "Amsterdam Reparatie & Servicemedewerker Elektronica Amsterdam West 1069 Cg",
    "location": "Amsterdam"
   },
-  "fcd7504ed92036b45bead58e5dac1373": {
-   "id": "fcd7504ed92036b45bead58e5dac1373",
-   "company": "leHACK",
-   "role": "Technician",
-   "location": "Venlo"
+  "5a4e4e05dd8fedddd3cf5087cd82262b": {
+   "id": "5a4e4e05dd8fedddd3cf5087cd82262b",
+   "company": "Columbia Sportswear Company",
+   "role": "Sales Associate",
+   "location": "Amsterdam"
   },
   "a764a2ad3d74051af0719b4ec11cb273": {
    "id": "a764a2ad3d74051af0719b4ec11cb273",
@@ -1550,12 +1532,6 @@
    "role": "Sales Associate",
    "location": "Amsterdam"
   },
-  "8e6d0164b17046138a473349316139c7": {
-   "id": "8e6d0164b17046138a473349316139c7",
-   "company": "Columbia Sportswear Company",
-   "role": "Sales Associate",
-   "location": "Amsterdam"
-  },
   "69e3a5ed79b0b998bd6a4d96f6426f9d": {
    "id": "69e3a5ed79b0b998bd6a4d96f6426f9d",
    "company": "MediamarktSaturn - Webshop Foundation",
@@ -1670,77 +1646,17 @@
    "role": "Verkoopmedewerker Huishoudelijke Apparaten Rijswijk",
    "location": "Alphen Aan Den Rijn"
   },
-  "8904eb7a88e0bc80f3e9539b9927c3c6": {
-   "id": "8904eb7a88e0bc80f3e9539b9927c3c6",
-   "company": "MKC Moto",
-   "role": "Verkoopmedewerkerfulltimenl - Uithoorn",
-   "location": "Amsterdam"
-  },
-  "07860d454a218c4f286f6051dc74cfc2": {
-   "id": "07860d454a218c4f286f6051dc74cfc2",
-   "company": "Levis",
-   "role": "Sales Stylist 16h",
-   "location": "Amsterdam"
-  },
-  "c480c80a2eded91090a0d6e17521ff6c": {
-   "id": "c480c80a2eded91090a0d6e17521ff6c",
-   "company": "Tommy Hilfiger",
-   "role": "Sales Advisor (8 Hours), Tommy Hilfiger/calvin Klein - De Bijenkorf - Rotterdam",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "bc4e0ddffbbc0e443ba5a20699d9dd8f": {
-   "id": "bc4e0ddffbbc0e443ba5a20699d9dd8f",
-   "company": "Tommy Hilfiger",
-   "role": "Sales Advisor (16 Hours), Tommy Hilfiger/calvin Klein - De Bijenkorf - Rotterdam",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "8b035595683c4a890119fa43ad540c8a": {
-   "id": "8b035595683c4a890119fa43ad540c8a",
-   "company": "Dmhvh",
-   "role": "Sales Advisor (oproep), Tommy Hilfiger/calvin Klein - De Bijenkorf Rotterdam",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "3d6d80853e1d07686d1e1b236fee34ee": {
-   "id": "3d6d80853e1d07686d1e1b236fee34ee",
-   "company": "De Bijenkorf",
-   "role": "Sales Advisor (16 Hours), Tommy Hilfiger/calvin Klein - De Bijenkorf - Amsterdam",
-   "location": "Amsterdam"
-  },
-  "4326d44397672665220944bc2c155bf7": {
-   "id": "4326d44397672665220944bc2c155bf7",
-   "company": "Calvin Klein",
-   "role": "Sales Advisor (oproep), Tommy Hilfiger/calvin Klein - De Bijenkorf Den Haag (dutch Speaking)",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "ce37da5a935f57d3419fe36ca50f2f2f": {
-   "id": "ce37da5a935f57d3419fe36ca50f2f2f",
-   "company": "Dmhvh",
-   "role": "Sales Advisor (oproep), Tommy Hilfiger/calvin Klein - De Bijenkorf Amsterdam (dutch Speaking)",
-   "location": "Amsterdam"
-  },
-  "e80b7f6ad3b186d7a6e94161bbeb81b2": {
-   "id": "e80b7f6ad3b186d7a6e94161bbeb81b2",
-   "company": "PVH",
-   "role": "Sales Advisor (oproep), Tommy Hilfiger/calvin Klein - De Bijenkorf Amstelveen",
-   "location": "Amsterdam"
-  },
-  "8370eb428952af491f12bf6eb3b2225a": {
-   "id": "8370eb428952af491f12bf6eb3b2225a",
-   "company": "Dmhvh",
-   "role": "Part Time Sales Associate, (8 Hours), Tommy Hilfiger & Calvin Klein - De Bijenkorf - Amstelveen (dutch Speaking)",
-   "location": "Amsterdam"
-  },
-  "b5b6601303157a087c78dc7173ae5695": {
-   "id": "b5b6601303157a087c78dc7173ae5695",
-   "company": "Tommy Jeans",
-   "role": "Sales Advisor (16 Hours), Tommy Jeans - Kalverstraat Amsterdam",
-   "location": "Amsterdam"
-  },
   "a845f3c07e9e40c4922069ac21174d9f": {
    "id": "a845f3c07e9e40c4922069ac21174d9f",
    "company": "Konnekt",
    "role": "EMA Administrative Assistant - Interim Support (Talent Pool)",
    "location": "Netherlands"
+  },
+  "18f4e93d7120d8a1222809af48137113": {
+   "id": "18f4e93d7120d8a1222809af48137113",
+   "company": "Den Hartogh Liquid Logistics",
+   "role": "Logistiek Administratief Medewerker",
+   "location": "Rotterdam +1"
   },
   "b28e90bc942d0069ae63a2e6cc2ae0f0": {
    "id": "b28e90bc942d0069ae63a2e6cc2ae0f0",
@@ -1866,12 +1782,6 @@
    "id": "39b0a2b0e2facad2d64bd2a21f486cfe",
    "company": "STMicroelectronics",
    "role": "Administrative Assistant",
-   "location": "Amsterdam"
-  },
-  "fe94e701d3bcd565ac3102964cce1a65": {
-   "id": "fe94e701d3bcd565ac3102964cce1a65",
-   "company": "yacht.nl",
-   "role": "Administratief Medewerker Operations",
    "location": "Amsterdam"
   },
   "75136906aa2da301902c38be6f43e868": {
