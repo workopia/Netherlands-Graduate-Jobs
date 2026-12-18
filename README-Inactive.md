@@ -2914,4 +2914,24 @@
 <tr><td>Dmhvh</td><td>Part Time Sales Associate, (8 Hours), Tommy Hilfiger & Calvin Klein - De Bijenkorf - Amstelveen (dutch Speaking)</td><td>Amsterdam</td><td>2026-12-17</td></tr>
 <tr><td>Tommy Jeans</td><td>Sales Advisor (16 Hours), Tommy Jeans - Kalverstraat Amsterdam</td><td>Amsterdam</td><td>2026-12-17</td></tr>
 <tr><td>yacht.nl</td><td>Administratief Medewerker Operations</td><td>Amsterdam</td><td>2026-12-17</td></tr>
+<tr><td>Twenty Seven Amsterdam B.V</td><td>Stagiair(e) Butler</td><td>Amsterdam</td><td>2026-12-18</td></tr>
+<tr><td>Danone</td><td>Internship: Global Marketing Innovation - Aptamil</td><td>Hoofddorp +1</td><td>2026-12-18</td></tr>
+<tr><td>Heineken International BV</td><td>Internship - Strategic Business Control</td><td>Alphen Aan Den Rijn</td><td>2026-12-18</td></tr>
+<tr><td>Amazon</td><td>Risk Specialist Intern 2027</td><td>Amsterdam</td><td>2026-12-18</td></tr>
+<tr><td>Software Improvement Group</td><td>Events & Webinars / Customer & Partner Marketing Intern</td><td>Amsterdam +1</td><td>2026-12-18</td></tr>
+<tr><td>Men's Wearhouse</td><td>Finance Intern</td><td>Eindhoven</td><td>2026-12-18</td></tr>
+<tr><td>International Flavors & Fragrances Inc. (IFF)</td><td>Intern Personal Care Applications</td><td>Leiden +1</td><td>2026-12-18</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Internship – Wb Global Client Implementation Management</td><td>Cedar</td><td>2026-12-18</td></tr>
+<tr><td>Valmont Industries, Inc</td><td>Internship - Innovation - Ai & Automation</td><td>Acanthus</td><td>2026-12-18</td></tr>
+<tr><td>Miele X B.V.</td><td>E-commerce And Digital Marketing Intern B2b</td><td>Amsterdam</td><td>2026-12-18</td></tr>
+<tr><td>Philips Healthcare</td><td>Internship: Sales - Tiktok Shop Western Europe</td><td>Amsterdam</td><td>2026-12-18</td></tr>
+<tr><td>Philips Healthcare</td><td>Internship: Ai Tool Development (non-thesis)</td><td>Eindhoven</td><td>2026-12-18</td></tr>
+<tr><td>Catawiki</td><td>Talent Management Intern</td><td>Amsterdam +1</td><td>2026-12-18</td></tr>
+<tr><td>Richemont</td><td>Logistics Intern</td><td>Amsterdam</td><td>2026-12-18</td></tr>
+<tr><td>Revvity</td><td>Field Service Engineer</td><td>Netherlands Field</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Amsterdam Reparatie & Servicemedewerker Elektronica Amsterdam West 1069 Cg</td><td>Amsterdam</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Verkoopmedewerker Retail Rotterdam The Corner</td><td>Alphen Aan Den Rijn</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Verkoopmedewerker Telecom & Mobiel Hoofddorp</td><td>Amsterdam</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Verkoopmedewerker Retail Rotterdam Beijerlandselaan</td><td>Alphen Aan Den Rijn</td><td>2026-12-18</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Verkoopmedewerker Huishoudelijke Apparaten Rijswijk</td><td>Alphen Aan Den Rijn</td><td>2026-12-18</td></tr>
 </table>

@@ -1,7 +1,85 @@
 {
- "asOf": "2026-12-17",
- "count": 298,
+ "asOf": "2026-12-18",
+ "count": 297,
  "jobs": {
+  "1c8c02369f94039a8e2236a82e5419bf": {
+   "id": "1c8c02369f94039a8e2236a82e5419bf",
+   "company": "Caldic B.V",
+   "role": "Marketing Operations Intern",
+   "location": "Rotterdam +1"
+  },
+  "e42202c475d030a904b035c932a2f14e": {
+   "id": "e42202c475d030a904b035c932a2f14e",
+   "company": "Signify",
+   "role": "Legal Compliance Intern",
+   "location": "Amsterdam"
+  },
+  "7b9131b46fdf13db7a1f045101397baf": {
+   "id": "7b9131b46fdf13db7a1f045101397baf",
+   "company": "itinfinance.nl",
+   "role": "Internship: Ai Adoption Consultant",
+   "location": "Acanthus"
+  },
+  "e7ffbb402c4446a950dab09e87732815": {
+   "id": "e7ffbb402c4446a950dab09e87732815",
+   "company": "Volvo Group",
+   "role": "Internship - Digital Marketing & Communication",
+   "location": "Oostakker"
+  },
+  "af5bea193885c7ba69e17af797a350b1": {
+   "id": "af5bea193885c7ba69e17af797a350b1",
+   "company": "Bugaboo",
+   "role": "Visual &amp; Packaging Design Intern",
+   "location": "Amsterdam"
+  },
+  "72421defeb9ca5d672bc36ba0aff5be4": {
+   "id": "72421defeb9ca5d672bc36ba0aff5be4",
+   "company": "JYSK",
+   "role": "Stage Retail",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "b4bf8fe0edcb161e189f3685068dfcd6": {
+   "id": "b4bf8fe0edcb161e189f3685068dfcd6",
+   "company": "Heineken International BV",
+   "role": "Internship - Global Sponsorship",
+   "location": "Amsterdam"
+  },
+  "c90a5fef228099a5b148f70d68e0ec94": {
+   "id": "c90a5fef228099a5b148f70d68e0ec94",
+   "company": "Hilton",
+   "role": "Food And Beverage Intern",
+   "location": "Amersfoort"
+  },
+  "065003bae291219b70885b062b58843a": {
+   "id": "065003bae291219b70885b062b58843a",
+   "company": "Hilton",
+   "role": "Front Office Intern",
+   "location": "Amersfoort"
+  },
+  "869c0f636dd99d0a6cf018888e2b723a": {
+   "id": "869c0f636dd99d0a6cf018888e2b723a",
+   "company": "Hilton Worldwide",
+   "role": "Food And Beverage Intern",
+   "location": "Amersfoort"
+  },
+  "f91d46a90eff9033eca2ef60734b7c54": {
+   "id": "f91d46a90eff9033eca2ef60734b7c54",
+   "company": "Hilton Worldwide",
+   "role": "Hilton Meetings Intern",
+   "location": "Amersfoort"
+  },
+  "329751ceca684c09883e75815968571e": {
+   "id": "329751ceca684c09883e75815968571e",
+   "company": "Hilton Worldwide",
+   "role": "Front Office Intern",
+   "location": "Amersfoort"
+  },
+  "828450845abfc1c1e57281a444dc0c21": {
+   "id": "828450845abfc1c1e57281a444dc0c21",
+   "company": "Hilton",
+   "role": "Hilton Meetings Intern",
+   "location": "Soest +1"
+  },
   "e4af85595d435b535d193d340a168b0c": {
    "id": "e4af85595d435b535d193d340a168b0c",
    "company": "Publicis Sapient",
@@ -12,6 +90,12 @@
    "id": "1a3ff88623bb002396e7eea6d51ea9c3",
    "company": "HSBC",
    "role": "Subsidiary Banking Internship",
+   "location": "Amsterdam"
+  },
+  "fea69b9b361e7f4d856d0669b559a982": {
+   "id": "fea69b9b361e7f4d856d0669b559a982",
+   "company": "Twenty Seven Amsterdam B.V",
+   "role": "Stagiair(e) Butler",
    "location": "Amsterdam"
   },
   "b6ea8762f4ee5b15036de523bfd1094d": {
@@ -380,12 +464,6 @@
    "role": "Intern - Bsc Or Msc Chemistry/ Chemical Engineering/ Biomedical Sciences/ Life Sciences- Pharmaceutical Technology Solutions",
    "location": "North Brabant"
   },
-  "53cd81bae49c3135266e9fdf0040a8e3": {
-   "id": "53cd81bae49c3135266e9fdf0040a8e3",
-   "company": "Twenty Seven Amsterdam B.V",
-   "role": "Stagiair(e) Butler",
-   "location": "Amsterdam"
-  },
   "525a598b5fe6f6b7909ccdf43794d6c4": {
    "id": "525a598b5fe6f6b7909ccdf43794d6c4",
    "company": "Philips Healthcare",
@@ -403,84 +481,6 @@
    "company": "NEM Energy B.V.",
    "role": "Marketing Intern",
    "location": "Zoeterwoude +1"
-  },
-  "6c05930f9b0828e32c521c9e3341826e": {
-   "id": "6c05930f9b0828e32c521c9e3341826e",
-   "company": "Danone",
-   "role": "Internship: Global Marketing Innovation - Aptamil",
-   "location": "Hoofddorp +1"
-  },
-  "a6ddac8ec8e86123bd809ff3de9e15ac": {
-   "id": "a6ddac8ec8e86123bd809ff3de9e15ac",
-   "company": "Heineken International BV",
-   "role": "Internship - Strategic Business Control",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "838d5e12ce704fcc680eb2e35b921279": {
-   "id": "838d5e12ce704fcc680eb2e35b921279",
-   "company": "Amazon",
-   "role": "Risk Specialist Intern 2027",
-   "location": "Amsterdam"
-  },
-  "e5f68235e486c08b8c76bc3ffb329ca1": {
-   "id": "e5f68235e486c08b8c76bc3ffb329ca1",
-   "company": "Software Improvement Group",
-   "role": "Events & Webinars / Customer & Partner Marketing Intern",
-   "location": "Amsterdam +1"
-  },
-  "7f251c81706caaf36a0a11e0e7482cb9": {
-   "id": "7f251c81706caaf36a0a11e0e7482cb9",
-   "company": "Men's Wearhouse",
-   "role": "Finance Intern",
-   "location": "Eindhoven"
-  },
-  "437afa57bfc7275f2d407dc123674fe8": {
-   "id": "437afa57bfc7275f2d407dc123674fe8",
-   "company": "International Flavors & Fragrances Inc. (IFF)",
-   "role": "Intern Personal Care Applications",
-   "location": "Leiden +1"
-  },
-  "cbe33cea97758cc02438c90a60e08665": {
-   "id": "cbe33cea97758cc02438c90a60e08665",
-   "company": "Valmont Industries, Inc",
-   "role": "Internship – Wb Global Client Implementation Management",
-   "location": "Cedar"
-  },
-  "3119d718f855823cadbab4512458ed00": {
-   "id": "3119d718f855823cadbab4512458ed00",
-   "company": "Valmont Industries, Inc",
-   "role": "Internship - Innovation - Ai & Automation",
-   "location": "Acanthus"
-  },
-  "0d19ac2f8dbcf6208bcecc0a61a621b2": {
-   "id": "0d19ac2f8dbcf6208bcecc0a61a621b2",
-   "company": "Miele X B.V.",
-   "role": "E-commerce And Digital Marketing Intern B2b",
-   "location": "Amsterdam"
-  },
-  "ce3f98c7bfc2b6193e127bc4f2b05974": {
-   "id": "ce3f98c7bfc2b6193e127bc4f2b05974",
-   "company": "Philips Healthcare",
-   "role": "Internship: Sales - Tiktok Shop Western Europe",
-   "location": "Amsterdam"
-  },
-  "26824fe94f603705fc2424405cfe2575": {
-   "id": "26824fe94f603705fc2424405cfe2575",
-   "company": "Philips Healthcare",
-   "role": "Internship: Ai Tool Development (non-thesis)",
-   "location": "Eindhoven"
-  },
-  "243a608035ba9be411af04650207fd3e": {
-   "id": "243a608035ba9be411af04650207fd3e",
-   "company": "Catawiki",
-   "role": "Talent Management Intern",
-   "location": "Amsterdam +1"
-  },
-  "74918e291e6072f09f0b3974609aa537": {
-   "id": "74918e291e6072f09f0b3974609aa537",
-   "company": "Richemont",
-   "role": "Logistics Intern",
-   "location": "Amsterdam"
   },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
@@ -680,6 +680,12 @@
    "role": "Business Consulting Traineeship",
    "location": "Randstad"
   },
+  "4fe4dbf19fb16f35bc63cc23bc955d3e": {
+   "id": "4fe4dbf19fb16f35bc63cc23bc955d3e",
+   "company": "Booking Holdings",
+   "role": "Itsm Business Analyst – Servicenow",
+   "location": "Amsterdam"
+  },
   "1db76bc8ed067dfce8cda465ccb171ae": {
    "id": "1db76bc8ed067dfce8cda465ccb171ae",
    "company": "STILL GmbH",
@@ -805,6 +811,18 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "13d5ac8bbb9864ee74ff2f9a2931d95f": {
+   "id": "13d5ac8bbb9864ee74ff2f9a2931d95f",
+   "company": "Bilfinger SE",
+   "role": "Technicus Rotating",
+   "location": "Noord-Nederland"
+  },
+  "52fa5510b2a6435b040d56a28d3cf75a": {
+   "id": "52fa5510b2a6435b040d56a28d3cf75a",
+   "company": "Den Hartogh Liquid Logistics",
+   "role": "Mechanic Tankcontainers",
+   "location": "Alphen Aan Den Rijn"
   },
   "4e1d563bc86f82489eea89069f387056": {
    "id": "4e1d563bc86f82489eea89069f387056",
@@ -1274,18 +1292,6 @@
    "role": "Technieker",
    "location": "Unknown"
   },
-  "cf787a38a7cf7b643362c357894b4b38": {
-   "id": "cf787a38a7cf7b643362c357894b4b38",
-   "company": "Revvity",
-   "role": "Field Service Engineer",
-   "location": "Netherlands Field"
-  },
-  "bbf8dcf601e9267f221875ffb53ecbe6": {
-   "id": "bbf8dcf601e9267f221875ffb53ecbe6",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Amsterdam Reparatie & Servicemedewerker Elektronica Amsterdam West 1069 Cg",
-   "location": "Amsterdam"
-  },
   "5a4e4e05dd8fedddd3cf5087cd82262b": {
    "id": "5a4e4e05dd8fedddd3cf5087cd82262b",
    "company": "Columbia Sportswear Company",
@@ -1622,29 +1628,17 @@
    "role": "Sales Associate, De Bijenkorf - Amsterdam",
    "location": "Amsterdam"
   },
-  "d96edebf3ee0767f5c80b483cc6c4651": {
-   "id": "d96edebf3ee0767f5c80b483cc6c4651",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Verkoopmedewerker Retail Rotterdam The Corner",
-   "location": "Alphen Aan Den Rijn"
+  "9b04855ea4df4e5efc0bc0a80fef8ddf": {
+   "id": "9b04855ea4df4e5efc0bc0a80fef8ddf",
+   "company": "Konnekt",
+   "role": "EMA Scientific Support Assistant (Procedure Assistant)",
+   "location": "Netherlands"
   },
-  "82a4ef02e0788c0210ae1ec515320bc9": {
-   "id": "82a4ef02e0788c0210ae1ec515320bc9",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Verkoopmedewerker Telecom & Mobiel Hoofddorp",
-   "location": "Amsterdam"
-  },
-  "c955a85cd297e0cd9098eb497d851054": {
-   "id": "c955a85cd297e0cd9098eb497d851054",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Verkoopmedewerker Retail Rotterdam Beijerlandselaan",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "dd15b018a3c1f04a71cf4ee8d18b88f0": {
-   "id": "dd15b018a3c1f04a71cf4ee8d18b88f0",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Verkoopmedewerker Huishoudelijke Apparaten Rijswijk",
-   "location": "Alphen Aan Den Rijn"
+  "281b0ad59cc209683b809c3c29d04064": {
+   "id": "281b0ad59cc209683b809c3c29d04064",
+   "company": "Arvato",
+   "role": "Quality Coordinator",
+   "location": "Lelystad +1"
   },
   "a845f3c07e9e40c4922069ac21174d9f": {
    "id": "a845f3c07e9e40c4922069ac21174d9f",
