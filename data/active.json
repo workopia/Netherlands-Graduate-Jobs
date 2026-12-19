@@ -1,7 +1,67 @@
 {
- "asOf": "2026-12-18",
- "count": 297,
+ "asOf": "2026-12-19",
+ "count": 296,
  "jobs": {
+  "d9098f1da058dabc368d969252501dbf": {
+   "id": "d9098f1da058dabc368d969252501dbf",
+   "company": "Nestle Ltd",
+   "role": "Supply Chain Intern",
+   "location": "Amsterdam"
+  },
+  "5306680eba2b76f3544b2cd34a687877": {
+   "id": "5306680eba2b76f3544b2cd34a687877",
+   "company": "Kraft Heinz",
+   "role": "Procurement Finance Intern",
+   "location": "Amsterdam"
+  },
+  "2887f1dba45a6d49913feec39a1882d5": {
+   "id": "2887f1dba45a6d49913feec39a1882d5",
+   "company": "Sanofi Genzyme",
+   "role": "Medical Affairs Intern Dermatology North Europe",
+   "location": "Amsterdam"
+  },
+  "f909d680992bc1096409021946b90b0d": {
+   "id": "f909d680992bc1096409021946b90b0d",
+   "company": "Heineken International BV",
+   "role": "Internship - Heineken Business Services",
+   "location": "Amsterdam"
+  },
+  "bcbe8979186188386979901d26101b04": {
+   "id": "bcbe8979186188386979901d26101b04",
+   "company": "Heineken",
+   "role": "Internship - Operations Scheduling",
+   "location": "Zoeterwoude"
+  },
+  "a68798b87ea0d07dd6c675a698655cf2": {
+   "id": "a68798b87ea0d07dd6c675a698655cf2",
+   "company": "itinfinance.nl",
+   "role": "Internship",
+   "location": "Cedar"
+  },
+  "a953248f0e6028acc0e6a07c3f7426fb": {
+   "id": "a953248f0e6028acc0e6a07c3f7426fb",
+   "company": "Bugaboo",
+   "role": "Global Pr &amp; Influencer Marketing Intern",
+   "location": "Amsterdam"
+  },
+  "a71f3baf92d58b36f3f2581cd6c83a01": {
+   "id": "a71f3baf92d58b36f3f2581cd6c83a01",
+   "company": "Avery Dennison Corp",
+   "role": "Internship: Financial Controlling",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "c95c6643d98e089740f003e9bd212c2b": {
+   "id": "c95c6643d98e089740f003e9bd212c2b",
+   "company": "Avery Dennison",
+   "role": "Internship: Financial Controlling",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "d50ad40ca21237554d7cc341d2caf4cd": {
+   "id": "d50ad40ca21237554d7cc341d2caf4cd",
+   "company": "Arcadis",
+   "role": "Intern - Stagiair(e) Sociale Impact",
+   "location": "Amersfoort"
+  },
   "1c8c02369f94039a8e2236a82e5419bf": {
    "id": "1c8c02369f94039a8e2236a82e5419bf",
    "company": "Caldic B.V",
@@ -422,66 +482,6 @@
    "role": "Marketing Campaign & Communications Intern",
    "location": "Amersfoort"
   },
-  "e4092b09f77b4d078f652c18352c8f37": {
-   "id": "e4092b09f77b4d078f652c18352c8f37",
-   "company": "Danone",
-   "role": "Internship: Brand Management Hipro",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "0e3642998f6786fd36ee694587e6efc3": {
-   "id": "0e3642998f6786fd36ee694587e6efc3",
-   "company": "Danone",
-   "role": "Internship (finance): Eu Logistics Finance Intern",
-   "location": "Hoofddorp +1"
-  },
-  "b4af2b966ad12114ac0b0188945f4e99": {
-   "id": "b4af2b966ad12114ac0b0188945f4e99",
-   "company": "armaokchapter.com",
-   "role": "Internship - Ing Financial Markets",
-   "location": "Amsterdam"
-  },
-  "80d06971c4962cf61a2dbffd4ebd5329": {
-   "id": "80d06971c4962cf61a2dbffd4ebd5329",
-   "company": "Koninklijke Philips",
-   "role": "Internship: Ai Agents For Systems Quality Engineering",
-   "location": "Eindhoven"
-  },
-  "2a06589a883aba8b00a1c9de7cfe671f": {
-   "id": "2a06589a883aba8b00a1c9de7cfe671f",
-   "company": "Bynder",
-   "role": "Customer Onboarding Intern",
-   "location": "Amsterdam"
-  },
-  "db6501e76407459b35e2ef7736298c44": {
-   "id": "db6501e76407459b35e2ef7736298c44",
-   "company": "HSBC",
-   "role": "Internship Program - Trade Finance",
-   "location": "Amsterdam"
-  },
-  "e8e06b0d40164ec57365cf579fd03931": {
-   "id": "e8e06b0d40164ec57365cf579fd03931",
-   "company": "MSD",
-   "role": "Intern - Bsc Or Msc Chemistry/ Chemical Engineering/ Biomedical Sciences/ Life Sciences- Pharmaceutical Technology Solutions",
-   "location": "North Brabant"
-  },
-  "525a598b5fe6f6b7909ccdf43794d6c4": {
-   "id": "525a598b5fe6f6b7909ccdf43794d6c4",
-   "company": "Philips Healthcare",
-   "role": "Internship: Mergers And Acquisitions (non-thesis)",
-   "location": "Amsterdam"
-  },
-  "18b47a5179853e960753635d89fd5f1c": {
-   "id": "18b47a5179853e960753635d89fd5f1c",
-   "company": "Cencora",
-   "role": "Intern",
-   "location": "Veghel Campus"
-  },
-  "bb7eed36ccb774dc1a0e172111169b92": {
-   "id": "bb7eed36ccb774dc1a0e172111169b92",
-   "company": "NEM Energy B.V.",
-   "role": "Marketing Intern",
-   "location": "Zoeterwoude +1"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -811,6 +811,12 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "b06f5ab17742072238b88902fc3b1dbc": {
+   "id": "b06f5ab17742072238b88902fc3b1dbc",
+   "company": "Bluefors GmbH",
+   "role": "Service Engineer",
+   "location": "Alphen Aan Den Rijn"
   },
   "13d5ac8bbb9864ee74ff2f9a2931d95f": {
    "id": "13d5ac8bbb9864ee74ff2f9a2931d95f",
@@ -1286,12 +1292,6 @@
    "role": "Reparatie & Servicemedewerker Elektronica Amsterdam West",
    "location": "Amsterdam"
   },
-  "146661a105c0dc2966c8decc0d962ef9": {
-   "id": "146661a105c0dc2966c8decc0d962ef9",
-   "company": "Heineken International BV",
-   "role": "Technieker",
-   "location": "Unknown"
-  },
   "5a4e4e05dd8fedddd3cf5087cd82262b": {
    "id": "5a4e4e05dd8fedddd3cf5087cd82262b",
    "company": "Columbia Sportswear Company",
@@ -1622,16 +1622,16 @@
    "role": "Sales Advisor 21h",
    "location": "Amsterdam"
   },
-  "12083dbc3ec3569627b67080dd460ed2": {
-   "id": "12083dbc3ec3569627b67080dd460ed2",
-   "company": "Jimmy Choo",
-   "role": "Sales Associate, De Bijenkorf - Amsterdam",
-   "location": "Amsterdam"
-  },
   "9b04855ea4df4e5efc0bc0a80fef8ddf": {
    "id": "9b04855ea4df4e5efc0bc0a80fef8ddf",
    "company": "Konnekt",
    "role": "EMA Scientific Support Assistant (Procedure Assistant)",
+   "location": "Netherlands"
+  },
+  "f1c2bf75f47e98acd8f8a0bb394de544": {
+   "id": "f1c2bf75f47e98acd8f8a0bb394de544",
+   "company": "Konnekt",
+   "role": "EMA Scientific Support Assistant - Interim Support (Procedure Assistant)",
    "location": "Netherlands"
   },
   "281b0ad59cc209683b809c3c29d04064": {
@@ -1771,12 +1771,6 @@
    "company": "Sopra Steria",
    "role": "Administrative Assistant/secretary [26184]",
    "location": "Alphen Aan Den Rijn"
-  },
-  "39b0a2b0e2facad2d64bd2a21f486cfe": {
-   "id": "39b0a2b0e2facad2d64bd2a21f486cfe",
-   "company": "STMicroelectronics",
-   "role": "Administrative Assistant",
-   "location": "Amsterdam"
   },
   "75136906aa2da301902c38be6f43e868": {
    "id": "75136906aa2da301902c38be6f43e868",

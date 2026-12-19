@@ -2934,4 +2934,17 @@
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Verkoopmedewerker Telecom & Mobiel Hoofddorp</td><td>Amsterdam</td><td>2026-12-18</td></tr>
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Verkoopmedewerker Retail Rotterdam Beijerlandselaan</td><td>Alphen Aan Den Rijn</td><td>2026-12-18</td></tr>
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Verkoopmedewerker Huishoudelijke Apparaten Rijswijk</td><td>Alphen Aan Den Rijn</td><td>2026-12-18</td></tr>
+<tr><td>Danone</td><td>Internship: Brand Management Hipro</td><td>Alphen Aan Den Rijn</td><td>2026-12-19</td></tr>
+<tr><td>Danone</td><td>Internship (finance): Eu Logistics Finance Intern</td><td>Hoofddorp +1</td><td>2026-12-19</td></tr>
+<tr><td>armaokchapter.com</td><td>Internship - Ing Financial Markets</td><td>Amsterdam</td><td>2026-12-19</td></tr>
+<tr><td>Koninklijke Philips</td><td>Internship: Ai Agents For Systems Quality Engineering</td><td>Eindhoven</td><td>2026-12-19</td></tr>
+<tr><td>Bynder</td><td>Customer Onboarding Intern</td><td>Amsterdam</td><td>2026-12-19</td></tr>
+<tr><td>HSBC</td><td>Internship Program - Trade Finance</td><td>Amsterdam</td><td>2026-12-19</td></tr>
+<tr><td>MSD</td><td>Intern - Bsc Or Msc Chemistry/ Chemical Engineering/ Biomedical Sciences/ Life Sciences- Pharmaceutical Technology Solutions</td><td>North Brabant</td><td>2026-12-19</td></tr>
+<tr><td>Philips Healthcare</td><td>Internship: Mergers And Acquisitions (non-thesis)</td><td>Amsterdam</td><td>2026-12-19</td></tr>
+<tr><td>Cencora</td><td>Intern</td><td>Veghel Campus</td><td>2026-12-19</td></tr>
+<tr><td>NEM Energy B.V.</td><td>Marketing Intern</td><td>Zoeterwoude +1</td><td>2026-12-19</td></tr>
+<tr><td>Heineken International BV</td><td>Technieker</td><td>Unknown</td><td>2026-12-19</td></tr>
+<tr><td>Jimmy Choo</td><td>Sales Associate, De Bijenkorf - Amsterdam</td><td>Amsterdam</td><td>2026-12-19</td></tr>
+<tr><td>STMicroelectronics</td><td>Administrative Assistant</td><td>Amsterdam</td><td>2026-12-19</td></tr>
 </table>
