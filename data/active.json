@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-19",
- "count": 296,
+ "asOf": "2026-12-20",
+ "count": 291,
  "jobs": {
+  "58e6eb4af4a898dd75caa706b5cfbf6f": {
+   "id": "58e6eb4af4a898dd75caa706b5cfbf6f",
+   "company": "Fortive",
+   "role": "Service Intern",
+   "location": "Netherlands; Eindhoven"
+  },
   "d9098f1da058dabc368d969252501dbf": {
    "id": "d9098f1da058dabc368d969252501dbf",
    "company": "Nestle Ltd",
@@ -44,6 +50,12 @@
    "role": "Global Pr &amp; Influencer Marketing Intern",
    "location": "Amsterdam"
   },
+  "7ceec94e054567babc57c359545fe6c1": {
+   "id": "7ceec94e054567babc57c359545fe6c1",
+   "company": "Koninklijk Nederlands Lucht",
+   "role": "Internship: Advancing Metal Additive Manufacturing For Aerospace Applications: Modelling, Optimization And Monitoring Of L-pbf",
+   "location": "Marknesse +1"
+  },
   "a71f3baf92d58b36f3f2581cd6c83a01": {
    "id": "a71f3baf92d58b36f3f2581cd6c83a01",
    "company": "Avery Dennison Corp",
@@ -61,6 +73,12 @@
    "company": "Arcadis",
    "role": "Intern - Stagiair(e) Sociale Impact",
    "location": "Amersfoort"
+  },
+  "1b2324a4592d53f8d8525a11f044f8e4": {
+   "id": "1b2324a4592d53f8d8525a11f044f8e4",
+   "company": "Fortive Corporation",
+   "role": "Service Intern",
+   "location": "Eindhoven"
   },
   "1c8c02369f94039a8e2236a82e5419bf": {
    "id": "1c8c02369f94039a8e2236a82e5419bf",
@@ -464,24 +482,6 @@
    "role": "Internship: Product Management & Marketing Operations",
    "location": "Alphen Aan Den Rijn"
   },
-  "3f93b44164ed07c589afa8cb9869183a": {
-   "id": "3f93b44164ed07c589afa8cb9869183a",
-   "company": "Avery Dennison",
-   "role": "Internship: Product Management & Marketing Operations",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "d3662f5aca55e231d11daf4e36008aea": {
-   "id": "d3662f5aca55e231d11daf4e36008aea",
-   "company": "Koninklijke Philips",
-   "role": "Internship - People Function Pd",
-   "location": "Eindhoven"
-  },
-  "2aff6cda566ff26c29e7b49ff856c976": {
-   "id": "2aff6cda566ff26c29e7b49ff856c976",
-   "company": "Keune Australia",
-   "role": "Marketing Campaign & Communications Intern",
-   "location": "Amersfoort"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -800,17 +800,23 @@
    "role": "Business Analyst",
    "location": "Amsterdam"
   },
-  "661aa250bfa48fef9f327e9c8d418118": {
-   "id": "661aa250bfa48fef9f327e9c8d418118",
-   "company": "ING",
-   "role": "Internships Equity Capital Markets",
-   "location": "Amsterdam"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "38f8c919632be70af1ac604962724000": {
+   "id": "38f8c919632be70af1ac604962724000",
+   "company": "EnerSys",
+   "role": "Servicemonteur",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "3ccaf273f2e3c306d3bfdc4359301d5e": {
+   "id": "3ccaf273f2e3c306d3bfdc4359301d5e",
+   "company": "Ecolab",
+   "role": "Field Service Specialist",
+   "location": "Friesland +2"
   },
   "b06f5ab17742072238b88902fc3b1dbc": {
    "id": "b06f5ab17742072238b88902fc3b1dbc",
@@ -1280,17 +1286,11 @@
    "role": "Service Monteur Schiphol",
    "location": "Amsterdam"
   },
-  "d6fa185abed91c5f6af7564f64ee972d": {
-   "id": "d6fa185abed91c5f6af7564f64ee972d",
-   "company": "Feenstra Verwarming B.V.",
-   "role": "Servicemonteur",
-   "location": "Amsterdam"
-  },
-  "569b8225928f89d502296a6fd7cf42c3": {
-   "id": "569b8225928f89d502296a6fd7cf42c3",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Reparatie & Servicemedewerker Elektronica Amsterdam West",
-   "location": "Amsterdam"
+  "29424ed176d9a8f66e9c2dcb64d22754": {
+   "id": "29424ed176d9a8f66e9c2dcb64d22754",
+   "company": "H&M",
+   "role": "Verkoopmedewerker - Naaldwijk (26 Uur)",
+   "location": "Alphen Aan Den Rijn"
   },
   "5a4e4e05dd8fedddd3cf5087cd82262b": {
    "id": "5a4e4e05dd8fedddd3cf5087cd82262b",
@@ -1410,12 +1410,6 @@
    "id": "6ae7d704dd3cf85c5dd199e1ba9387a9",
    "company": "H&M",
    "role": "Verkoopmedewerker - Schiedam (vakantiehulp)",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "721261808b48ceb70081d4b44bee152a": {
-   "id": "721261808b48ceb70081d4b44bee152a",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Naaldwijk (26 Uur)",
    "location": "Alphen Aan Den Rijn"
   },
   "1c23dbc407566b76317743a579b036d4": {
@@ -1604,24 +1598,6 @@
    "role": "Delft Verkoopmedewerker Retail Delft 2611 Dc",
    "location": "Alphen Aan Den Rijn"
   },
-  "f5470127a1987a2bc0e16c40c9c45697": {
-   "id": "f5470127a1987a2bc0e16c40c9c45697",
-   "company": "Amplifon",
-   "role": "Verkoopadviseur Oegstgeest",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "4409c9bd746e8d6e1c287117e9f630a6": {
-   "id": "4409c9bd746e8d6e1c287117e9f630a6",
-   "company": "Beter Horen/Amplifon",
-   "role": "Verkoopadviseur Bij Beter Horen Delft",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "bec96a889c16b7643f78eb93a17cccce": {
-   "id": "bec96a889c16b7643f78eb93a17cccce",
-   "company": "H&M",
-   "role": "Sales Advisor 21h",
-   "location": "Amsterdam"
-  },
   "9b04855ea4df4e5efc0bc0a80fef8ddf": {
    "id": "9b04855ea4df4e5efc0bc0a80fef8ddf",
    "company": "Konnekt",
@@ -1765,12 +1741,6 @@
    "company": "Primark",
    "role": "Verkoopmedewerker / Sales Assistant Weekend Eindhoven",
    "location": "Eindhoven"
-  },
-  "115a820079a7148064ffcd7b0a3647f5": {
-   "id": "115a820079a7148064ffcd7b0a3647f5",
-   "company": "Sopra Steria",
-   "role": "Administrative Assistant/secretary [26184]",
-   "location": "Alphen Aan Den Rijn"
   },
   "75136906aa2da301902c38be6f43e868": {
    "id": "75136906aa2da301902c38be6f43e868",

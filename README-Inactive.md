@@ -2947,4 +2947,15 @@
 <tr><td>Heineken International BV</td><td>Technieker</td><td>Unknown</td><td>2026-12-19</td></tr>
 <tr><td>Jimmy Choo</td><td>Sales Associate, De Bijenkorf - Amsterdam</td><td>Amsterdam</td><td>2026-12-19</td></tr>
 <tr><td>STMicroelectronics</td><td>Administrative Assistant</td><td>Amsterdam</td><td>2026-12-19</td></tr>
+<tr><td>Avery Dennison</td><td>Internship: Product Management & Marketing Operations</td><td>Alphen Aan Den Rijn</td><td>2026-12-20</td></tr>
+<tr><td>Koninklijke Philips</td><td>Internship - People Function Pd</td><td>Eindhoven</td><td>2026-12-20</td></tr>
+<tr><td>Keune Australia</td><td>Marketing Campaign & Communications Intern</td><td>Amersfoort</td><td>2026-12-20</td></tr>
+<tr><td>ING</td><td>Internships Equity Capital Markets</td><td>Amsterdam</td><td>2026-12-20</td></tr>
+<tr><td>Feenstra Verwarming B.V.</td><td>Servicemonteur</td><td>Amsterdam</td><td>2026-12-20</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Reparatie & Servicemedewerker Elektronica Amsterdam West</td><td>Amsterdam</td><td>2026-12-20</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Naaldwijk (26 Uur)</td><td>Alphen Aan Den Rijn</td><td>2026-12-20</td></tr>
+<tr><td>Amplifon</td><td>Verkoopadviseur Oegstgeest</td><td>Alphen Aan Den Rijn</td><td>2026-12-20</td></tr>
+<tr><td>Beter Horen/Amplifon</td><td>Verkoopadviseur Bij Beter Horen Delft</td><td>Alphen Aan Den Rijn</td><td>2026-12-20</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 21h</td><td>Amsterdam</td><td>2026-12-20</td></tr>
+<tr><td>Sopra Steria</td><td>Administrative Assistant/secretary [26184]</td><td>Alphen Aan Den Rijn</td><td>2026-12-20</td></tr>
 </table>
