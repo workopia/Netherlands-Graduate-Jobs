@@ -2958,4 +2958,5 @@
 <tr><td>Beter Horen/Amplifon</td><td>Verkoopadviseur Bij Beter Horen Delft</td><td>Alphen Aan Den Rijn</td><td>2026-12-20</td></tr>
 <tr><td>H&M</td><td>Sales Advisor 21h</td><td>Amsterdam</td><td>2026-12-20</td></tr>
 <tr><td>Sopra Steria</td><td>Administrative Assistant/secretary [26184]</td><td>Alphen Aan Den Rijn</td><td>2026-12-20</td></tr>
+<tr><td>Booking Holdings</td><td>Data Scientist Ii - Finance</td><td>Amsterdam</td><td>2026-12-21</td></tr>
 </table>

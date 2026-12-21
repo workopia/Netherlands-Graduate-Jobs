@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-20",
- "count": 291,
+ "asOf": "2026-12-21",
+ "count": 290,
  "jobs": {
   "58e6eb4af4a898dd75caa706b5cfbf6f": {
    "id": "58e6eb4af4a898dd75caa706b5cfbf6f",
@@ -600,12 +600,6 @@
    "id": "b8056c07c1ccdda346a948f35cbe82e9",
    "company": "Vattenfall",
    "role": "Data Scientist Forecasting & Pricing",
-   "location": "Amsterdam"
-  },
-  "d044ee34d54db57ef0a281d1ddb8d976": {
-   "id": "d044ee34d54db57ef0a281d1ddb8d976",
-   "company": "Booking Holdings",
-   "role": "Data Scientist Ii - Finance",
    "location": "Amsterdam"
   },
   "e66614a9f8b069b1eaf2dfb3fada6c8f": {
