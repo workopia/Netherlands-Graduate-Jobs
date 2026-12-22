@@ -1,7 +1,49 @@
 {
- "asOf": "2026-12-21",
- "count": 290,
+ "asOf": "2026-12-22",
+ "count": 288,
  "jobs": {
+  "57abcbb5cf6d6426e24202833dc9cfe8": {
+   "id": "57abcbb5cf6d6426e24202833dc9cfe8",
+   "company": "itinfinance.nl",
+   "role": "Internship – Financial Risk Capital And Analysis",
+   "location": "Cedar"
+  },
+  "153f6d355ab78d108728f22dd1414e95": {
+   "id": "153f6d355ab78d108728f22dd1414e95",
+   "company": "ING",
+   "role": "Internship - Robust And Stable Evidence Retrieval In Retrieval-augmented Generation",
+   "location": "Cedar"
+  },
+  "a1334ee4f326ee41aca743e51efd20b3": {
+   "id": "a1334ee4f326ee41aca743e51efd20b3",
+   "company": "ING",
+   "role": "Internship – Project Management - Sustainability & Circularity / Crefs Nl",
+   "location": "Acanthus"
+  },
+  "8cdf3061bcafca009660f2f2b58d8420": {
+   "id": "8cdf3061bcafca009660f2f2b58d8420",
+   "company": "itinfinance.nl",
+   "role": "Internship - Generative Ai Product Testing",
+   "location": "Cedar"
+  },
+  "9e7141783879d4f38f12afed9502aadd": {
+   "id": "9e7141783879d4f38f12afed9502aadd",
+   "company": "OLAM Food Ingredients (ofi)",
+   "role": "Internship Ofi Cocoa - Branding And Marketing",
+   "location": "Amsterdam"
+  },
+  "6ba7ad45a7ec0d8516a14966e289b0cc": {
+   "id": "6ba7ad45a7ec0d8516a14966e289b0cc",
+   "company": "Bynder",
+   "role": "Social Media & Employee Advocacy Intern",
+   "location": "Amsterdam"
+  },
+  "fb9e4d12c3d197784b1e6392b243b10e": {
+   "id": "fb9e4d12c3d197784b1e6392b243b10e",
+   "company": "itinfinance.nl",
+   "role": "Internship - Mechanical Engineering - Ai-ready Data Centre Cooling",
+   "location": "Wilgenplas"
+  },
   "58e6eb4af4a898dd75caa706b5cfbf6f": {
    "id": "58e6eb4af4a898dd75caa706b5cfbf6f",
    "company": "Fortive",
@@ -440,48 +482,6 @@
    "role": "Internship - Heatsink Application On Advanced Ic Packages",
    "location": "Arnhem"
   },
-  "2ddc8f7cb8afe840caac3fb48f02b57f": {
-   "id": "2ddc8f7cb8afe840caac3fb48f02b57f",
-   "company": "NXP Semiconductors",
-   "role": "Intern",
-   "location": "Eindhoven"
-  },
-  "298c2aa6f78905363e1f3988cf43da0d": {
-   "id": "298c2aa6f78905363e1f3988cf43da0d",
-   "company": "Thermo Fisher Scientific",
-   "role": "Service Automation Intern",
-   "location": "Eindhoven"
-  },
-  "8b2218e356cce6fda9b9a88084752c17": {
-   "id": "8b2218e356cce6fda9b9a88084752c17",
-   "company": "DNV",
-   "role": "Finance & Digital Transformation Intern",
-   "location": "Rotterdam +1"
-  },
-  "bac576ca68f956356e3fa84bc3f151af": {
-   "id": "bac576ca68f956356e3fa84bc3f151af",
-   "company": "Butternut Box",
-   "role": "Influencer Marketing Intern",
-   "location": "Amsterdam"
-  },
-  "edcd1cec050adecacaca9d98bd004040": {
-   "id": "edcd1cec050adecacaca9d98bd004040",
-   "company": "Publicis Sapient",
-   "role": "Intern Retail Media",
-   "location": "Rijnsburgstraat 9"
-  },
-  "96744d67c00e2ec09b45485b11292949": {
-   "id": "96744d67c00e2ec09b45485b11292949",
-   "company": "Arcadis",
-   "role": "Internship - Ai Afstudeerstage",
-   "location": "Arnhem"
-  },
-  "edd222f2e2c24fb643f30687830a5852": {
-   "id": "edd222f2e2c24fb643f30687830a5852",
-   "company": "Avery Dennison Corp",
-   "role": "Internship: Product Management & Marketing Operations",
-   "location": "Alphen Aan Den Rijn"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -674,6 +674,12 @@
    "role": "Business Consulting Traineeship",
    "location": "Randstad"
   },
+  "34f7701efc2e8a3642360b32a3ac8a10": {
+   "id": "34f7701efc2e8a3642360b32a3ac8a10",
+   "company": "Jobgether",
+   "role": "Business Analyst",
+   "location": "Netherlands"
+  },
   "4fe4dbf19fb16f35bc63cc23bc955d3e": {
    "id": "4fe4dbf19fb16f35bc63cc23bc955d3e",
    "company": "Booking Holdings",
@@ -799,6 +805,12 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "55210a77ec7a94ee50882224b303ec21": {
+   "id": "55210a77ec7a94ee50882224b303ec21",
+   "company": "Hilton",
+   "role": "Medewerker Technische Dienst",
+   "location": "Rotterdam +1"
   },
   "38f8c919632be70af1ac604962724000": {
    "id": "38f8c919632be70af1ac604962724000",
@@ -1274,12 +1286,6 @@
    "role": "Field Service Engineer, Data Center Operations",
    "location": "Netherlands"
   },
-  "8e4f1efafe183a52ad2fcaab45781c0f": {
-   "id": "8e4f1efafe183a52ad2fcaab45781c0f",
-   "company": "KONE Croatia",
-   "role": "Service Monteur Schiphol",
-   "location": "Amsterdam"
-  },
   "29424ed176d9a8f66e9c2dcb64d22754": {
    "id": "29424ed176d9a8f66e9c2dcb64d22754",
    "company": "H&M",
@@ -1568,29 +1574,11 @@
    "role": "Sales Associate",
    "location": "Alphen Aan Den Rijn"
   },
-  "a4553ab7085cf163c0b097c63935f31c": {
-   "id": "a4553ab7085cf163c0b097c63935f31c",
-   "company": "H&M",
-   "role": "Verkoopmedewerker - Amsterdam De Dam (31 Uur)",
-   "location": "Amsterdam"
-  },
-  "82eabb6484e42787c8866d536a803eb6": {
-   "id": "82eabb6484e42787c8866d536a803eb6",
-   "company": "H&M",
-   "role": "Sales Advisor 21-26h",
-   "location": "Amsterdam"
-  },
-  "55df0161aff2761cc1e1e21edaafb237": {
-   "id": "55df0161aff2761cc1e1e21edaafb237",
-   "company": "H&M",
-   "role": "Verkoopmedewerker – Amsterdam De Dam (weekend/bijbaan)",
-   "location": "Amsterdam"
-  },
-  "f6028da99b3b3c2f2b6756e00a1c4592": {
-   "id": "f6028da99b3b3c2f2b6756e00a1c4592",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Delft Verkoopmedewerker Retail Delft 2611 Dc",
-   "location": "Alphen Aan Den Rijn"
+  "0f785f53ed01dd679f8356ef35ec7899": {
+   "id": "0f785f53ed01dd679f8356ef35ec7899",
+   "company": "IDEMIA Secure Transactions",
+   "role": "Customer Service Coordinator",
+   "location": "Flintbek +1"
   },
   "9b04855ea4df4e5efc0bc0a80fef8ddf": {
    "id": "9b04855ea4df4e5efc0bc0a80fef8ddf",

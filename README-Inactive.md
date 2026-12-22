@@ -2959,4 +2959,16 @@
 <tr><td>H&M</td><td>Sales Advisor 21h</td><td>Amsterdam</td><td>2026-12-20</td></tr>
 <tr><td>Sopra Steria</td><td>Administrative Assistant/secretary [26184]</td><td>Alphen Aan Den Rijn</td><td>2026-12-20</td></tr>
 <tr><td>Booking Holdings</td><td>Data Scientist Ii - Finance</td><td>Amsterdam</td><td>2026-12-21</td></tr>
+<tr><td>NXP Semiconductors</td><td>Intern</td><td>Eindhoven</td><td>2026-12-22</td></tr>
+<tr><td>Thermo Fisher Scientific</td><td>Service Automation Intern</td><td>Eindhoven</td><td>2026-12-22</td></tr>
+<tr><td>DNV</td><td>Finance & Digital Transformation Intern</td><td>Rotterdam +1</td><td>2026-12-22</td></tr>
+<tr><td>Butternut Box</td><td>Influencer Marketing Intern</td><td>Amsterdam</td><td>2026-12-22</td></tr>
+<tr><td>Publicis Sapient</td><td>Intern Retail Media</td><td>Rijnsburgstraat 9</td><td>2026-12-22</td></tr>
+<tr><td>Arcadis</td><td>Internship - Ai Afstudeerstage</td><td>Arnhem</td><td>2026-12-22</td></tr>
+<tr><td>Avery Dennison Corp</td><td>Internship: Product Management & Marketing Operations</td><td>Alphen Aan Den Rijn</td><td>2026-12-22</td></tr>
+<tr><td>KONE Croatia</td><td>Service Monteur Schiphol</td><td>Amsterdam</td><td>2026-12-22</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker - Amsterdam De Dam (31 Uur)</td><td>Amsterdam</td><td>2026-12-22</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 21-26h</td><td>Amsterdam</td><td>2026-12-22</td></tr>
+<tr><td>H&M</td><td>Verkoopmedewerker – Amsterdam De Dam (weekend/bijbaan)</td><td>Amsterdam</td><td>2026-12-22</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Delft Verkoopmedewerker Retail Delft 2611 Dc</td><td>Alphen Aan Den Rijn</td><td>2026-12-22</td></tr>
 </table>
