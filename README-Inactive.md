@@ -2971,4 +2971,13 @@
 <tr><td>H&M</td><td>Sales Advisor 21-26h</td><td>Amsterdam</td><td>2026-12-22</td></tr>
 <tr><td>H&M</td><td>Verkoopmedewerker – Amsterdam De Dam (weekend/bijbaan)</td><td>Amsterdam</td><td>2026-12-22</td></tr>
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Delft Verkoopmedewerker Retail Delft 2611 Dc</td><td>Alphen Aan Den Rijn</td><td>2026-12-22</td></tr>
+<tr><td>Airi Quideer</td><td>Intern Hr</td><td>Lelystad +1</td><td>2026-12-23</td></tr>
+<tr><td>adidas AG</td><td>Intern - Global Ecom Trading</td><td>Amsterdam</td><td>2026-12-23</td></tr>
+<tr><td>VANDERLANDE INDUSTRIES</td><td>Internship: Building The Future Of Work With Low-code Ai Skills For Vanderlande</td><td>S Hertogenbosch</td><td>2026-12-23</td></tr>
+<tr><td>NXP Semiconductors</td><td>Internship - Heatsink Application On Advanced Ic Packages</td><td>Arnhem</td><td>2026-12-23</td></tr>
+<tr><td>Ecolab</td><td>Field Service Specialist - F&b</td><td>Utrecht +1</td><td>2026-12-23</td></tr>
+<tr><td>Johnson Controls Inc</td><td>Fire Detection Service Technician</td><td>Alphen Aan Den Rijn</td><td>2026-12-23</td></tr>
+<tr><td>Apple</td><td>Field Service Engineer, Data Center Operations</td><td>Netherlands</td><td>2026-12-23</td></tr>
+<tr><td>Tempur Sealy International</td><td>Multi-store Sales Associate</td><td>Amsterdam</td><td>2026-12-23</td></tr>
+<tr><td>Legocareersvirginia</td><td>Sales Associate</td><td>Alphen Aan Den Rijn</td><td>2026-12-23</td></tr>
 </table>

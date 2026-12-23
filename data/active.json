@@ -1,7 +1,31 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "count": 288,
  "jobs": {
+  "1287f9bf539ee4a7b2c71572b999909b": {
+   "id": "1287f9bf539ee4a7b2c71572b999909b",
+   "company": "ING",
+   "role": "Internship - Hr People Analytics",
+   "location": "Cedar"
+  },
+  "f3a5f581162420f80f01bd59f342a913": {
+   "id": "f3a5f581162420f80f01bd59f342a913",
+   "company": "Coty Inc",
+   "role": "Marketing Merchandising Intern",
+   "location": "Amsterdam"
+  },
+  "7eb047b16c78a38da463c39330bcb6b4": {
+   "id": "7eb047b16c78a38da463c39330bcb6b4",
+   "company": "Caldic B.V",
+   "role": "Communications Intern",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "d527ccc7cc1f2893f02fb0e1d812ae40": {
+   "id": "d527ccc7cc1f2893f02fb0e1d812ae40",
+   "company": "Volvo Group",
+   "role": "Internship - Business Intelligence",
+   "location": "Oostakker"
+  },
   "57abcbb5cf6d6426e24202833dc9cfe8": {
    "id": "57abcbb5cf6d6426e24202833dc9cfe8",
    "company": "itinfinance.nl",
@@ -458,30 +482,6 @@
    "role": "Service Automation Intern",
    "location": "Eindhoven +1"
   },
-  "0455da8436e71f888d601e67bd0d10f9": {
-   "id": "0455da8436e71f888d601e67bd0d10f9",
-   "company": "Airi Quideer",
-   "role": "Intern Hr",
-   "location": "Lelystad +1"
-  },
-  "72c1e6308204e14c629cd1631365a752": {
-   "id": "72c1e6308204e14c629cd1631365a752",
-   "company": "adidas AG",
-   "role": "Intern - Global Ecom Trading",
-   "location": "Amsterdam"
-  },
-  "58a17a64dba8a6a370be5b15f3cdc5c1": {
-   "id": "58a17a64dba8a6a370be5b15f3cdc5c1",
-   "company": "VANDERLANDE INDUSTRIES",
-   "role": "Internship: Building The Future Of Work With Low-code Ai Skills For Vanderlande",
-   "location": "S Hertogenbosch"
-  },
-  "d181268d4a10e4bc908f86b6f48cd7a2": {
-   "id": "d181268d4a10e4bc908f86b6f48cd7a2",
-   "company": "NXP Semiconductors",
-   "role": "Internship - Heatsink Application On Advanced Ic Packages",
-   "location": "Arnhem"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -674,6 +674,12 @@
    "role": "Business Consulting Traineeship",
    "location": "Randstad"
   },
+  "6fe5156d8a9e5a4a57417e0f7dc272ed": {
+   "id": "6fe5156d8a9e5a4a57417e0f7dc272ed",
+   "company": "Konnekt",
+   "role": "TDT-89: EMA Change Management Specialist (Lean Agile Centre of Excellence)",
+   "location": "Netherlands"
+  },
   "34f7701efc2e8a3642360b32a3ac8a10": {
    "id": "34f7701efc2e8a3642360b32a3ac8a10",
    "company": "Jobgether",
@@ -805,6 +811,24 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "9b76240085e017109977bd2f431fcfac": {
+   "id": "9b76240085e017109977bd2f431fcfac",
+   "company": "Bunge Global",
+   "role": "Wtb Monteur - Allround Maintenance Technician",
+   "location": "Rotterdam +2"
+  },
+  "b56f1e0be695b28a75ac2183c9d62b01": {
+   "id": "b56f1e0be695b28a75ac2183c9d62b01",
+   "company": "Ecolab",
+   "role": "Field Service Specialist - F&b",
+   "location": "Noord"
+  },
+  "24b0d02442d66ac0f84648be931a9d2f": {
+   "id": "24b0d02442d66ac0f84648be931a9d2f",
+   "company": "JBT Marel",
+   "role": "Field Service Engineer Ii",
+   "location": "Netherlands"
   },
   "55210a77ec7a94ee50882224b303ec21": {
    "id": "55210a77ec7a94ee50882224b303ec21",
@@ -1033,12 +1057,6 @@
    "company": "MediamarktSaturn - Webshop Foundation",
    "role": "Reparatie & Servicemedewerker Elektronica Alphen Aan Den Rijn",
    "location": "Alphen Aan Den Rijn"
-  },
-  "985d4490585687f6e54104c3add3cfe1": {
-   "id": "985d4490585687f6e54104c3add3cfe1",
-   "company": "Ecolab",
-   "role": "Field Service Specialist - F&b",
-   "location": "Utrecht +1"
   },
   "d839aaf0a05f2f773296689b7f37e457": {
    "id": "d839aaf0a05f2f773296689b7f37e457",
@@ -1273,18 +1291,6 @@
    "company": "VistaCreate",
    "role": "Allround Monteur/storingsmonteur/onderhoudsmonteur",
    "location": "Venlo"
-  },
-  "680df9083dd6c991d874be941a3e0117": {
-   "id": "680df9083dd6c991d874be941a3e0117",
-   "company": "Johnson Controls Inc",
-   "role": "Fire Detection Service Technician",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "26e801ded199e3f81e6f3090fde1cf8b": {
-   "id": "26e801ded199e3f81e6f3090fde1cf8b",
-   "company": "Apple",
-   "role": "Field Service Engineer, Data Center Operations",
-   "location": "Netherlands"
   },
   "29424ed176d9a8f66e9c2dcb64d22754": {
    "id": "29424ed176d9a8f66e9c2dcb64d22754",
@@ -1562,17 +1568,11 @@
    "role": "Verkoopmedewerker",
    "location": "Amsterdam"
   },
-  "071a1e8c82907614d02e6786b1ee4f7b": {
-   "id": "071a1e8c82907614d02e6786b1ee4f7b",
-   "company": "Tempur Sealy International",
-   "role": "Multi-store Sales Associate",
-   "location": "Amsterdam"
-  },
-  "060bea8abf26742d1c4931afb1b2ff6e": {
-   "id": "060bea8abf26742d1c4931afb1b2ff6e",
-   "company": "Legocareersvirginia",
-   "role": "Sales Associate",
-   "location": "Alphen Aan Den Rijn"
+  "8a884329e07f303c23fc61d7d23dcd2a": {
+   "id": "8a884329e07f303c23fc61d7d23dcd2a",
+   "company": "Konnekt",
+   "role": "AF-257: EMA Administrative Assistant (Legal Department)",
+   "location": "Netherlands"
   },
   "0f785f53ed01dd679f8356ef35ec7899": {
    "id": "0f785f53ed01dd679f8356ef35ec7899",
