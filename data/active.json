@@ -1,7 +1,55 @@
 {
- "asOf": "2026-12-23",
- "count": 288,
+ "asOf": "2026-12-24",
+ "count": 290,
  "jobs": {
+  "0f8f2deb63be408e0f71ea1f4788d081": {
+   "id": "0f8f2deb63be408e0f71ea1f4788d081",
+   "company": "Nestle SA",
+   "role": "Supply Chain Intern",
+   "location": "Amsterdam"
+  },
+  "21eb5b43e8e3630994e875761e3db66f": {
+   "id": "21eb5b43e8e3630994e875761e3db66f",
+   "company": "Euronext Technologies SaS",
+   "role": "Legal Intern",
+   "location": "Amsterdam"
+  },
+  "d30a00817f60973bcee62e8b59c49a7e": {
+   "id": "d30a00817f60973bcee62e8b59c49a7e",
+   "company": "Marriott International",
+   "role": "Human Resources Intern",
+   "location": "Amsterdam"
+  },
+  "39f0bda459f6879b8d24c2a675d0e409": {
+   "id": "39f0bda459f6879b8d24c2a675d0e409",
+   "company": "Hilton",
+   "role": "Front Office Intern",
+   "location": "Amsterdam"
+  },
+  "32403e9aef8fb31534e3c85381ff1451": {
+   "id": "32403e9aef8fb31534e3c85381ff1451",
+   "company": "Hilton",
+   "role": "Finance Intern",
+   "location": "Amsterdam"
+  },
+  "3fe59d0955af5c27213b957ba5b2d0a1": {
+   "id": "3fe59d0955af5c27213b957ba5b2d0a1",
+   "company": "Hilton Worldwide",
+   "role": "Front Office Intern",
+   "location": "Amsterdam"
+  },
+  "1cf2fc6cdadac63936198ca3ad9db55e": {
+   "id": "1cf2fc6cdadac63936198ca3ad9db55e",
+   "company": "Hilton Worldwide",
+   "role": "Finance Intern",
+   "location": "Amsterdam"
+  },
+  "82aaaff359f87a49c7f80e713946f7d5": {
+   "id": "82aaaff359f87a49c7f80e713946f7d5",
+   "company": "Azerion Gaming",
+   "role": "Content Marketing Intern",
+   "location": "Schiphol +2"
+  },
   "1287f9bf539ee4a7b2c71572b999909b": {
    "id": "1287f9bf539ee4a7b2c71572b999909b",
    "company": "ING",
@@ -194,12 +242,6 @@
    "role": "Food And Beverage Intern",
    "location": "Amersfoort"
   },
-  "065003bae291219b70885b062b58843a": {
-   "id": "065003bae291219b70885b062b58843a",
-   "company": "Hilton",
-   "role": "Front Office Intern",
-   "location": "Amersfoort"
-  },
   "869c0f636dd99d0a6cf018888e2b723a": {
    "id": "869c0f636dd99d0a6cf018888e2b723a",
    "company": "Hilton Worldwide",
@@ -210,12 +252,6 @@
    "id": "f91d46a90eff9033eca2ef60734b7c54",
    "company": "Hilton Worldwide",
    "role": "Hilton Meetings Intern",
-   "location": "Amersfoort"
-  },
-  "329751ceca684c09883e75815968571e": {
-   "id": "329751ceca684c09883e75815968571e",
-   "company": "Hilton Worldwide",
-   "role": "Front Office Intern",
    "location": "Amersfoort"
   },
   "828450845abfc1c1e57281a444dc0c21": {
@@ -446,42 +482,6 @@
    "role": "Service Excellence Intern",
    "location": "Eindhoven"
   },
-  "30441aaa1211ef4a4e1fa09717a48a29": {
-   "id": "30441aaa1211ef4a4e1fa09717a48a29",
-   "company": "Danone",
-   "role": "Microbiology &amp; Fermentation Intern",
-   "location": "Utrecht +1"
-  },
-  "1c851df7977f97138a8120d45396b135": {
-   "id": "1c851df7977f97138a8120d45396b135",
-   "company": "Damen Global Support B.V",
-   "role": "Internship: Solution Developer",
-   "location": "S Hertogenbosch"
-  },
-  "0d76ce1beac830953f22d6301b004231": {
-   "id": "0d76ce1beac830953f22d6301b004231",
-   "company": "Bdrthermeagroup",
-   "role": "Hr Stagiair",
-   "location": "Apeldoorn +1"
-  },
-  "f7de18483fcbc8a4d83eeed3cea9c579": {
-   "id": "f7de18483fcbc8a4d83eeed3cea9c579",
-   "company": "Secrid",
-   "role": "Stagiair Concept Designstagesecrid Hq",
-   "location": "Den Haag"
-  },
-  "e3e7c79c44a47311194d4c8faf37363c": {
-   "id": "e3e7c79c44a47311194d4c8faf37363c",
-   "company": "Arcadis",
-   "role": "Internship - Stagiair Oppervlaktewater Modellering",
-   "location": "Arnhem"
-  },
-  "7ba0e6e128ae25cf609296ddbf9ac6a2": {
-   "id": "7ba0e6e128ae25cf609296ddbf9ac6a2",
-   "company": "PPD (Thermo Fisher)",
-   "role": "Service Automation Intern",
-   "location": "Eindhoven +1"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -524,6 +524,12 @@
    "role": "Backend Developer (Typescript/Python)",
    "location": "Amsterdam"
   },
+  "a017cb194ae66ad0f27dd09dbe7780c3": {
+   "id": "a017cb194ae66ad0f27dd09dbe7780c3",
+   "company": "Just Eat Takeaway",
+   "role": "Data Scientist",
+   "location": "Amsterdam"
+  },
   "2cf0d16f28fb55ce53486bbf8c16c2b4": {
    "id": "2cf0d16f28fb55ce53486bbf8c16c2b4",
    "company": "ING",
@@ -553,12 +559,6 @@
    "company": "Nestlé Ltd",
    "role": "Masterdata Analyst",
    "location": "Netherlands"
-  },
-  "cd3edaaa01023ae6e31ddc1b14c3f140": {
-   "id": "cd3edaaa01023ae6e31ddc1b14c3f140",
-   "company": "Just Eat Takeaway",
-   "role": "Data Scientist",
-   "location": "Amsterdam"
   },
   "f8d761abf3182b27bba8851ffa24dbaa": {
    "id": "f8d761abf3182b27bba8851ffa24dbaa",
@@ -673,6 +673,18 @@
    "company": "CGI",
    "role": "Business Consulting Traineeship",
    "location": "Randstad"
+  },
+  "4b20eb8edb1fd939db1d434f78d91708": {
+   "id": "4b20eb8edb1fd939db1d434f78d91708",
+   "company": "Moelis & Company",
+   "role": "Associate, Agriculture, Investment Banking - Amsterdam",
+   "location": "Amsterdam"
+  },
+  "49c8227bf66ca030f5e30a7e2f38f2a8": {
+   "id": "49c8227bf66ca030f5e30a7e2f38f2a8",
+   "company": "Accenture",
+   "role": "Ecosystem Resale Enablement Analyst",
+   "location": "Amsterdam"
   },
   "6fe5156d8a9e5a4a57417e0f7dc272ed": {
    "id": "6fe5156d8a9e5a4a57417e0f7dc272ed",
@@ -811,6 +823,12 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "0f043230f58922aafb6638f501d80aa8": {
+   "id": "0f043230f58922aafb6638f501d80aa8",
+   "company": "DePuy Synthes (Johnson & Johnson)",
+   "role": "Maintenance Engineer - Quality",
+   "location": "Leiden +2"
   },
   "9b76240085e017109977bd2f431fcfac": {
    "id": "9b76240085e017109977bd2f431fcfac",
@@ -1286,12 +1304,6 @@
    "role": "Elektromechanieker Vaste Nacht",
    "location": "Unknown"
   },
-  "5290a194380f5dbb9ff707e08ab575a4": {
-   "id": "5290a194380f5dbb9ff707e08ab575a4",
-   "company": "VistaCreate",
-   "role": "Allround Monteur/storingsmonteur/onderhoudsmonteur",
-   "location": "Venlo"
-  },
   "29424ed176d9a8f66e9c2dcb64d22754": {
    "id": "29424ed176d9a8f66e9c2dcb64d22754",
    "company": "H&M",
@@ -1562,11 +1574,11 @@
    "role": "Sales Associate - 32h - Dbk Rotterdam",
    "location": "Alphen Aan Den Rijn"
   },
-  "26599900a1492cfeb79058a2384fb28f": {
-   "id": "26599900a1492cfeb79058a2384fb28f",
-   "company": "MKC Moto",
-   "role": "Verkoopmedewerker",
-   "location": "Amsterdam"
+  "dc6446ae1dbc6053f865912210a9180a": {
+   "id": "dc6446ae1dbc6053f865912210a9180a",
+   "company": "KONE GmbH",
+   "role": "Contract Specialist",
+   "location": "Den Haag +1"
   },
   "8a884329e07f303c23fc61d7d23dcd2a": {
    "id": "8a884329e07f303c23fc61d7d23dcd2a",

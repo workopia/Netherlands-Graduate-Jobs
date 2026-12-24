@@ -2980,4 +2980,15 @@
 <tr><td>Apple</td><td>Field Service Engineer, Data Center Operations</td><td>Netherlands</td><td>2026-12-23</td></tr>
 <tr><td>Tempur Sealy International</td><td>Multi-store Sales Associate</td><td>Amsterdam</td><td>2026-12-23</td></tr>
 <tr><td>Legocareersvirginia</td><td>Sales Associate</td><td>Alphen Aan Den Rijn</td><td>2026-12-23</td></tr>
+<tr><td>Hilton</td><td>Front Office Intern</td><td>Amersfoort</td><td>2026-12-24</td></tr>
+<tr><td>Hilton Worldwide</td><td>Front Office Intern</td><td>Amersfoort</td><td>2026-12-24</td></tr>
+<tr><td>Danone</td><td>Microbiology &amp; Fermentation Intern</td><td>Utrecht +1</td><td>2026-12-24</td></tr>
+<tr><td>Damen Global Support B.V</td><td>Internship: Solution Developer</td><td>S Hertogenbosch</td><td>2026-12-24</td></tr>
+<tr><td>Bdrthermeagroup</td><td>Hr Stagiair</td><td>Apeldoorn +1</td><td>2026-12-24</td></tr>
+<tr><td>Secrid</td><td>Stagiair Concept Designstagesecrid Hq</td><td>Den Haag</td><td>2026-12-24</td></tr>
+<tr><td>Arcadis</td><td>Internship - Stagiair Oppervlaktewater Modellering</td><td>Arnhem</td><td>2026-12-24</td></tr>
+<tr><td>PPD (Thermo Fisher)</td><td>Service Automation Intern</td><td>Eindhoven +1</td><td>2026-12-24</td></tr>
+<tr><td>Just Eat Takeaway</td><td>Data Scientist</td><td>Amsterdam</td><td>2026-12-24</td></tr>
+<tr><td>VistaCreate</td><td>Allround Monteur/storingsmonteur/onderhoudsmonteur</td><td>Venlo</td><td>2026-12-24</td></tr>
+<tr><td>MKC Moto</td><td>Verkoopmedewerker</td><td>Amsterdam</td><td>2026-12-24</td></tr>
 </table>
