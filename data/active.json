@@ -1,7 +1,43 @@
 {
- "asOf": "2026-12-24",
- "count": 290,
+ "asOf": "2026-12-25",
+ "count": 289,
  "jobs": {
+  "5eeff68cec4796efb918b2882e385d73": {
+   "id": "5eeff68cec4796efb918b2882e385d73",
+   "company": "Heineken International BV",
+   "role": "Internship - Global Leadership Development",
+   "location": "Amsterdam"
+  },
+  "0108a1eac6bb108fe75564a5f98a27db": {
+   "id": "0108a1eac6bb108fe75564a5f98a27db",
+   "company": "KraftHeinz",
+   "role": "Value Creation Intern",
+   "location": "Amsterdam"
+  },
+  "86bac84fc920011ad4d8280036397f1b": {
+   "id": "86bac84fc920011ad4d8280036397f1b",
+   "company": "Exclusive Networks",
+   "role": "Marketing & Communicatie Stagiair(e)",
+   "location": "Son"
+  },
+  "00bbdd4265a1b3a0ef197b2c16c242f3": {
+   "id": "00bbdd4265a1b3a0ef197b2c16c242f3",
+   "company": "Coty Inc",
+   "role": "Digital Shelf Excellence Europe Intern",
+   "location": "Amsterdam"
+  },
+  "6e406cff90799d5bff2f5fd2008f8b66": {
+   "id": "6e406cff90799d5bff2f5fd2008f8b66",
+   "company": "Shell Energy UK",
+   "role": "Automation Intern",
+   "location": "Alphen Aan Den Rijn"
+  },
+  "ae4831df6d28084c43ee75960776d4cb": {
+   "id": "ae4831df6d28084c43ee75960776d4cb",
+   "company": "Shell Energy UK",
+   "role": "Digital Intern",
+   "location": "Alphen Aan Den Rijn"
+  },
   "0f8f2deb63be408e0f71ea1f4788d081": {
    "id": "0f8f2deb63be408e0f71ea1f4788d081",
    "company": "Nestle SA",
@@ -446,42 +482,6 @@
    "role": "Stage Mest En Mineralen Oss",
    "location": "Oss +1"
   },
-  "28abcc02f2a74c31459f89815bfa9e9c": {
-   "id": "28abcc02f2a74c31459f89815bfa9e9c",
-   "company": "GlobalFoundries",
-   "role": "Intern - Ai Runtime Software",
-   "location": "Eindhoven"
-  },
-  "0c1827db978489d8d14250d6ae719c51": {
-   "id": "0c1827db978489d8d14250d6ae719c51",
-   "company": "itinfinance.nl",
-   "role": "Internship - Innovation - Process Optimisation",
-   "location": "Acanthus"
-  },
-  "025e93f72d9f10ed0768442191d91b1c": {
-   "id": "025e93f72d9f10ed0768442191d91b1c",
-   "company": "Park Hyatt Melbourne",
-   "role": "Sales & Marketing Internship",
-   "location": "Amsterdam +1"
-  },
-  "ab5184ae59b23a12ebab63bfa2e3cbad": {
-   "id": "ab5184ae59b23a12ebab63bfa2e3cbad",
-   "company": "Dow Jones and Company",
-   "role": "Spring 2027 Internship Program - People Team Intern",
-   "location": "Netherlands"
-  },
-  "d3142ec9c38ca5fe6a71d07dfea5f7ab": {
-   "id": "d3142ec9c38ca5fe6a71d07dfea5f7ab",
-   "company": "Dow Jones and Company",
-   "role": "Spring 2027 Internship Program - Client Support Intern",
-   "location": "Netherlands"
-  },
-  "b8e7226827e7e4919e870756c2206912": {
-   "id": "b8e7226827e7e4919e870756c2206912",
-   "company": "Signify",
-   "role": "Service Excellence Intern",
-   "location": "Eindhoven"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -823,6 +823,12 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "8958e0f9db1bef1ca2d943c2d3222138": {
+   "id": "8958e0f9db1bef1ca2d943c2d3222138",
+   "company": "Nearfield Instruments B.V",
+   "role": "Facility Technician - Cleanrooms & Facilities (6-month Contract)",
+   "location": "Rotterdam +1"
   },
   "0f043230f58922aafb6638f501d80aa8": {
    "id": "0f043230f58922aafb6638f501d80aa8",
@@ -1298,12 +1304,6 @@
    "role": "066 Maintenance - Maintenance Technician Electrical",
    "location": "Netherlands"
   },
-  "a97c23a0b07ae86c7d31145e9cd26a09": {
-   "id": "a97c23a0b07ae86c7d31145e9cd26a09",
-   "company": "Arvesta",
-   "role": "Elektromechanieker Vaste Nacht",
-   "location": "Unknown"
-  },
   "29424ed176d9a8f66e9c2dcb64d22754": {
    "id": "29424ed176d9a8f66e9c2dcb64d22754",
    "company": "H&M",
@@ -1566,12 +1566,6 @@
    "id": "44a0592be5b6a8e130f663293502d281",
    "company": "Parfumerie Douglas Nederland",
    "role": "Service Assistantparttimerotterdam Zuidplein",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "c78472d1af3f158302461de5a7d933d0": {
-   "id": "c78472d1af3f158302461de5a7d933d0",
-   "company": "Ralph Lauren",
-   "role": "Sales Associate - 32h - Dbk Rotterdam",
    "location": "Alphen Aan Den Rijn"
   },
   "dc6446ae1dbc6053f865912210a9180a": {

@@ -2991,4 +2991,12 @@
 <tr><td>Just Eat Takeaway</td><td>Data Scientist</td><td>Amsterdam</td><td>2026-12-24</td></tr>
 <tr><td>VistaCreate</td><td>Allround Monteur/storingsmonteur/onderhoudsmonteur</td><td>Venlo</td><td>2026-12-24</td></tr>
 <tr><td>MKC Moto</td><td>Verkoopmedewerker</td><td>Amsterdam</td><td>2026-12-24</td></tr>
+<tr><td>GlobalFoundries</td><td>Intern - Ai Runtime Software</td><td>Eindhoven</td><td>2026-12-25</td></tr>
+<tr><td>itinfinance.nl</td><td>Internship - Innovation - Process Optimisation</td><td>Acanthus</td><td>2026-12-25</td></tr>
+<tr><td>Park Hyatt Melbourne</td><td>Sales & Marketing Internship</td><td>Amsterdam +1</td><td>2026-12-25</td></tr>
+<tr><td>Dow Jones and Company</td><td>Spring 2027 Internship Program - People Team Intern</td><td>Netherlands</td><td>2026-12-25</td></tr>
+<tr><td>Dow Jones and Company</td><td>Spring 2027 Internship Program - Client Support Intern</td><td>Netherlands</td><td>2026-12-25</td></tr>
+<tr><td>Signify</td><td>Service Excellence Intern</td><td>Eindhoven</td><td>2026-12-25</td></tr>
+<tr><td>Arvesta</td><td>Elektromechanieker Vaste Nacht</td><td>Unknown</td><td>2026-12-25</td></tr>
+<tr><td>Ralph Lauren</td><td>Sales Associate - 32h - Dbk Rotterdam</td><td>Alphen Aan Den Rijn</td><td>2026-12-25</td></tr>
 </table>
