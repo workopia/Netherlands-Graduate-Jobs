@@ -9,11 +9,11 @@
   "site_slug": "netherlands",
   "lang": "nl",
   "site_live": false,
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
-  "country_live_total": 2541,
-  "generated_at": "2026-12-25T00:08:57.599Z"
+  "country_live_total": 2539,
+  "generated_at": "2026-12-26T00:08:50.484Z"
  },
  "categories": [
   {
@@ -74,6 +74,23 @@
   }
  ],
  "listings": [
+  {
+   "salary_display": null,
+   "id": "1cf19eac4216040c392e32e0391c62b7",
+   "source": "Workopia",
+   "company_name": "ALSTOM TRANSPORT SA",
+   "company_hi_slug": "alstom-transport-sa",
+   "title": "Hr Stagiaire",
+   "location": "Rotterdam +1",
+   "skills": "HR support, project assistance",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-25T07:07:18.623Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/1cf19eac4216040c392e32e0391c62b7",
+   "category": "grad",
+   "tier": "Intern"
+  },
   {
    "salary_display": null,
    "id": "5eeff68cec4796efb918b2882e385d73",
@@ -1418,23 +1435,6 @@
    "tier": "Intern"
   },
   {
-   "salary_display": "€40,000",
-   "id": "24f3ca977485e8bc4f8362d4b3855ba2",
-   "source": "Workopia",
-   "company_name": "Royal Agrifirm Group",
-   "company_hi_slug": "royal-agrifirm-group",
-   "title": "Stage Mest En Mineralen Oss",
-   "location": "Oss +1",
-   "skills": "fertilizer application, customer service",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-12-11T14:50:27.286Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/24f3ca977485e8bc4f8362d4b3855ba2",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
    "salary_display": null,
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "source": "Workopia",
@@ -1758,23 +1758,6 @@
    "tier": "Entry-level"
   },
   {
-   "salary_display": "€4,862–6,077/mo",
-   "id": "b8056c07c1ccdda346a948f35cbe82e9",
-   "source": "Workopia",
-   "company_name": "Vattenfall",
-   "company_hi_slug": "vattenfall",
-   "title": "Data Scientist Forecasting & Pricing",
-   "location": "Amsterdam",
-   "skills": "Python programming, machine learning",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-26T09:30:16.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/b8056c07c1ccdda346a948f35cbe82e9",
-   "category": "data",
-   "tier": "Entry-level"
-  },
-  {
    "salary_display": null,
    "id": "e66614a9f8b069b1eaf2dfb3fada6c8f",
    "source": "Workopia",
@@ -1958,23 +1941,6 @@
    "date_posted": "2026-11-01T22:27:29.606Z",
    "active": true,
    "url": "https://workopia.io/jobs/bbbb7815b8b491c67e32170205a615fb",
-   "category": "finance",
-   "tier": "Graduate"
-  },
-  {
-   "salary_display": null,
-   "id": "53d3700f66298e5302b0606fd22e98e6",
-   "source": "Workopia",
-   "company_name": "CGI",
-   "company_hi_slug": "cgi",
-   "title": "Business Consulting Traineeship",
-   "location": "Randstad",
-   "skills": "analytical thinking, digital transformation",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-27T00:00:00.000Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/53d3700f66298e5302b0606fd22e98e6",
    "category": "finance",
    "tier": "Graduate"
   },

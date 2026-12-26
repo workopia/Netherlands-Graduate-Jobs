@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-25",
- "count": 289,
+ "asOf": "2026-12-26",
+ "count": 287,
  "jobs": {
+  "1cf19eac4216040c392e32e0391c62b7": {
+   "id": "1cf19eac4216040c392e32e0391c62b7",
+   "company": "ALSTOM TRANSPORT SA",
+   "role": "Hr Stagiaire",
+   "location": "Rotterdam +1"
+  },
   "5eeff68cec4796efb918b2882e385d73": {
    "id": "5eeff68cec4796efb918b2882e385d73",
    "company": "Heineken International BV",
@@ -476,12 +482,6 @@
    "role": "Internship Controlling",
    "location": "Alphen Aan Den Rijn"
   },
-  "24f3ca977485e8bc4f8362d4b3855ba2": {
-   "id": "24f3ca977485e8bc4f8362d4b3855ba2",
-   "company": "Royal Agrifirm Group",
-   "role": "Stage Mest En Mineralen Oss",
-   "location": "Oss +1"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -596,12 +596,6 @@
    "role": "Junior Data Integrity Analyst (1-year Contract)",
    "location": "Amsterdam"
   },
-  "b8056c07c1ccdda346a948f35cbe82e9": {
-   "id": "b8056c07c1ccdda346a948f35cbe82e9",
-   "company": "Vattenfall",
-   "role": "Data Scientist Forecasting & Pricing",
-   "location": "Amsterdam"
-  },
   "e66614a9f8b069b1eaf2dfb3fada6c8f": {
    "id": "e66614a9f8b069b1eaf2dfb3fada6c8f",
    "company": "Sia Partners",
@@ -667,12 +661,6 @@
    "company": "FTI Consulting",
    "role": "Graduate Associate, Business Transformation, Corporate Finance",
    "location": "Amsterdam"
-  },
-  "53d3700f66298e5302b0606fd22e98e6": {
-   "id": "53d3700f66298e5302b0606fd22e98e6",
-   "company": "CGI",
-   "role": "Business Consulting Traineeship",
-   "location": "Randstad"
   },
   "4b20eb8edb1fd939db1d434f78d91708": {
    "id": "4b20eb8edb1fd939db1d434f78d91708",

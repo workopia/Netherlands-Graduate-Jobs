@@ -2999,4 +2999,7 @@
 <tr><td>Signify</td><td>Service Excellence Intern</td><td>Eindhoven</td><td>2026-12-25</td></tr>
 <tr><td>Arvesta</td><td>Elektromechanieker Vaste Nacht</td><td>Unknown</td><td>2026-12-25</td></tr>
 <tr><td>Ralph Lauren</td><td>Sales Associate - 32h - Dbk Rotterdam</td><td>Alphen Aan Den Rijn</td><td>2026-12-25</td></tr>
+<tr><td>Royal Agrifirm Group</td><td>Stage Mest En Mineralen Oss</td><td>Oss +1</td><td>2026-12-26</td></tr>
+<tr><td>Vattenfall</td><td>Data Scientist Forecasting & Pricing</td><td>Amsterdam</td><td>2026-12-26</td></tr>
+<tr><td>CGI</td><td>Business Consulting Traineeship</td><td>Randstad</td><td>2026-12-26</td></tr>
 </table>
