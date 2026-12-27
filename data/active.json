@@ -1,12 +1,18 @@
 {
- "asOf": "2026-12-26",
- "count": 287,
+ "asOf": "2026-12-27",
+ "count": 284,
  "jobs": {
   "1cf19eac4216040c392e32e0391c62b7": {
    "id": "1cf19eac4216040c392e32e0391c62b7",
    "company": "ALSTOM TRANSPORT SA",
    "role": "Hr Stagiaire",
    "location": "Rotterdam +1"
+  },
+  "2f1d8845326cb92752fd39549363f7c7": {
+   "id": "2f1d8845326cb92752fd39549363f7c7",
+   "company": "ServiceNow",
+   "role": "Intern - Outbound Product Manager - Product Mgmt Mgr - Outbound",
+   "location": "Amsterdam"
   },
   "5eeff68cec4796efb918b2882e385d73": {
    "id": "5eeff68cec4796efb918b2882e385d73",
@@ -475,12 +481,6 @@
    "company": "Dyson",
    "role": "E-commerce Intern (january Start Date)",
    "location": "Amsterdam"
-  },
-  "50ee745bcf312257d99df6ec58211dbc": {
-   "id": "50ee745bcf312257d99df6ec58211dbc",
-   "company": "MediamarktSaturn",
-   "role": "Internship Controlling",
-   "location": "Alphen Aan Den Rijn"
   },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
@@ -1537,24 +1537,6 @@
    "company": "Tapestry, Inc.",
    "role": "Sales Associate",
    "location": "Amsterdam"
-  },
-  "69e3a5ed79b0b998bd6a4d96f6426f9d": {
-   "id": "69e3a5ed79b0b998bd6a4d96f6426f9d",
-   "company": "MediamarktSaturn - Webshop Foundation",
-   "role": "Bonusgedreven Verkoopmedewerker Telecom & Mobiel Rijswijk",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "5c5c09785b65c90d93b93833e394be35": {
-   "id": "5c5c09785b65c90d93b93833e394be35",
-   "company": "H&M",
-   "role": "Sales Advisor 5-12h",
-   "location": "Amsterdam"
-  },
-  "44a0592be5b6a8e130f663293502d281": {
-   "id": "44a0592be5b6a8e130f663293502d281",
-   "company": "Parfumerie Douglas Nederland",
-   "role": "Service Assistantparttimerotterdam Zuidplein",
-   "location": "Alphen Aan Den Rijn"
   },
   "dc6446ae1dbc6053f865912210a9180a": {
    "id": "dc6446ae1dbc6053f865912210a9180a",

@@ -3002,4 +3002,8 @@
 <tr><td>Royal Agrifirm Group</td><td>Stage Mest En Mineralen Oss</td><td>Oss +1</td><td>2026-12-26</td></tr>
 <tr><td>Vattenfall</td><td>Data Scientist Forecasting & Pricing</td><td>Amsterdam</td><td>2026-12-26</td></tr>
 <tr><td>CGI</td><td>Business Consulting Traineeship</td><td>Randstad</td><td>2026-12-26</td></tr>
+<tr><td>MediamarktSaturn</td><td>Internship Controlling</td><td>Alphen Aan Den Rijn</td><td>2026-12-27</td></tr>
+<tr><td>MediamarktSaturn - Webshop Foundation</td><td>Bonusgedreven Verkoopmedewerker Telecom & Mobiel Rijswijk</td><td>Alphen Aan Den Rijn</td><td>2026-12-27</td></tr>
+<tr><td>H&M</td><td>Sales Advisor 5-12h</td><td>Amsterdam</td><td>2026-12-27</td></tr>
+<tr><td>Parfumerie Douglas Nederland</td><td>Service Assistantparttimerotterdam Zuidplein</td><td>Alphen Aan Den Rijn</td><td>2026-12-27</td></tr>
 </table>
