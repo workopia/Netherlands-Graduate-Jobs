@@ -9,11 +9,11 @@
   "site_slug": "netherlands",
   "lang": "nl",
   "site_live": false,
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "window_days": 60,
   "total_site_jobs_str": "8.0M+",
   "country_live_total": 2538,
-  "generated_at": "2026-12-27T00:08:23.585Z"
+  "generated_at": "2026-12-28T00:10:15.680Z"
  },
  "categories": [
   {
@@ -74,6 +74,23 @@
   }
  ],
  "listings": [
+  {
+   "salary_display": null,
+   "id": "c82f51d1239eee466fa9828637ac2b6a",
+   "source": "Workopia",
+   "company_name": "VANMOKUM B.V",
+   "company_hi_slug": null,
+   "title": "Internship: Industrial Product Design February 2027 - June 2027",
+   "location": "Amsterdam-Noord +1",
+   "skills": "product design, 3D modeling",
+   "sponsorship": false,
+   "hot": false,
+   "date_posted": "2026-12-27T05:20:45.611Z",
+   "active": true,
+   "url": "https://workopia.io/jobs/c82f51d1239eee466fa9828637ac2b6a",
+   "category": "grad",
+   "tier": "Intern"
+  },
   {
    "salary_display": null,
    "id": "1cf19eac4216040c392e32e0391c62b7",
@@ -1419,23 +1436,6 @@
   },
   {
    "salary_display": null,
-   "id": "0dbafb3c6afb6d4c75990c431219f9cd",
-   "source": "Workopia",
-   "company_name": "Dyson",
-   "company_hi_slug": "dyson",
-   "title": "E-commerce Intern (january Start Date)",
-   "location": "Amsterdam",
-   "skills": "E-commerce support, Product information",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-12-12T05:43:04.766Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/0dbafb3c6afb6d4c75990c431219f9cd",
-   "category": "grad",
-   "tier": "Intern"
-  },
-  {
-   "salary_display": null,
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "source": "Workopia",
    "company_name": "IMC Trading",
@@ -1516,23 +1516,6 @@
    "date_posted": "2026-11-03T13:24:04.000Z",
    "active": true,
    "url": "https://workopia.io/jobs/4f21a5159c00bd9dccbabad5c7a083b1",
-   "category": "tech",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": null,
-   "id": "b086feb9855f4983dd08d509fbffd7ef",
-   "source": "Workopia",
-   "company_name": "Techsyndicate Inc",
-   "company_hi_slug": "techsyndicate-inc",
-   "title": "Software Engineering - Development Specialist",
-   "location": "Amsterdam",
-   "skills": "Microservices architec, CI/CD pipeline develop",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-28T19:04:27.679Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/b086feb9855f4983dd08d509fbffd7ef",
    "category": "tech",
    "tier": "Entry-level"
   },
@@ -1737,23 +1720,6 @@
    "date_posted": "2026-10-29T19:29:06.000Z",
    "active": true,
    "url": "https://workopia.io/jobs/54d37f5a356eb7f6ccbbdda5c686e0c8",
-   "category": "data",
-   "tier": "Entry-level"
-  },
-  {
-   "salary_display": null,
-   "id": "d66f7357d88abdbfdf6f4646fe3a933d",
-   "source": "Workopia",
-   "company_name": "Mitsubishi UFJ Financial Group",
-   "company_hi_slug": "mitsubishi-ufj-financial-group",
-   "title": "Junior Data Integrity Analyst (1-year Contract)",
-   "location": "Amsterdam",
-   "skills": "Client data management, Data accuracy",
-   "sponsorship": false,
-   "hot": false,
-   "date_posted": "2026-10-28T01:53:17.156Z",
-   "active": true,
-   "url": "https://workopia.io/jobs/d66f7357d88abdbfdf6f4646fe3a933d",
    "category": "data",
    "tier": "Entry-level"
   },

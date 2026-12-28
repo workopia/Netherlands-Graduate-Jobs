@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-27",
- "count": 284,
+ "asOf": "2026-12-28",
+ "count": 282,
  "jobs": {
+  "c82f51d1239eee466fa9828637ac2b6a": {
+   "id": "c82f51d1239eee466fa9828637ac2b6a",
+   "company": "VANMOKUM B.V",
+   "role": "Internship: Industrial Product Design February 2027 - June 2027",
+   "location": "Amsterdam-Noord +1"
+  },
   "1cf19eac4216040c392e32e0391c62b7": {
    "id": "1cf19eac4216040c392e32e0391c62b7",
    "company": "ALSTOM TRANSPORT SA",
@@ -476,12 +482,6 @@
    "role": "Intern Artificial Intelligence Hue Quality",
    "location": "Eindhoven +1"
   },
-  "0dbafb3c6afb6d4c75990c431219f9cd": {
-   "id": "0dbafb3c6afb6d4c75990c431219f9cd",
-   "company": "Dyson",
-   "role": "E-commerce Intern (january Start Date)",
-   "location": "Amsterdam"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -510,12 +510,6 @@
    "id": "4f21a5159c00bd9dccbabad5c7a083b1",
    "company": "Nebius",
    "role": "Software Engineer (early Talent)",
-   "location": "Amsterdam"
-  },
-  "b086feb9855f4983dd08d509fbffd7ef": {
-   "id": "b086feb9855f4983dd08d509fbffd7ef",
-   "company": "Techsyndicate Inc",
-   "role": "Software Engineering - Development Specialist",
    "location": "Amsterdam"
   },
   "8d5d7844917911ddcdd14d9919d2198b": {
@@ -588,12 +582,6 @@
    "id": "54d37f5a356eb7f6ccbbdda5c686e0c8",
    "company": "Vattenfall",
    "role": "Data Scientist",
-   "location": "Amsterdam"
-  },
-  "d66f7357d88abdbfdf6f4646fe3a933d": {
-   "id": "d66f7357d88abdbfdf6f4646fe3a933d",
-   "company": "Mitsubishi UFJ Financial Group",
-   "role": "Junior Data Integrity Analyst (1-year Contract)",
    "location": "Amsterdam"
   },
   "e66614a9f8b069b1eaf2dfb3fada6c8f": {

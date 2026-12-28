@@ -3006,4 +3006,7 @@
 <tr><td>MediamarktSaturn - Webshop Foundation</td><td>Bonusgedreven Verkoopmedewerker Telecom & Mobiel Rijswijk</td><td>Alphen Aan Den Rijn</td><td>2026-12-27</td></tr>
 <tr><td>H&M</td><td>Sales Advisor 5-12h</td><td>Amsterdam</td><td>2026-12-27</td></tr>
 <tr><td>Parfumerie Douglas Nederland</td><td>Service Assistantparttimerotterdam Zuidplein</td><td>Alphen Aan Den Rijn</td><td>2026-12-27</td></tr>
+<tr><td>Dyson</td><td>E-commerce Intern (january Start Date)</td><td>Amsterdam</td><td>2026-12-28</td></tr>
+<tr><td>Techsyndicate Inc</td><td>Software Engineering - Development Specialist</td><td>Amsterdam</td><td>2026-12-28</td></tr>
+<tr><td>Mitsubishi UFJ Financial Group</td><td>Junior Data Integrity Analyst (1-year Contract)</td><td>Amsterdam</td><td>2026-12-28</td></tr>
 </table>
