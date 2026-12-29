@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-28",
- "count": 282,
+ "asOf": "2026-12-29",
+ "count": 277,
  "jobs": {
+  "54a4b8da307a6604b26f4e0950a069e2": {
+   "id": "54a4b8da307a6604b26f4e0950a069e2",
+   "company": "Kraft Heinz",
+   "role": "Value Creation Packaging Intern",
+   "location": "Nijmegen +1"
+  },
+  "5e2d43d5af518d09d9a4c22822abce50": {
+   "id": "5e2d43d5af518d09d9a4c22822abce50",
+   "company": "Kraft Heinz",
+   "role": "R&d Value Creation Packaging Intern",
+   "location": "Nijmegen +1"
+  },
   "c82f51d1239eee466fa9828637ac2b6a": {
    "id": "c82f51d1239eee466fa9828637ac2b6a",
    "company": "VANMOKUM B.V",
@@ -470,18 +482,6 @@
    "role": "Intern",
    "location": "Amsterdam"
   },
-  "dd2f6af13067c2ad7f6df3e413132a0d": {
-   "id": "dd2f6af13067c2ad7f6df3e413132a0d",
-   "company": "Mars Inc",
-   "role": "Internship - Quality & Food Safety Stagair(e) - Compliance En Verbetering - January 2027",
-   "location": "Oud"
-  },
-  "43721b1a19bfe67253dba4cdfa84fe5e": {
-   "id": "43721b1a19bfe67253dba4cdfa84fe5e",
-   "company": "Signify",
-   "role": "Intern Artificial Intelligence Hue Quality",
-   "location": "Eindhoven +1"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -578,12 +578,6 @@
    "role": "Data & Ai Governance Analyst",
    "location": "Amsterdam"
   },
-  "54d37f5a356eb7f6ccbbdda5c686e0c8": {
-   "id": "54d37f5a356eb7f6ccbbdda5c686e0c8",
-   "company": "Vattenfall",
-   "role": "Data Scientist",
-   "location": "Amsterdam"
-  },
   "e66614a9f8b069b1eaf2dfb3fada6c8f": {
    "id": "e66614a9f8b069b1eaf2dfb3fada6c8f",
    "company": "Sia Partners",
@@ -638,17 +632,17 @@
    "role": "Banking, Investment Banking, Placement Analyst, Amsterdam – Netherlands 2027",
    "location": "Amsterdam"
   },
-  "f3adb0f682a5f9a9ab8287b966dfe009": {
-   "id": "f3adb0f682a5f9a9ab8287b966dfe009",
-   "company": "Schneider Electric",
-   "role": "Access To Energy Business & Financial Analyst Intern",
-   "location": "Amsterdam"
-  },
   "bbbb7815b8b491c67e32170205a615fb": {
    "id": "bbbb7815b8b491c67e32170205a615fb",
    "company": "FTI Consulting",
    "role": "Graduate Associate, Business Transformation, Corporate Finance",
    "location": "Amsterdam"
+  },
+  "d02e5ddb4ee641e38a74e52b94875dbb": {
+   "id": "d02e5ddb4ee641e38a74e52b94875dbb",
+   "company": "Den Hartogh Logistics",
+   "role": "Business Analist",
+   "location": "Rotterdam +1"
   },
   "4b20eb8edb1fd939db1d434f78d91708": {
    "id": "4b20eb8edb1fd939db1d434f78d91708",
@@ -1514,18 +1508,6 @@
    "role": "Sales Associate",
    "location": "Alphen Aan Den Rijn"
   },
-  "a5bf3c8ada090fd868363044ad570432": {
-   "id": "a5bf3c8ada090fd868363044ad570432",
-   "company": "IKEA",
-   "role": "Keukenverkoper (bijbaan & Fulltime)",
-   "location": "Alphen Aan Den Rijn"
-  },
-  "63547ec63c07c65e4cdd7f272d0b7cfc": {
-   "id": "63547ec63c07c65e4cdd7f272d0b7cfc",
-   "company": "Tapestry, Inc.",
-   "role": "Sales Associate",
-   "location": "Amsterdam"
-  },
   "dc6446ae1dbc6053f865912210a9180a": {
    "id": "dc6446ae1dbc6053f865912210a9180a",
    "company": "KONE GmbH",
@@ -1675,18 +1657,6 @@
    "company": "Dow",
    "role": "Business Development Specialist",
    "location": "Milan +3"
-  },
-  "e996dbfb3acbc5d178e4a89ad2cabb21": {
-   "id": "e996dbfb3acbc5d178e4a89ad2cabb21",
-   "company": "Primark",
-   "role": "Verkoopmedewerker / Sales Assistant Parttime Eindhoven",
-   "location": "Eindhoven"
-  },
-  "8b2f526f48786b814e63ddbc0830749f": {
-   "id": "8b2f526f48786b814e63ddbc0830749f",
-   "company": "Primark",
-   "role": "Verkoopmedewerker / Sales Assistant Weekend Eindhoven",
-   "location": "Eindhoven"
   },
   "75136906aa2da301902c38be6f43e868": {
    "id": "75136906aa2da301902c38be6f43e868",

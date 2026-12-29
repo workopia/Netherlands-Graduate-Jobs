@@ -3009,4 +3009,12 @@
 <tr><td>Dyson</td><td>E-commerce Intern (january Start Date)</td><td>Amsterdam</td><td>2026-12-28</td></tr>
 <tr><td>Techsyndicate Inc</td><td>Software Engineering - Development Specialist</td><td>Amsterdam</td><td>2026-12-28</td></tr>
 <tr><td>Mitsubishi UFJ Financial Group</td><td>Junior Data Integrity Analyst (1-year Contract)</td><td>Amsterdam</td><td>2026-12-28</td></tr>
+<tr><td>Mars Inc</td><td>Internship - Quality & Food Safety Stagair(e) - Compliance En Verbetering - January 2027</td><td>Oud</td><td>2026-12-29</td></tr>
+<tr><td>Signify</td><td>Intern Artificial Intelligence Hue Quality</td><td>Eindhoven +1</td><td>2026-12-29</td></tr>
+<tr><td>Vattenfall</td><td>Data Scientist</td><td>Amsterdam</td><td>2026-12-29</td></tr>
+<tr><td>Schneider Electric</td><td>Access To Energy Business & Financial Analyst Intern</td><td>Amsterdam</td><td>2026-12-29</td></tr>
+<tr><td>IKEA</td><td>Keukenverkoper (bijbaan & Fulltime)</td><td>Alphen Aan Den Rijn</td><td>2026-12-29</td></tr>
+<tr><td>Tapestry, Inc.</td><td>Sales Associate</td><td>Amsterdam</td><td>2026-12-29</td></tr>
+<tr><td>Primark</td><td>Verkoopmedewerker / Sales Assistant Parttime Eindhoven</td><td>Eindhoven</td><td>2026-12-29</td></tr>
+<tr><td>Primark</td><td>Verkoopmedewerker / Sales Assistant Weekend Eindhoven</td><td>Eindhoven</td><td>2026-12-29</td></tr>
 </table>
