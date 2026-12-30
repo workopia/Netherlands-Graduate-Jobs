@@ -3017,4 +3017,10 @@
 <tr><td>Tapestry, Inc.</td><td>Sales Associate</td><td>Amsterdam</td><td>2026-12-29</td></tr>
 <tr><td>Primark</td><td>Verkoopmedewerker / Sales Assistant Parttime Eindhoven</td><td>Eindhoven</td><td>2026-12-29</td></tr>
 <tr><td>Primark</td><td>Verkoopmedewerker / Sales Assistant Weekend Eindhoven</td><td>Eindhoven</td><td>2026-12-29</td></tr>
+<tr><td>PPG Industries</td><td>Intern</td><td>Amsterdam</td><td>2026-12-30</td></tr>
+<tr><td>Flow Traders</td><td>Business Analyst</td><td>Amsterdam</td><td>2026-12-30</td></tr>
+<tr><td>Arrow Electronics</td><td>Equipment Maintenance Technician</td><td>Venlo</td><td>2026-12-30</td></tr>
+<tr><td>Chromalloy Corporation</td><td>066 Maintenance - Maintenance Technician Electrical</td><td>Netherlands</td><td>2026-12-30</td></tr>
+<tr><td>Puma</td><td>Retail Sales Associate</td><td>Amsterdam</td><td>2026-12-30</td></tr>
+<tr><td>Timberland Com Tr</td><td>Sales Associate</td><td>Alphen Aan Den Rijn</td><td>2026-12-30</td></tr>
 </table>

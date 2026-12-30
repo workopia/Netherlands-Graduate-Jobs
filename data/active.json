@@ -1,7 +1,13 @@
 {
- "asOf": "2026-12-29",
- "count": 277,
+ "asOf": "2026-12-30",
+ "count": 275,
  "jobs": {
+  "e7f9979822e220aa27ebb68296c10862": {
+   "id": "e7f9979822e220aa27ebb68296c10862",
+   "company": "Elanco Animal Health",
+   "role": "Discovery Research - Intern",
+   "location": "Zwolle +1"
+  },
   "54a4b8da307a6604b26f4e0950a069e2": {
    "id": "54a4b8da307a6604b26f4e0950a069e2",
    "company": "Kraft Heinz",
@@ -476,12 +482,6 @@
    "role": "Pr Intern",
    "location": "Amsterdam"
   },
-  "9026a6f0f9d67f288ab6540f43077976": {
-   "id": "9026a6f0f9d67f288ab6540f43077976",
-   "company": "PPG Industries",
-   "role": "Intern",
-   "location": "Amsterdam"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -782,17 +782,23 @@
    "role": "Business Analyst",
    "location": "Amsterdam"
   },
-  "21f82a99ff58bf98fd6e54a32a008784": {
-   "id": "21f82a99ff58bf98fd6e54a32a008784",
-   "company": "Flow Traders",
-   "role": "Business Analyst",
-   "location": "Amsterdam"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "dc280312b47f22ff12ecd09d2ff06f59": {
+   "id": "dc280312b47f22ff12ecd09d2ff06f59",
+   "company": "Arrow Electronics",
+   "role": "Equipment Maintenance Technician",
+   "location": "Venlo"
+  },
+  "248da6cea60150b3e20817ea7c4075e9": {
+   "id": "248da6cea60150b3e20817ea7c4075e9",
+   "company": "Bosch Rexroth",
+   "role": "Field Service Engineer Audio Safety / Schiphol",
+   "location": "Schiphol"
   },
   "8958e0f9db1bef1ca2d943c2d3222138": {
    "id": "8958e0f9db1bef1ca2d943c2d3222138",
@@ -1088,12 +1094,6 @@
    "role": "Field Service Technician (m/f/d) - Benelux 1",
    "location": "Benelux"
   },
-  "791e873a12cf6f0339ca6d84c782c85c": {
-   "id": "791e873a12cf6f0339ca6d84c782c85c",
-   "company": "Arrow Electronics",
-   "role": "Equipment Maintenance Technician",
-   "location": "Venlo"
-  },
   "b9d4f21e3f95e0764b7515c0085c3075": {
    "id": "b9d4f21e3f95e0764b7515c0085c3075",
    "company": "Alstom",
@@ -1268,11 +1268,11 @@
    "role": "Field Service Technician",
    "location": "Zuidland"
   },
-  "3bfff82929d6b9e38a5d7643f3501111": {
-   "id": "3bfff82929d6b9e38a5d7643f3501111",
-   "company": "Chromalloy Corporation",
-   "role": "066 Maintenance - Maintenance Technician Electrical",
-   "location": "Netherlands"
+  "b0b86b1677657aefa0f0e718d782af88": {
+   "id": "b0b86b1677657aefa0f0e718d782af88",
+   "company": "Frasers Group (Sports Direct)",
+   "role": "Verkoopmedewerker Weekend/koopavond - Amsterdam Netherlands",
+   "location": "Amsterdam"
   },
   "29424ed176d9a8f66e9c2dcb64d22754": {
    "id": "29424ed176d9a8f66e9c2dcb64d22754",
@@ -1495,18 +1495,6 @@
    "company": "Beyond Yoga",
    "role": "Sales Stylist 24h",
    "location": "Amsterdam"
-  },
-  "ca0ec3c65aaf82eff48b8e2fc1ee70cf": {
-   "id": "ca0ec3c65aaf82eff48b8e2fc1ee70cf",
-   "company": "Puma",
-   "role": "Retail Sales Associate",
-   "location": "Amsterdam"
-  },
-  "096143859ed080eec2d7290d8e1db758": {
-   "id": "096143859ed080eec2d7290d8e1db758",
-   "company": "Timberland Com Tr",
-   "role": "Sales Associate",
-   "location": "Alphen Aan Den Rijn"
   },
   "dc6446ae1dbc6053f865912210a9180a": {
    "id": "dc6446ae1dbc6053f865912210a9180a",
