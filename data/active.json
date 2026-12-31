@@ -1,7 +1,19 @@
 {
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "count": 275,
  "jobs": {
+  "253e05682f6888557ac74d8cf6ff1bb3": {
+   "id": "253e05682f6888557ac74d8cf6ff1bb3",
+   "company": "282",
+   "role": "Internal Marketing & Communications Intern",
+   "location": "Cedar"
+  },
+  "171ed2d90deb57f5cfbdc9d84b00450d": {
+   "id": "171ed2d90deb57f5cfbdc9d84b00450d",
+   "company": "Marriott International",
+   "role": "Intern, Food & Beverage (ftc) - Sheraton Amsterdam Airport Hotel And Conference Center",
+   "location": "Amsterdam +1"
+  },
   "e7f9979822e220aa27ebb68296c10862": {
    "id": "e7f9979822e220aa27ebb68296c10862",
    "company": "Elanco Animal Health",
@@ -470,18 +482,6 @@
    "role": "Internship - Global Capital Markets",
    "location": "Amsterdam"
   },
-  "8ef360897270df308abcb85fed06725b": {
-   "id": "8ef360897270df308abcb85fed06725b",
-   "company": "Kraft Heinz",
-   "role": "Process Modelling Intern",
-   "location": "Nijmegen +1"
-  },
-  "6ed5014addb3bcec37bec996ae767c37": {
-   "id": "6ed5014addb3bcec37bec996ae767c37",
-   "company": "TEAM LEWIS",
-   "role": "Pr Intern",
-   "location": "Amsterdam"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -517,6 +517,12 @@
    "company": "Monks",
    "role": "Backend Developer (Typescript/Python)",
    "location": "Amsterdam"
+  },
+  "5152ea4dde033e0842555da6c49a09cf": {
+   "id": "5152ea4dde033e0842555da6c49a09cf",
+   "company": "hiltermannconsumentenfinancieringen.nl",
+   "role": "Credit Risk Data Analyst",
+   "location": "Hoofddorp +1"
   },
   "a017cb194ae66ad0f27dd09dbe7780c3": {
    "id": "a017cb194ae66ad0f27dd09dbe7780c3",
@@ -799,6 +805,12 @@
    "company": "Bosch Rexroth",
    "role": "Field Service Engineer Audio Safety / Schiphol",
    "location": "Schiphol"
+  },
+  "0f72c5f01270897e08085d9fcd9af9ca": {
+   "id": "0f72c5f01270897e08085d9fcd9af9ca",
+   "company": "Supermicro",
+   "role": "Repair Technician",
+   "location": "The Netherlands"
   },
   "8958e0f9db1bef1ca2d943c2d3222138": {
    "id": "8958e0f9db1bef1ca2d943c2d3222138",
@@ -1262,12 +1274,6 @@
    "role": "Mechanical Tools/electrical Calibration Technician",
    "location": "Netherlands"
   },
-  "a88fcb7588cf189423e766354b1b5637": {
-   "id": "a88fcb7588cf189423e766354b1b5637",
-   "company": "Chart Industries Inc",
-   "role": "Field Service Technician",
-   "location": "Zuidland"
-  },
   "b0b86b1677657aefa0f0e718d782af88": {
    "id": "b0b86b1677657aefa0f0e718d782af88",
    "company": "Frasers Group (Sports Direct)",
@@ -1639,12 +1645,6 @@
    "company": "vb&t Groep",
    "role": "Allround Administratief Ondersteuner Vastgoed",
    "location": "Amsterdam"
-  },
-  "dc0fd686c8296bec9df449aa842275c0": {
-   "id": "dc0fd686c8296bec9df449aa842275c0",
-   "company": "Dow",
-   "role": "Business Development Specialist",
-   "location": "Milan +3"
   },
   "75136906aa2da301902c38be6f43e868": {
    "id": "75136906aa2da301902c38be6f43e868",

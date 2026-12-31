@@ -3023,4 +3023,8 @@
 <tr><td>Chromalloy Corporation</td><td>066 Maintenance - Maintenance Technician Electrical</td><td>Netherlands</td><td>2026-12-30</td></tr>
 <tr><td>Puma</td><td>Retail Sales Associate</td><td>Amsterdam</td><td>2026-12-30</td></tr>
 <tr><td>Timberland Com Tr</td><td>Sales Associate</td><td>Alphen Aan Den Rijn</td><td>2026-12-30</td></tr>
+<tr><td>Kraft Heinz</td><td>Process Modelling Intern</td><td>Nijmegen +1</td><td>2026-12-31</td></tr>
+<tr><td>TEAM LEWIS</td><td>Pr Intern</td><td>Amsterdam</td><td>2026-12-31</td></tr>
+<tr><td>Chart Industries Inc</td><td>Field Service Technician</td><td>Zuidland</td><td>2026-12-31</td></tr>
+<tr><td>Dow</td><td>Business Development Specialist</td><td>Milan +3</td><td>2026-12-31</td></tr>
 </table>
