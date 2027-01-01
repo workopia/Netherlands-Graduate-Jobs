@@ -1,7 +1,25 @@
 {
- "asOf": "2026-12-31",
- "count": 275,
+ "asOf": "2027-01-01",
+ "count": 274,
  "jobs": {
+  "dbdc85cf5ffe15adc6d74a294647706e": {
+   "id": "dbdc85cf5ffe15adc6d74a294647706e",
+   "company": "armaokchapter.com",
+   "role": "Stagiaire Marketing Ing Private Banking",
+   "location": "Acanthus"
+  },
+  "1da81244b86ffa6cf3d8efc1fd9b3cd7": {
+   "id": "1da81244b86ffa6cf3d8efc1fd9b3cd7",
+   "company": "Valmont Industries, Inc",
+   "role": "Internship - Azure Devops Cicd",
+   "location": "Amsterdam"
+  },
+  "719baa4f4d86df6ae27939bc7c8313c0": {
+   "id": "719baa4f4d86df6ae27939bc7c8313c0",
+   "company": "Eurofins Scientific",
+   "role": "Hr Stagiair(e)",
+   "location": "Amersfoort"
+  },
   "253e05682f6888557ac74d8cf6ff1bb3": {
    "id": "253e05682f6888557ac74d8cf6ff1bb3",
    "company": "282",
@@ -464,24 +482,6 @@
    "role": "Marketing Stagiair(e)",
    "location": "Maasdijk"
   },
-  "f004d1ffa8b6bae21b1ee88f394a738b": {
-   "id": "f004d1ffa8b6bae21b1ee88f394a738b",
-   "company": "Basic-Fit",
-   "role": "Intern purchase To Pay",
-   "location": "Hoofddorp +1"
-  },
-  "0fe7a514225fc3d256e0be7764f1ed3b": {
-   "id": "0fe7a514225fc3d256e0be7764f1ed3b",
-   "company": "HOYA Vision Care",
-   "role": "Accounting & Reporting Intern",
-   "location": "Amsterdam"
-  },
-  "c26ffb2f52aff77aafb68045f64a6078": {
-   "id": "c26ffb2f52aff77aafb68045f64a6078",
-   "company": "ING",
-   "role": "Internship - Global Capital Markets",
-   "location": "Amsterdam"
-  },
   "40bfd8ea715f2c582c0e2ed49d6554b2": {
    "id": "40bfd8ea715f2c582c0e2ed49d6554b2",
    "company": "IMC Trading",
@@ -638,12 +638,6 @@
    "role": "Banking, Investment Banking, Placement Analyst, Amsterdam – Netherlands 2027",
    "location": "Amsterdam"
   },
-  "bbbb7815b8b491c67e32170205a615fb": {
-   "id": "bbbb7815b8b491c67e32170205a615fb",
-   "company": "FTI Consulting",
-   "role": "Graduate Associate, Business Transformation, Corporate Finance",
-   "location": "Amsterdam"
-  },
   "d02e5ddb4ee641e38a74e52b94875dbb": {
    "id": "d02e5ddb4ee641e38a74e52b94875dbb",
    "company": "Den Hartogh Logistics",
@@ -793,6 +787,12 @@
    "company": "APG",
    "role": "Business Analyst - Regulatory",
    "location": "Amsterdam"
+  },
+  "a518ea14a794414ee453b98a2cbd5f94": {
+   "id": "a518ea14a794414ee453b98a2cbd5f94",
+   "company": "Vistaprint",
+   "role": "Facility Technician",
+   "location": "Venlo +1"
   },
   "dc280312b47f22ff12ecd09d2ff06f59": {
    "id": "dc280312b47f22ff12ecd09d2ff06f59",
@@ -1268,11 +1268,11 @@
    "role": "Maintenance Technician",
    "location": "Venlo"
   },
-  "f4087b23484eb367aa03082e549393ed": {
-   "id": "f4087b23484eb367aa03082e549393ed",
-   "company": "Fortive Corporation",
-   "role": "Mechanical Tools/electrical Calibration Technician",
-   "location": "Netherlands"
+  "1905579952d96f564342129503461aaf": {
+   "id": "1905579952d96f564342129503461aaf",
+   "company": "JYSK",
+   "role": "Verkoopmedewerker Met Ambitie",
+   "location": "Amsterdam"
   },
   "b0b86b1677657aefa0f0e718d782af88": {
    "id": "b0b86b1677657aefa0f0e718d782af88",
@@ -1290,12 +1290,6 @@
    "id": "5a4e4e05dd8fedddd3cf5087cd82262b",
    "company": "Columbia Sportswear Company",
    "role": "Sales Associate",
-   "location": "Amsterdam"
-  },
-  "a764a2ad3d74051af0719b4ec11cb273": {
-   "id": "a764a2ad3d74051af0719b4ec11cb273",
-   "company": "JYSK",
-   "role": "Verkoopmedewerker Met Ambitie",
    "location": "Amsterdam"
   },
   "bf51aa5f3f8c287dddf29a2e09063ffa": {

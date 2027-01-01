@@ -3027,4 +3027,10 @@
 <tr><td>TEAM LEWIS</td><td>Pr Intern</td><td>Amsterdam</td><td>2026-12-31</td></tr>
 <tr><td>Chart Industries Inc</td><td>Field Service Technician</td><td>Zuidland</td><td>2026-12-31</td></tr>
 <tr><td>Dow</td><td>Business Development Specialist</td><td>Milan +3</td><td>2026-12-31</td></tr>
+<tr><td>Basic-Fit</td><td>Intern purchase To Pay</td><td>Hoofddorp +1</td><td>2027-01-01</td></tr>
+<tr><td>HOYA Vision Care</td><td>Accounting & Reporting Intern</td><td>Amsterdam</td><td>2027-01-01</td></tr>
+<tr><td>ING</td><td>Internship - Global Capital Markets</td><td>Amsterdam</td><td>2027-01-01</td></tr>
+<tr><td>FTI Consulting</td><td>Graduate Associate, Business Transformation, Corporate Finance</td><td>Amsterdam</td><td>2027-01-01</td></tr>
+<tr><td>Fortive Corporation</td><td>Mechanical Tools/electrical Calibration Technician</td><td>Netherlands</td><td>2027-01-01</td></tr>
+<tr><td>JYSK</td><td>Verkoopmedewerker Met Ambitie</td><td>Amsterdam</td><td>2027-01-01</td></tr>
 </table>
