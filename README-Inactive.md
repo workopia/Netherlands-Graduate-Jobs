@@ -3033,4 +3033,9 @@
 <tr><td>FTI Consulting</td><td>Graduate Associate, Business Transformation, Corporate Finance</td><td>Amsterdam</td><td>2027-01-01</td></tr>
 <tr><td>Fortive Corporation</td><td>Mechanical Tools/electrical Calibration Technician</td><td>Netherlands</td><td>2027-01-01</td></tr>
 <tr><td>JYSK</td><td>Verkoopmedewerker Met Ambitie</td><td>Amsterdam</td><td>2027-01-01</td></tr>
+<tr><td>Databricks Lakehouse</td><td>Software Engineer - New Grad (2027 Start) - Amsterdam</td><td>Amsterdam</td><td>2027-01-02</td></tr>
+<tr><td>Citi</td><td>Banking, Investment Banking, Placement Analyst, Amsterdam – Netherlands 2027</td><td>Amsterdam</td><td>2027-01-02</td></tr>
+<tr><td>miele.es</td><td>Business Analyst</td><td>Amsterdam</td><td>2027-01-02</td></tr>
+<tr><td>leHACK</td><td>Maintenance Technician</td><td>Venlo</td><td>2027-01-02</td></tr>
+<tr><td>Beyond Yoga</td><td>Sales Stylist 24h</td><td>Amsterdam</td><td>2027-01-02</td></tr>
 </table>

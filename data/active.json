@@ -1,6 +1,6 @@
 {
- "asOf": "2027-01-01",
- "count": 274,
+ "asOf": "2027-01-02",
+ "count": 271,
  "jobs": {
   "dbdc85cf5ffe15adc6d74a294647706e": {
    "id": "dbdc85cf5ffe15adc6d74a294647706e",
@@ -488,12 +488,6 @@
    "role": "C++ Software Engineer, Early Careers",
    "location": "Amsterdam"
   },
-  "4ddaf8138deeda90fa3902cd7efdef40": {
-   "id": "4ddaf8138deeda90fa3902cd7efdef40",
-   "company": "Databricks Lakehouse",
-   "role": "Software Engineer - New Grad (2027 Start) - Amsterdam",
-   "location": "Amsterdam"
-  },
   "dcda95b72b6d7a1dd15b696b82a11782": {
    "id": "dcda95b72b6d7a1dd15b696b82a11782",
    "company": "Milence",
@@ -517,6 +511,12 @@
    "company": "Monks",
    "role": "Backend Developer (Typescript/Python)",
    "location": "Amsterdam"
+  },
+  "d16bc0e56ec63ced7da6b3836fd66a6b": {
+   "id": "d16bc0e56ec63ced7da6b3836fd66a6b",
+   "company": "NielsenIQ",
+   "role": "Data Operations Analyst",
+   "location": "Sofia"
   },
   "5152ea4dde033e0842555da6c49a09cf": {
    "id": "5152ea4dde033e0842555da6c49a09cf",
@@ -630,12 +630,6 @@
    "id": "388a475fc4fa9e72e23343343fae0430",
    "company": "ING",
    "role": "Internship Financial Institutions Advisory Team",
-   "location": "Amsterdam"
-  },
-  "9a1195c87e35cecb96b9140b4a91b15e": {
-   "id": "9a1195c87e35cecb96b9140b4a91b15e",
-   "company": "Citi",
-   "role": "Banking, Investment Banking, Placement Analyst, Amsterdam – Netherlands 2027",
    "location": "Amsterdam"
   },
   "d02e5ddb4ee641e38a74e52b94875dbb": {
@@ -776,12 +770,6 @@
    "role": "Financial Analyst, Netherlands",
    "location": "Amsterdam"
   },
-  "e393f21dc2cd11c6b0ed1b84bcc1ed19": {
-   "id": "e393f21dc2cd11c6b0ed1b84bcc1ed19",
-   "company": "miele.es",
-   "role": "Business Analyst",
-   "location": "Amsterdam"
-  },
   "fd9c52cda4bcc15776672b242106ca83": {
    "id": "fd9c52cda4bcc15776672b242106ca83",
    "company": "APG",
@@ -790,9 +778,9 @@
   },
   "a518ea14a794414ee453b98a2cbd5f94": {
    "id": "a518ea14a794414ee453b98a2cbd5f94",
-   "company": "Vistaprint",
+   "company": "VistaCreate",
    "role": "Facility Technician",
-   "location": "Venlo +1"
+   "location": "Venlo"
   },
   "dc280312b47f22ff12ecd09d2ff06f59": {
    "id": "dc280312b47f22ff12ecd09d2ff06f59",
@@ -1262,12 +1250,6 @@
    "role": "Service Monteur Liften",
    "location": "Alphen Aan Den Rijn"
   },
-  "398ff3755c5562f9d9e1ca3d079659d1": {
-   "id": "398ff3755c5562f9d9e1ca3d079659d1",
-   "company": "leHACK",
-   "role": "Maintenance Technician",
-   "location": "Venlo"
-  },
   "1905579952d96f564342129503461aaf": {
    "id": "1905579952d96f564342129503461aaf",
    "company": "JYSK",
@@ -1490,11 +1472,11 @@
    "role": "Sales Associate",
    "location": "Alphen Aan Den Rijn"
   },
-  "c9911b33a71544c7332596e39293c0de": {
-   "id": "c9911b33a71544c7332596e39293c0de",
-   "company": "Beyond Yoga",
-   "role": "Sales Stylist 24h",
-   "location": "Amsterdam"
+  "0373d1f52ff84f5cc0f6f30079981524": {
+   "id": "0373d1f52ff84f5cc0f6f30079981524",
+   "company": "Primark",
+   "role": "Parttime Retail Assistant Venlo",
+   "location": "Venlo"
   },
   "dc6446ae1dbc6053f865912210a9180a": {
    "id": "dc6446ae1dbc6053f865912210a9180a",
